@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wikiz.local/schemas/entity.schema.json",
+  "title": "OKF Entity Schema",
+  "description": "Kontrak data untuk berkas entitas terstruktur di knowledge/okf/entities/.",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "type",
+    "status",
+    "confidence",
+    "wiki_path",
+    "tags",
+    "sources",
+    "updated_at"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^okf:[a-z0-9-]+:[a-z0-9-]+$" },
+    "slug": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "type": { "type": "string", "enum": ["concept", "entity", "guide", "synthesis", "system", "person"] },
+    "status": { "type": "string", "enum": ["draft", "active", "verified", "disputed", "deprecated"] },
+    "confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "summary": { "type": "string" },
+    "wiki_path": { "type": "string", "minLength": 1 },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "sources": { "type": "array", "items": { "type": "object" } },
+    "updated_at": { "type": "string", "minLength": 10 }
+  },
+  "additionalProperties": true
+}
