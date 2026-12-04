@@ -1,0 +1,19 @@
+id: okf:concept:open-knowledge-format
+slug: open-knowledge-format
+title: Open Knowledge Format (OKF)
+type: concept
+status: verified
+confidence: 0.95
+summary: Open Knowledge Format (OKF) adalah spesifikasi terbuka dan ringan berbasis berkas Markdown dengan
+  YAML frontmatter untuk membangun basis pengetahuan yang mudah dibaca oleh manus...
+wiki_path: wiki/concepts/open-knowledge-format.md
+tags:
+- okf
+- metadata
+- markdown
+- knowledge-base
+sources:
+- path: raw/okf-overview.md
+  title: Open Knowledge Format (OKF) — Ringkasan Spesifikasi
+  credibility: high
+updated_at: '2026-12-04T13:00:00Z'

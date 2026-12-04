@@ -49,8 +49,7 @@ def _build_expected_entities_and_edges(
 
     for page in pages:
         fm = page.frontmatter
-        if fm.updated_at > latest_updated:
-            latest_updated = fm.updated_at
+        latest_updated = max(latest_updated, fm.updated_at)
 
         entity = OKFEntity(
             id=fm.id,

@@ -34,8 +34,10 @@ def _synthesize_offline(question: str, hits: list[SearchHit]) -> str:
     lines = [
         "## Ringkasan Jawaban",
         "",
-        f"Berdasarkan penelusuran hibrida (teks + graf relasi OKF) untuk pertanyaan *\"{question}\"*, "
-        "berikut intisari dari halaman wiki yang paling relevan:",
+        (
+            f"Berdasarkan penelusuran hibrida (teks + graf relasi OKF) untuk pertanyaan *\"{question}\"*, "
+            "berikut intisari dari halaman wiki yang paling relevan:"
+        ),
         "",
     ]
 

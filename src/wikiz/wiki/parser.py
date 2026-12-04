@@ -36,7 +36,7 @@ def parse_frontmatter(markdown_text: str) -> tuple[dict[str, Any], str]:
     raw_yaml = match.group(1)
     loaded = yaml.safe_load(raw_yaml) or {}
     if not isinstance(loaded, dict):
-        raise ValueError("Frontmatter YAML harus berupa mapping (key-value).")
+        raise TypeError("Frontmatter YAML harus berupa mapping (key-value).")
     body = markdown_text[match.end() :]
     return loaded, body
 
@@ -58,8 +58,7 @@ def normalize_wikilink_target(raw_target: str) -> str:
     """Normalisasi target [[slug|label]] atau [[folder/slug#section]] ke bentuk kunci."""
     target = raw_target.split("|", 1)[0]
     target = target.split("#", 1)[0].strip()
-    if target.endswith(".md"):
-        target = target[:-3]
+    target = target.removesuffix(".md")
     if "/" in target and not target.startswith("okf:"):
         target = target.rsplit("/", 1)[-1]
     return target.strip().lower()

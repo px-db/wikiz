@@ -1,0 +1,53 @@
+version: '1.0'
+updated_at: '2026-12-04T13:00:00Z'
+edges:
+- source: okf:concept:llm-wiki
+  target: okf:concept:open-knowledge-format
+  type: relates_to
+  note: LLM Wiki menggunakan struktur OKF untuk menstandarkan metadata halaman
+  origin: frontmatter
+- source: okf:concept:llm-wiki
+  target: okf:guide:alur-kerja-wikiz
+  type: relates_to
+  note: Tautan wikilink dari llm-wiki
+  origin: wikilink
+- source: okf:concept:llm-wiki
+  target: okf:synthesis:perbandingan-llm-wiki-dan-rag
+  type: derived_from
+  note: Menjadi dasar perbandingan antara pendekatan LLM Wiki dan RAG tradisional
+  origin: frontmatter
+- source: okf:concept:open-knowledge-format
+  target: okf:concept:llm-wiki
+  type: relates_to
+  note: OKF menyediakan struktur frontmatter dan bundel yang melengkapi alur kerja LLM Wiki
+  origin: frontmatter
+- source: okf:concept:open-knowledge-format
+  target: okf:guide:alur-kerja-wikiz
+  type: implements
+  note: Kontrak skema OKF diterapkan secara otomatis dalam alur kerja Wikiz
+  origin: frontmatter
+- source: okf:guide:alur-kerja-wikiz
+  target: okf:concept:llm-wiki
+  type: implements
+  note: Mengimplementasikan siklus ingest, query, dan lint dari pola LLM Wiki
+  origin: frontmatter
+- source: okf:guide:alur-kerja-wikiz
+  target: okf:concept:open-knowledge-format
+  type: depends_on
+  note: Bergantung pada skema frontmatter dan entitas OKF
+  origin: frontmatter
+- source: okf:synthesis:perbandingan-llm-wiki-dan-rag
+  target: okf:concept:llm-wiki
+  type: extends
+  note: Memperluas pembahasan keunggulan LLM Wiki dibandingkan RAG biasa
+  origin: frontmatter
+- source: okf:synthesis:perbandingan-llm-wiki-dan-rag
+  target: okf:concept:open-knowledge-format
+  type: depends_on
+  note: Memanfaatkan metadata OKF untuk penelusuran terstruktur
+  origin: frontmatter
+- source: okf:synthesis:perbandingan-llm-wiki-dan-rag
+  target: okf:guide:alur-kerja-wikiz
+  type: relates_to
+  note: Tautan wikilink dari perbandingan-llm-wiki-dan-rag
+  origin: wikilink

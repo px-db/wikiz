@@ -1,0 +1,19 @@
+id: okf:concept:llm-wiki
+slug: llm-wiki
+title: Pola LLM Wiki (Andrej Karpathy)
+type: concept
+status: verified
+confidence: 0.94
+summary: Pola LLM Wiki yang diperkenalkan oleh Andrej Karpathy adalah pendekatan pengelolaan basis pengetahuan
+  di mana agen LLM secara aktif dan inkremental mengompilasi sumber mentah me...
+wiki_path: wiki/concepts/llm-wiki.md
+tags:
+- llm-wiki
+- karpathy
+- knowledge-engineering
+- markdown
+sources:
+- path: raw/karpathy-llm-wiki.md
+  title: LLM Wiki Pattern (Andrej Karpathy)
+  credibility: high
+updated_at: '2026-12-04T13:00:00Z'

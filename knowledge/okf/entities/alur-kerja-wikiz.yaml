@@ -1,0 +1,22 @@
+id: okf:guide:alur-kerja-wikiz
+slug: alur-kerja-wikiz
+title: Alur Kerja Wikiz
+type: guide
+status: active
+confidence: 0.9
+summary: Panduan ini menjelaskan siklus kerja harian untuk memelihara basis pengetahuan Wikiz menggunakan
+  perintah CLI maupun agen AI.
+wiki_path: wiki/guides/alur-kerja-wikiz.md
+tags:
+- panduan
+- cli
+- ingest
+- lint
+sources:
+- path: raw/okf-overview.md
+  title: Open Knowledge Format (OKF) — Ringkasan Spesifikasi
+  credibility: high
+- path: raw/karpathy-llm-wiki.md
+  title: LLM Wiki Pattern (Andrej Karpathy)
+  credibility: high
+updated_at: '2026-12-04T13:00:00Z'

@@ -1,0 +1,22 @@
+id: okf:synthesis:perbandingan-llm-wiki-dan-rag
+slug: perbandingan-llm-wiki-dan-rag
+title: Perbandingan LLM Wiki dan RAG Tradisional
+type: synthesis
+status: active
+confidence: 0.88
+summary: Sintesis ini membandingkan pola LLM Wiki yang diperkaya metadata OKF dengan pendekatan Retrieval-Augmented
+  Generation (RAG) konvensional.
+wiki_path: wiki/syntheses/perbandingan-llm-wiki-dan-rag.md
+tags:
+- sintesis
+- llm-wiki
+- rag
+- arsitektur
+sources:
+- path: raw/karpathy-llm-wiki.md
+  title: LLM Wiki Pattern (Andrej Karpathy)
+  credibility: high
+- path: raw/okf-overview.md
+  title: Open Knowledge Format (OKF) — Ringkasan Spesifikasi
+  credibility: high
+updated_at: '2026-12-04T13:00:00Z'

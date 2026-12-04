@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-from typing import Optional
+from typing import Annotated
 
 import typer
 
@@ -21,25 +21,31 @@ app = typer.Typer(
     no_args_is_help=True,
 )
 
+KnowledgeDirOpt = Annotated[
+    Path | None,
+    typer.Option("--knowledge-dir", "-k", help="Direktori ruang kerja pengetahuan (default: knowledge)."),
+]
 
-def _get_config(knowledge_dir: Optional[Path], offline: Optional[bool] = None) -> WikizConfig:
+
+def _get_config(knowledge_dir: Path | None, offline: bool | None = None) -> WikizConfig:
     return WikizConfig.from_env(knowledge_dir=knowledge_dir, offline=offline)
 
 
 @app.command("ingest")
 def cmd_ingest(
-    file: Optional[Path] = typer.Option(
-        None, "--file", "-f", help="Jalur berkas sumber mentah spesifik untuk diproses."
-    ),
-    offline: bool = typer.Option(
-        False, "--offline", help="Gunakan ekstraktor deterministik luring tanpa API LLM."
-    ),
-    force: bool = typer.Option(
-        False, "--force", help="Proses ulang sumber mentah meskipun hash belum berubah."
-    ),
-    knowledge_dir: Optional[Path] = typer.Option(
-        None, "--knowledge-dir", "-k", help="Direktori ruang kerja pengetahuan (default: knowledge)."
-    ),
+    file: Annotated[
+        Path | None,
+        typer.Option("--file", "-f", help="Jalur berkas sumber mentah spesifik untuk diproses."),
+    ] = None,
+    offline: Annotated[
+        bool,
+        typer.Option("--offline", help="Gunakan ekstraktor deterministik luring tanpa API LLM."),
+    ] = False,
+    force: Annotated[
+        bool,
+        typer.Option("--force", help="Proses ulang sumber mentah meskipun hash belum berubah."),
+    ] = False,
+    knowledge_dir: KnowledgeDirOpt = None,
 ) -> None:
     """Serap berkas baru dari knowledge/raw/ ke halaman wiki Bahasa Indonesia dan lapisan OKF."""
     config = _get_config(knowledge_dir, offline=True if offline else None)
@@ -52,12 +58,13 @@ def cmd_ingest(
 
 @app.command("sync-okf")
 def cmd_sync_okf(
-    check: bool = typer.Option(
-        False, "--check", help="Periksa apakah lapisan OKF sudah sinkron tanpa mengubah berkas."
-    ),
-    knowledge_dir: Optional[Path] = typer.Option(
-        None, "--knowledge-dir", "-k", help="Direktori ruang kerja pengetahuan."
-    ),
+    check: Annotated[
+        bool,
+        typer.Option(
+            "--check", help="Periksa apakah lapisan OKF sudah sinkron tanpa mengubah berkas."
+        ),
+    ] = False,
+    knowledge_dir: KnowledgeDirOpt = None,
 ) -> None:
     """Sinkronkan frontmatter halaman wiki dengan knowledge/okf/entities dan relations/graph.yaml."""
     config = _get_config(knowledge_dir)
@@ -80,12 +87,13 @@ def cmd_sync_okf(
 
 @app.command("build-index")
 def cmd_build_index(
-    check: bool = typer.Option(
-        False, "--check", help="Periksa apakah wiki/index.md sudah mutakhir tanpa menulis berkas."
-    ),
-    knowledge_dir: Optional[Path] = typer.Option(
-        None, "--knowledge-dir", "-k", help="Direktori ruang kerja pengetahuan."
-    ),
+    check: Annotated[
+        bool,
+        typer.Option(
+            "--check", help="Periksa apakah wiki/index.md sudah mutakhir tanpa menulis berkas."
+        ),
+    ] = False,
+    knowledge_dir: KnowledgeDirOpt = None,
 ) -> None:
     """Bangun ulang peta topik knowledge/wiki/index.md dalam Bahasa Indonesia."""
     config = _get_config(knowledge_dir)
@@ -108,19 +116,26 @@ def cmd_build_index(
 
 @app.command("query")
 def cmd_query(
-    question: str = typer.Argument(..., help="Pertanyaan yang ingin dijawab dari basis pengetahuan."),
-    save_synthesis: bool = typer.Option(
-        False,
-        "--save-synthesis",
-        help="Simpan hasil jawaban sebagai halaman permanen di wiki/syntheses/.",
-    ),
-    top_k: int = typer.Option(5, "--top-k", min=1, max=20, help="Jumlah maksimal halaman rujukan."),
-    offline: bool = typer.Option(
-        False, "--offline", help="Gunakan penyusun jawaban luring tanpa memanggil API LLM."
-    ),
-    knowledge_dir: Optional[Path] = typer.Option(
-        None, "--knowledge-dir", "-k", help="Direktori ruang kerja pengetahuan."
-    ),
+    question: Annotated[
+        str,
+        typer.Argument(help="Pertanyaan yang ingin dijawab dari basis pengetahuan."),
+    ],
+    save_synthesis: Annotated[
+        bool,
+        typer.Option(
+            "--save-synthesis",
+            help="Simpan hasil jawaban sebagai halaman permanen di wiki/syntheses/.",
+        ),
+    ] = False,
+    top_k: Annotated[
+        int,
+        typer.Option("--top-k", min=1, max=20, help="Jumlah maksimal halaman rujukan."),
+    ] = 5,
+    offline: Annotated[
+        bool,
+        typer.Option("--offline", help="Gunakan penyusun jawaban luring tanpa memanggil API LLM."),
+    ] = False,
+    knowledge_dir: KnowledgeDirOpt = None,
 ) -> None:
     """Jawab pertanyaan menggunakan pencarian hibrida dan opsional simpan sintesis."""
     config = _get_config(knowledge_dir, offline=True if offline else None)
@@ -132,13 +147,17 @@ def cmd_query(
 
 @app.command("lint")
 def cmd_lint(
-    strict: bool = typer.Option(
-        False, "--strict", help="Keluar dengan kode non-nol jika ada temuan error (atau warning)."
-    ),
-    json_output: bool = typer.Option(False, "--json", help="Cetak laporan dalam format JSON."),
-    knowledge_dir: Optional[Path] = typer.Option(
-        None, "--knowledge-dir", "-k", help="Direktori ruang kerja pengetahuan."
-    ),
+    strict: Annotated[
+        bool,
+        typer.Option(
+            "--strict", help="Keluar dengan kode non-nol jika ada temuan error."
+        ),
+    ] = False,
+    json_output: Annotated[
+        bool,
+        typer.Option("--json", help="Cetak laporan dalam format JSON."),
+    ] = False,
+    knowledge_dir: KnowledgeDirOpt = None,
 ) -> None:
     """Validasi skema OKF, cek [[wikilinks]] rusak, halaman yatim, dan klaim disputed."""
     config = _get_config(knowledge_dir)

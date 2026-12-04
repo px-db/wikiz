@@ -14,7 +14,7 @@ from wikiz.config import WikizConfig
 def _has_api_key_for_model(model: str) -> bool:
     """Periksa apakah kredensial API relevan tersedia di lingkungan."""
     lowered = model.lower()
-    if lowered.startswith("ollama/") or lowered.startswith("ollama_chat/"):
+    if lowered.startswith(("ollama/", "ollama_chat/")):
         return True
     if lowered.startswith("gemini/"):
         return bool(os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY"))
@@ -74,5 +74,5 @@ class LLMClient:
         cleaned = _strip_json_fences(raw)
         data = json.loads(cleaned)
         if not isinstance(data, dict):
-            raise ValueError("Keluaran JSON LLM harus berupa objek.")
+            raise TypeError("Keluaran JSON LLM harus berupa objek.")
         return data
