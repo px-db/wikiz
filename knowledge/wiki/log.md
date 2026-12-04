@@ -10,3 +10,20 @@
   - `guides/alur-kerja-wikiz.md`
   - `syntheses/perbandingan-llm-wiki-dan-rag.md`
 - Membangun `knowledge/wiki/index.md` dan menyinkronkan lapisan `knowledge/okf/`.
+
+
+## [2026-12-04T14:48:00Z] INGEST — Penyerapan 4 Makalah arXiv (Transformer, Transformer Explainer, LittleBit, LittleBit-2)
+- Sumber diproses dari `knowledge/raw/` (tanpa modifikasi berkas mentah):
+  - `raw/arXiv-1706.03762v7/` (*Attention Is All You Need*)
+  - `raw/arXiv-2408.04619v2/` (*Transformer Explainer*)
+  - `raw/arXiv-2506.13771v5/` (*LittleBit*)
+  - `raw/arXiv-2603.00042v2/` (*LittleBit-2*)
+- Halaman wiki baru dalam Bahasa Indonesia:
+  - `concepts/arsitektur-transformer.md`
+  - `concepts/mekanisme-self-attention.md`
+  - `concepts/transformer-explainer.md`
+  - `concepts/kuantisasi-sub-1-bit.md`
+  - `concepts/littlebit.md`
+  - `concepts/littlebit-2.md`
+  - `syntheses/evolusi-transformer-ke-kuantisasi-sub-1-bit.md`
+- Menyinkronkan 11 entitas dan graf relasi OKF ke `knowledge/okf/`, membangun ulang `knowledge/wiki/index.md`, dan memverifikasi dengan `wikiz lint --strict`.

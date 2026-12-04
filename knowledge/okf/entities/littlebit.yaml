@@ -1,0 +1,23 @@
+id: okf:system:littlebit
+slug: littlebit
+title: LittleBit (Kuantisasi Ultra Rendah-Bit via Faktorisasi Laten)
+type: system
+status: verified
+confidence: 0.96
+summary: LittleBit (Lee dkk., NeurIPS 2025) adalah kerangka kerja kuantisasi sub-1-bit untuk LLM yang
+  mampu mengompresi bobot hingga $0{,}1$ bit per bobot (BPW) melalui faktorisasi matri...
+wiki_path: wiki/concepts/littlebit.md
+tags:
+- littlebit
+- kuantisasi
+- sub-1-bit
+- qat
+- dual-svid
+sources:
+- path: raw/arXiv-2506.13771v5/main.tex
+  title: 'LittleBit: Ultra Low-Bit Quantization via Latent Factorization (Lee et al., NeurIPS 2025)'
+  credibility: high
+- path: raw/arXiv-2603.00042v2/main.tex
+  title: 'LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment'
+  credibility: high
+updated_at: '2026-12-04T14:48:00Z'

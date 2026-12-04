@@ -1,0 +1,22 @@
+id: okf:concept:kuantisasi-sub-1-bit
+slug: kuantisasi-sub-1-bit
+title: Kuantisasi Sub-1-Bit untuk LLM
+type: concept
+status: verified
+confidence: 0.95
+summary: Kuantisasi Sub-1-Bit adalah teknik kompresi ekstrem pada Large Language Models (LLM) untuk menekan
+  rata-rata bit efektif per bobot (bits per weight / BPW) menjadi kurang dari $1...
+wiki_path: wiki/concepts/kuantisasi-sub-1-bit.md
+tags:
+- kuantisasi
+- sub-1-bit
+- kompresi-llm
+- low-rank
+sources:
+- path: raw/arXiv-2506.13771v5/main.tex
+  title: 'LittleBit: Ultra Low-Bit Quantization via Latent Factorization'
+  credibility: high
+- path: raw/arXiv-2603.00042v2/main.tex
+  title: 'LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment'
+  credibility: high
+updated_at: '2026-12-04T14:48:00Z'

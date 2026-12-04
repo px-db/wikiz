@@ -1,0 +1,20 @@
+id: okf:system:transformer-explainer
+slug: transformer-explainer
+title: Transformer Explainer
+type: system
+status: verified
+confidence: 0.94
+summary: Transformer Explainer (Cho dkk., CHI '26) adalah alat bantu visualisasi interaktif berbasis peramban
+  (web-based) yang menjalankan instansi model GPT-2 secara langsung (live) unt...
+wiki_path: wiki/concepts/transformer-explainer.md
+tags:
+- visualisasi-interaktif
+- ai-education
+- gpt-2
+- transformer
+sources:
+- path: raw/arXiv-2408.04619v2/main.tex
+  title: 'Transformer Explainer: Learning LLM Transformers with Interactive Visual Explanation and Experimentation
+    (Cho et al., CHI ''26)'
+  credibility: high
+updated_at: '2026-12-04T14:48:00Z'

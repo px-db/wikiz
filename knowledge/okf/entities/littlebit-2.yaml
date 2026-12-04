@@ -1,0 +1,21 @@
+id: okf:system:littlebit-2
+slug: littlebit-2
+title: LittleBit-2 (Penyelarasan Geometri Laten Sub-1-Bit)
+type: system
+status: verified
+confidence: 0.96
+summary: LittleBit-2 (Lee & Kim, ICML 2026) adalah kerangka kerja lanjutan dari LittleBit yang mengatasi
+  Latent Geometry Misalignment pada faktor SVD melalui rotasi ortogonal internal (J...
+wiki_path: wiki/concepts/littlebit-2.md
+tags:
+- littlebit-2
+- joint-itq
+- kuantisasi
+- sub-1-bit
+- spectral-analysis
+sources:
+- path: raw/arXiv-2603.00042v2/main.tex
+  title: 'LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment
+    (Lee & Kim, ICML 2026)'
+  credibility: high
+updated_at: '2026-12-04T14:48:00Z'

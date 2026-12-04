@@ -1,0 +1,29 @@
+id: okf:synthesis:evolusi-transformer-ke-kuantisasi-sub-1-bit
+slug: evolusi-transformer-ke-kuantisasi-sub-1-bit
+title: Evolusi dari Arsitektur Transformer hingga Kuantisasi Sub-1-Bit
+type: synthesis
+status: active
+confidence: 0.94
+summary: Sintesis ini merangkum benang merah antara empat makalah riset yang tersimpan di knowledge/raw/,
+  mulai dari lahirnya Arsitektur Transformer, upaya demokratisasi pemahamannya lew...
+wiki_path: wiki/syntheses/evolusi-transformer-ke-kuantisasi-sub-1-bit.md
+tags:
+- sintesis
+- transformer
+- visualisasi
+- kuantisasi
+- sub-1-bit
+sources:
+- path: raw/arXiv-1706.03762v7/ms.tex
+  title: Attention Is All You Need
+  credibility: high
+- path: raw/arXiv-2408.04619v2/main.tex
+  title: Transformer Explainer
+  credibility: high
+- path: raw/arXiv-2506.13771v5/main.tex
+  title: LittleBit
+  credibility: high
+- path: raw/arXiv-2603.00042v2/main.tex
+  title: LittleBit-2
+  credibility: high
+updated_at: '2026-12-04T14:48:00Z'

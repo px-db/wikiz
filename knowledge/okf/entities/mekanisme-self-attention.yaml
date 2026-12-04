@@ -1,0 +1,25 @@
+id: okf:concept:mekanisme-self-attention
+slug: mekanisme-self-attention
+title: Mekanisme Self-Attention
+type: concept
+status: verified
+confidence: 0.96
+summary: Mekanisme Self-Attention memetakan himpunan vektor query ($Q$), key ($K$), dan value ($V$) yang
+  berasal dari urutan yang sama untuk menghitung representasi kontekstual setiap to...
+wiki_path: wiki/concepts/mekanisme-self-attention.md
+tags:
+- self-attention
+- multi-head-attention
+- transformer
+- qkv
+sources:
+- path: raw/arXiv-1706.03762v7/model_architecture.tex
+  title: Attention Is All You Need — Model Architecture
+  credibility: high
+- path: raw/arXiv-1706.03762v7/why_self_attention.tex
+  title: Attention Is All You Need — Why Self-Attention
+  credibility: high
+- path: raw/arXiv-2408.04619v2/main.tex
+  title: Transformer Explainer (Cho et al., CHI '26)
+  credibility: high
+updated_at: '2026-12-04T14:48:00Z'

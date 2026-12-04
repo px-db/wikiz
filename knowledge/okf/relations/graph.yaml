@@ -1,6 +1,46 @@
 version: '1.0'
-updated_at: '2026-12-04T13:00:00Z'
+updated_at: '2026-12-04T14:48:00Z'
 edges:
+- source: okf:concept:arsitektur-transformer
+  target: okf:concept:kuantisasi-sub-1-bit
+  type: relates_to
+  note: Pertumbuhan skala LLM berbasis Transformer memicu kebutuhan kompresi memori sub-1-bit
+  origin: frontmatter
+- source: okf:concept:arsitektur-transformer
+  target: okf:concept:mekanisme-self-attention
+  type: depends_on
+  note: Transformer menggantikan lapisan rekuren dan konvolusi sepenuhnya dengan mekanisme self-attention
+  origin: frontmatter
+- source: okf:concept:arsitektur-transformer
+  target: okf:synthesis:evolusi-transformer-ke-kuantisasi-sub-1-bit
+  type: relates_to
+  note: Tautan wikilink dari arsitektur-transformer
+  origin: wikilink
+- source: okf:concept:arsitektur-transformer
+  target: okf:system:transformer-explainer
+  type: relates_to
+  note: Transformer Explainer memvisualisasikan varian decoder-only Transformer (GPT-2) secara interaktif
+  origin: frontmatter
+- source: okf:concept:kuantisasi-sub-1-bit
+  target: okf:concept:arsitektur-transformer
+  type: relates_to
+  note: Kuantisasi sub-1-bit menekan kebutuhan VRAM pada bobot blok linear Transformer
+  origin: frontmatter
+- source: okf:concept:kuantisasi-sub-1-bit
+  target: okf:synthesis:evolusi-transformer-ke-kuantisasi-sub-1-bit
+  type: relates_to
+  note: Tautan wikilink dari kuantisasi-sub-1-bit
+  origin: wikilink
+- source: okf:concept:kuantisasi-sub-1-bit
+  target: okf:system:littlebit
+  type: relates_to
+  note: LittleBit merealisasikan kompresi hingga 0,1 BPW lewat faktorisasi laten biner
+  origin: frontmatter
+- source: okf:concept:kuantisasi-sub-1-bit
+  target: okf:system:littlebit-2
+  type: relates_to
+  note: LittleBit-2 merumuskan syarat teoretis Spectral Break-Even Condition untuk sub-1-bit
+  origin: frontmatter
 - source: okf:concept:llm-wiki
   target: okf:concept:open-knowledge-format
   type: relates_to
@@ -15,6 +55,22 @@ edges:
   target: okf:synthesis:perbandingan-llm-wiki-dan-rag
   type: derived_from
   note: Menjadi dasar perbandingan antara pendekatan LLM Wiki dan RAG tradisional
+  origin: frontmatter
+- source: okf:concept:mekanisme-self-attention
+  target: okf:concept:arsitektur-transformer
+  type: part_of
+  note: Komponen komputasi inti di dalam setiap blok encoder dan decoder Transformer
+  origin: frontmatter
+- source: okf:concept:mekanisme-self-attention
+  target: okf:synthesis:evolusi-transformer-ke-kuantisasi-sub-1-bit
+  type: relates_to
+  note: Tautan wikilink dari mekanisme-self-attention
+  origin: wikilink
+- source: okf:concept:mekanisme-self-attention
+  target: okf:system:transformer-explainer
+  type: relates_to
+  note: Proyeksi Query, Key, Value dan pola atensi antar-token divisualisasikan secara interaktif di Transformer
+    Explainer
   origin: frontmatter
 - source: okf:concept:open-knowledge-format
   target: okf:concept:llm-wiki
@@ -36,6 +92,36 @@ edges:
   type: depends_on
   note: Bergantung pada skema frontmatter dan entitas OKF
   origin: frontmatter
+- source: okf:synthesis:evolusi-transformer-ke-kuantisasi-sub-1-bit
+  target: okf:concept:arsitektur-transformer
+  type: derived_from
+  note: Fondasi arsitektur jaringan saraf berbasis atensi penuh
+  origin: frontmatter
+- source: okf:synthesis:evolusi-transformer-ke-kuantisasi-sub-1-bit
+  target: okf:concept:kuantisasi-sub-1-bit
+  type: relates_to
+  note: Tautan wikilink dari evolusi-transformer-ke-kuantisasi-sub-1-bit
+  origin: wikilink
+- source: okf:synthesis:evolusi-transformer-ke-kuantisasi-sub-1-bit
+  target: okf:concept:mekanisme-self-attention
+  type: derived_from
+  note: Operasi Q/K/V paralel yang menjadi pusat baik untuk interpretabilitas maupun kompresi KV-cache
+  origin: frontmatter
+- source: okf:synthesis:evolusi-transformer-ke-kuantisasi-sub-1-bit
+  target: okf:system:littlebit
+  type: derived_from
+  note: Membawa LLM berbasis Transformer ke rezim memori sub-1-bit
+  origin: frontmatter
+- source: okf:synthesis:evolusi-transformer-ke-kuantisasi-sub-1-bit
+  target: okf:system:littlebit-2
+  type: derived_from
+  note: Menyempurnakan faktorisasi laten biner melalui penyelarasan geometri spektral
+  origin: frontmatter
+- source: okf:synthesis:evolusi-transformer-ke-kuantisasi-sub-1-bit
+  target: okf:system:transformer-explainer
+  type: derived_from
+  note: Menjembatani kompleksitas Transformer bagi pembelajar non-ahli
+  origin: frontmatter
 - source: okf:synthesis:perbandingan-llm-wiki-dan-rag
   target: okf:concept:llm-wiki
   type: extends
@@ -50,4 +136,50 @@ edges:
   target: okf:guide:alur-kerja-wikiz
   type: relates_to
   note: Tautan wikilink dari perbandingan-llm-wiki-dan-rag
+  origin: wikilink
+- source: okf:system:littlebit
+  target: okf:concept:kuantisasi-sub-1-bit
+  type: implements
+  note: Mengimplementasikan kompresi sub-1-bit hingga 0,1 BPW berbasis faktorisasi matriks laten
+  origin: frontmatter
+- source: okf:system:littlebit
+  target: okf:synthesis:evolusi-transformer-ke-kuantisasi-sub-1-bit
+  type: relates_to
+  note: Tautan wikilink dari littlebit
+  origin: wikilink
+- source: okf:system:littlebit
+  target: okf:system:littlebit-2
+  type: relates_to
+  note: LittleBit-2 menyempurnakan fase inisialisasi LittleBit melalui Joint-ITQ untuk mengatasi misalignment
+    geometri
+  origin: frontmatter
+- source: okf:system:littlebit-2
+  target: okf:concept:kuantisasi-sub-1-bit
+  type: implements
+  note: Memaksimalkan Spectral Energy Gain agar aproksimasi Low-Rank Binary unggul di lebih banyak lapisan
+  origin: frontmatter
+- source: okf:system:littlebit-2
+  target: okf:synthesis:evolusi-transformer-ke-kuantisasi-sub-1-bit
+  type: relates_to
+  note: Tautan wikilink dari littlebit-2
+  origin: wikilink
+- source: okf:system:littlebit-2
+  target: okf:system:littlebit
+  type: extends
+  note: Memperbaiki inisialisasi LittleBit tanpa mengubah grafik komputasi saat inferensi
+  origin: frontmatter
+- source: okf:system:transformer-explainer
+  target: okf:concept:arsitektur-transformer
+  type: relates_to
+  note: Menjelaskan struktur decoder-only Transformer secara visual dan interaktif
+  origin: frontmatter
+- source: okf:system:transformer-explainer
+  target: okf:concept:mekanisme-self-attention
+  type: depends_on
+  note: Memvisualisasikan alur Query, Key, Value, serta skor atensi antar-token secara real-time
+  origin: frontmatter
+- source: okf:system:transformer-explainer
+  target: okf:synthesis:evolusi-transformer-ke-kuantisasi-sub-1-bit
+  type: relates_to
+  note: Tautan wikilink dari transformer-explainer
   origin: wikilink
