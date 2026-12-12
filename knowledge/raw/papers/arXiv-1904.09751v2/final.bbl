@@ -1,0 +1,253 @@
+\begin{thebibliography}{34}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Ackley et~al.(1985)Ackley, Hinton, and Sejnowski]{ackley1985learning}
+David~H Ackley, Geoffrey~E Hinton, and Terrence~J Sejnowski.
+\newblock A learning algorithm for boltzmann machines.
+\newblock \emph{Cognitive science}, 9\penalty0 (1):\penalty0 147--169, 1985.
+
+\bibitem[Bahdanau et~al.(2015)Bahdanau, Cho, and Bengio]{Bahdanau2015NeuralMT}
+Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Bengio.
+\newblock Neural machine translation by jointly learning to align and
+  translate.
+\newblock \emph{Proceedings of the 2015 International Conference on Learning
+  Representations}, 2015.
+
+\bibitem[Caccia et~al.(2018)Caccia, Caccia, Fedus, Larochelle, Pineau, and
+  Charlin]{caccia2018GANs}
+Massimo Caccia, Lucas Caccia, William Fedus, Hugo Larochelle, Joelle Pineau,
+  and Laurent Charlin.
+\newblock Language gans falling short.
+\newblock In \emph{Critiquing and Correcting Trends in Machine Learning:
+  NeurIPS 2018 Workshop}, 2018.
+\newblock URL \url{http://arxiv.org/abs/1811.02549}.
+
+\bibitem[Chen et~al.(2018)Chen, Gilroy, Maletti, May, and
+  Knight]{chen-etal-2018-recurrent}
+Yining Chen, Sorcha Gilroy, Andreas Maletti, Jonathan May, and Kevin Knight.
+\newblock Recurrent neural networks as weighted language recognizers.
+\newblock In \emph{Proceedings of the 2018 Conference of the North {A}merican
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies, Volume 1 (Long Papers)}, pp.\  2261--2271, New Orleans,
+  Louisiana, June 2018.
+
+\bibitem[Clark et~al.(2018)Clark, Ji, and Smith]{clark2018-neural}
+Elizabeth Clark, Yangfeng Ji, and Noah~A. Smith.
+\newblock Neural text generation in stories using entity representations as
+  context.
+\newblock In \emph{Proceedings of the 2018 Conference of the North {A}merican
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies, Volume 1 (Long Papers)}, pp.\  2250--2260, New Orleans,
+  Louisiana, June 2018.
+
+\bibitem[Dauphin et~al.(2017)Dauphin, Fan, Auli, and
+  Grangier]{dauphin2017language}
+Yann~N Dauphin, Angela Fan, Michael Auli, and David Grangier.
+\newblock Language modeling with gated convolutional networks.
+\newblock In \emph{Proceedings of the 34th International Conference on Machine
+  Learning}, pp.\  933--941, 2017.
+
+\bibitem[Fan et~al.(2018)Fan, Lewis, and Dauphin]{fan2018hierarchical}
+Angela Fan, Mike Lewis, and Yann Dauphin.
+\newblock Hierarchical neural story generation.
+\newblock In \emph{Proceedings of the 56th Annual Meeting of the Association
+  for Computational Linguistics (Volume 1: Long Papers)}, volume~1, pp.\
+  889--898, 2018.
+
+\bibitem[Ficler \& Goldberg(2017)Ficler and Goldberg]{ficler2017controlling}
+Jessica Ficler and Yoav Goldberg.
+\newblock Controlling linguistic style aspects in neural language generation.
+\newblock In \emph{Proceedings of the Workshop on Stylistic Variation}, pp.\
+  94--104, 2017.
+
+\bibitem[Grice(1975)]{Grice1975}
+H~Paul Grice.
+\newblock Logic and conversation.
+\newblock In P~Cole and J~L Morgan (eds.), \emph{Speech Acts}, volume~3 of
+  \emph{Syntax and Semantics}, pp.\  41--58. Academic Press, 1975.
+
+\bibitem[Hashimoto et~al.(2019)Hashimoto, Zhang, and
+  Liang]{hashimoto20190unifying}
+Tatsunori~B. Hashimoto, Hugh Zhang, and Percy Liang.
+\newblock Unifying human and statistical evaluation for natural language
+  generation.
+\newblock In \emph{Proceedings of the 2019 Conference of the North {A}merican
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies}, 2019.
+
+\bibitem[Holtzman et~al.(2018)Holtzman, Buys, Forbes, Bosselut, Golub, and
+  Choi]{holtzman2018l2w}
+Ari Holtzman, Jan Buys, Maxwell Forbes, Antoine Bosselut, David Golub, and
+  Yejin Choi.
+\newblock Learning to write with cooperative discriminators.
+\newblock In \emph{Proceedings of the Association for Computational
+  Linguistics}, 2018.
+
+\bibitem[Koehn \& Knowles(2017)Koehn and Knowles]{koehn2017six}
+Philipp Koehn and Rebecca Knowles.
+\newblock Six challenges for neural machine translation.
+\newblock In \emph{Proceedings of the First Workshop on Neural Machine
+  Translation}, pp.\  28--39, 2017.
+
+\bibitem[Kulikov et~al.(2019)Kulikov, Miller, Cho, and
+  Weston]{kulikov2018importance}
+Ilya Kulikov, Alexander~H Miller, Kyunghyun Cho, and Jason Weston.
+\newblock Importance of search and evaluation strategies in neural dialogue
+  modeling.
+\newblock \emph{International Conference on Natural Language Generation}, 2019.
+
+\bibitem[Li et~al.(2016{\natexlab{a}})Li, Monroe, and Jurafsky]{li2016decoding}
+Jiwei Li, Will Monroe, and Dan Jurafsky.
+\newblock A simple, fast diverse decoding algorithm for neural generation.
+\newblock \emph{arXiv preprint arXiv:1611.08562}, 2016{\natexlab{a}}.
+
+\bibitem[Li et~al.(2016{\natexlab{b}})Li, Monroe, Ritter, Jurafsky, Galley, and
+  Gao]{li2016deep}
+Jiwei Li, Will Monroe, Alan Ritter, Dan Jurafsky, Michel Galley, and Jianfeng
+  Gao.
+\newblock Deep reinforcement learning for dialogue generation.
+\newblock In \emph{Proceedings of the 2016 Conference on Empirical Methods in
+  Natural Language Processing}, pp.\  1192--1202, 2016{\natexlab{b}}.
+
+\bibitem[Luong et~al.(2015)Luong, Pham, and Manning]{luong2015effective}
+Thang Luong, Hieu Pham, and Christopher~D Manning.
+\newblock Effective approaches to attention-based neural machine translation.
+\newblock In \emph{Proceedings of the 2015 Conference on Empirical Methods in
+  Natural Language Processing}, pp.\  1412--1421, 2015.
+
+\bibitem[Nallapati et~al.(2016)Nallapati, Zhou, dos Santos, Gulcehre, and
+  Xiang]{nallapati2016abstractive}
+Ramesh Nallapati, Bowen Zhou, Cicero dos Santos, Caglar Gulcehre, and Bing
+  Xiang.
+\newblock Abstractive text summarization using sequence-to-sequence rnns and
+  beyond.
+\newblock In \emph{Proceedings of The 20th SIGNLL Conference on Computational
+  Natural Language Learning}, pp.\  280--290, 2016.
+
+\bibitem[{Pal} et~al.(2006){Pal}, {Sutton}, and {McCallum}]{1661342}
+Chris {Pal}, Charles {Sutton}, and Andrew {McCallum}.
+\newblock Sparse forward-backward using minimum divergence beams for fast
+  training of conditional random fields.
+\newblock In \emph{2006 IEEE International Conference on Acoustics Speech and
+  Signal Processing Proceedings}, volume~5, May 2006.
+
+\bibitem[Peng et~al.(2018)Peng, Ghazvininejad, May, and
+  Knight]{peng2018-towards}
+Nanyun Peng, Marjan Ghazvininejad, Jonathan May, and Kevin Knight.
+\newblock Towards controllable story generation.
+\newblock In \emph{Proceedings of the First Workshop on Storytelling}, pp.\
+  43--49, New Orleans, Louisiana, June 2018.
+\newblock \doi{10.18653/v1/W18-1505}.
+
+\bibitem[Piantadosi(2014)]{piantadosi2014zipf}
+Steven~T Piantadosi.
+\newblock Zipf’s word frequency law in natural language: A critical review
+  and future directions.
+\newblock \emph{Psychonomic bulletin \& review}, 21\penalty0 (5):\penalty0
+  1112--1130, 2014.
+
+\bibitem[Radford et~al.(2018)Radford, Narasimhan, Salimans, and
+  Sutskever]{radford2018improving}
+Alec Radford, Karthik Narasimhan, Tim Salimans, and Ilya Sutskever.
+\newblock Improving language understanding by generative pre-training, 2018.
+\newblock URL
+  \url{https://s3-us-west-2.amazonaws.com/openai-assets/research-covers/language-unsupervised/language_understanding_paper.pdf}.
+\newblock Unpublished manuscript.
+
+\bibitem[Radford et~al.(2019)Radford, Wu, Child, Luan, Amodei, and
+  Sutskever]{radford2019BetterLMs}
+Alec Radford, Jeffrey Wu, Rewon Child, David Luan, Dario Amodei, and Ilya
+  Sutskever.
+\newblock Language models are unsupervised multitask learners, February 2019.
+\newblock URL
+  \url{https://d4mucfpksywv.cloudfront.net/better-language-models/language_models_are_unsupervised_multitask_learners.pdf}.
+\newblock Unpublished manuscript.
+
+\bibitem[Semeniuta et~al.(2018)Semeniuta, Severyn, and
+  Gelly]{semeniuta2018accurate}
+Stanislau Semeniuta, Aliaksei Severyn, and Sylvain Gelly.
+\newblock On accurate evaluation of gans for language generation.
+\newblock \emph{arXiv preprint arXiv:1806.04936}, 2018.
+
+\bibitem[Shen et~al.(2017)Shen, Lei, Barzilay, and Jaakkola]{shen2017style}
+Tianxiao Shen, Tao Lei, Regina Barzilay, and Tommi Jaakkola.
+\newblock Style transfer from non-parallel text by cross-alignment.
+\newblock In \emph{Advances in neural information processing systems}, pp.\
+  6830--6841, 2017.
+
+\bibitem[Stahlberg \& Byrne(2019)Stahlberg and Byrne]{stahlberg2019nmt}
+Felix Stahlberg and Bill Byrne.
+\newblock On nmt search errors and model errors: Cat got your tongue?
+\newblock In \emph{Proceedings of the 2019 Conference on Empirical Methods in
+  Natural Language Processing and the 9th International Joint Conference on
+  Natural Language Processing (EMNLP-IJCNLP)}, pp.\  3347--3353, 2019.
+
+\bibitem[Sundermeyer et~al.(2012)Sundermeyer, Schl{\"u}ter, and
+  Ney]{sundermeyer2012lstm}
+Martin Sundermeyer, Ralf Schl{\"u}ter, and Hermann Ney.
+\newblock Lstm neural networks for language modeling.
+\newblock In \emph{Thirteenth annual conference of the international speech
+  communication association}, 2012.
+
+\bibitem[Tevet et~al.(2019)Tevet, Habib, Shwartz, and Berant]{Tevet2018GanLMs}
+Guy Tevet, Gavriel Habib, Vered Shwartz, and Jonathan Berant.
+\newblock Evaluating text gans as language models.
+\newblock \emph{Proceedings of the 2019 Conference of the North American
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies, Volume 1 (Long and Short Papers)}, pp.\  2241--2247, 2019.
+
+\bibitem[Vaswani et~al.(2017)Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez,
+  Kaiser, and Polosukhin]{vaswani2017attention}
+Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones,
+  Aidan~N Gomez, {\L}ukasz Kaiser, and Illia Polosukhin.
+\newblock Attention is all you need.
+\newblock In \emph{Advances in Neural Information Processing Systems}, pp.\
+  5998--6008, 2017.
+
+\bibitem[Vijayakumar et~al.(2018)Vijayakumar, Cogswell, Selvaraju, Sun, Lee,
+  Crandall, and Batra]{vijayakumar2018diverse}
+Ashwin~K. Vijayakumar, Michael Cogswell, Ramprasaath~R. Selvaraju, Qing Sun,
+  Stefan Lee, David Crandall, and Dhruv Batra.
+\newblock Diverse beam search for improved description of complex scenes.
+\newblock In \emph{Thirty-Second AAAI Conference on Artificial Intelligence},
+  2018.
+
+\bibitem[Welleck et~al.(2020)Welleck, Kulikov, Roller, Dinan, Cho, and
+  Weston]{welleck2019neural}
+Sean Welleck, Ilia Kulikov, Stephen Roller, Emily Dinan, Kyunghyun Cho, and
+  Jason Weston.
+\newblock Neural text generation with unlikelihood training.
+\newblock In \emph{Proceedings of the International Conference on Learning
+  Representations (ICLR)}, 2020.
+
+\bibitem[Wiseman et~al.(2017)Wiseman, Shieber, and Rush]{wiseman2017challenges}
+Sam Wiseman, Stuart Shieber, and Alexander Rush.
+\newblock Challenges in data-to-document generation.
+\newblock In \emph{Proceedings of the 2017 Conference on Empirical Methods in
+  Natural Language Processing}, pp.\  2253--2263, Copenhagen, Denmark,
+  September 2017.
+
+\bibitem[Xu et~al.(2018)Xu, Ren, Lin, and Sun]{xu2018diversity}
+Jingjing Xu, Xuancheng Ren, Junyang Lin, and Xu~Sun.
+\newblock Diversity-promoting gan: A cross-entropy based generative adversarial
+  network for diversified text generation.
+\newblock In \emph{Proceedings of the 2018 Conference on Empirical Methods in
+  Natural Language Processing}, pp.\  3940--3949, Brussels, Belgium, oct 2018.
+
+\bibitem[Yu et~al.(2017)Yu, Zhang, Wang, and Yu]{Yu2017SeqGAN}
+Lantao Yu, Weinan Zhang, Jun Wang, and Yong Yu.
+\newblock Seqgan: Sequence generative adversarial nets with policy gradient.
+\newblock In \emph{AAAI}, 2017.
+
+\bibitem[Zhu et~al.(2018)Zhu, Lu, Zheng, Guo, Zhang, Wang, and
+  Yu]{zhu2018texygen}
+Yaoming Zhu, Sidi Lu, Lei Zheng, Jiaxian Guo, Weinan Zhang, Jun Wang, and Yong
+  Yu.
+\newblock Texygen: A benchmarking platform for text generation models.
+\newblock \emph{SIGIR}, 2018.
+
+\end{thebibliography}

@@ -1,0 +1,196 @@
+\begin{thebibliography}{}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+
+\bibitem[{Artetxe et~al.(2017)Artetxe, Labaka, Agirre, and Cho}]{mikel2017}
+Mikel Artetxe, Gorka Labaka, Eneko Agirre, and Kyunghyun Cho. 2017.
+\newblock Unsupervised neural machine translation.
+\newblock {\em arXive preprint arXiv:1710.11041\/} .
+
+\bibitem[{Bahdanau et~al.(2014)Bahdanau, Cho, and Bengio}]{bahdanau2014neural}
+Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Bengio. 2014.
+\newblock Neural machine translation by jointly learning to align and
+  translate.
+\newblock {\em arXiv preprint arXiv:1409.0473\/} .
+
+\bibitem[{Belinkov and Bisk(2017)}]{belinkov2017}
+Yonatan Belinkov and Yonatan Bisk. 2017.
+\newblock Synthetic and natural noise both break neural machine translation.
+\newblock {\em arXive preprint arXiv:1711.02173\/} .
+
+\bibitem[{Chan et~al.(2016)Chan, Zhang, Le, and Jaitly}]{chan2016latent}
+William Chan, Yu~Zhang, Quoc Le, and Navdeep Jaitly. 2016.
+\newblock Latent sequence decompositions.
+\newblock {\em arXiv preprint arXiv:1610.03035\/} .
+
+\bibitem[{Chitnis and DeNero(2015)}]{chitnis2015variable}
+Rohan Chitnis and John DeNero. 2015.
+\newblock Variable-length word encodings for neural translation models.
+\newblock In {\em Proc. of EMNLP\/}. pages 2088--2093.
+
+\bibitem[{Denkowski and Neubig(2017)}]{denkowski2017stronger}
+Michael Denkowski and Graham Neubig. 2017.
+\newblock Stronger baselines for trustable results in neural machine
+  translation.
+\newblock {\em Proc. of Workshop on Neural Machine Translation\/} .
+
+\bibitem[{Gage(1994)}]{gage1994}
+Philip Gage. 1994.
+\newblock A new algorithm for data compression.
+\newblock {\em C Users J.\/} 12(2):23--38.
+
+\bibitem[{Gehring et~al.(2017)Gehring, Auli, Grangier, Yarats, and
+  Dauphin}]{gehring2017convolutional}
+Jonas Gehring, Michael Auli, David Grangier, Denis Yarats, and Yann~N Dauphin.
+  2017.
+\newblock Convolutional sequence to sequence learning.
+\newblock {\em arXiv preprint arXiv:1705.03122\/} .
+
+\bibitem[{Goodfellow et~al.(2015)Goodfellow, Shlens, and
+  Szegedy}]{goodfellow2015}
+Ian Goodfellow, Jonathon Shlens, and Christian Szegedy. 2015.
+\newblock Explaining and harnessing adversarial examples.
+\newblock In {\em Proc. of ICLR\/}.
+
+\bibitem[{Iyyer et~al.(2015)Iyyer, Manjunatha, Boyd-Graber, and
+  Daum{\'e}~III}]{iyyer2015deep}
+Mohit Iyyer, Varun Manjunatha, Jordan Boyd-Graber, and Hal Daum{\'e}~III. 2015.
+\newblock Deep unordered composition rivals syntactic methods for text
+  classification.
+\newblock In {\em Proc. of ACL\/}.
+
+\bibitem[{Kingma and Adam(2014)}]{kingma6980method}
+Diederik~P Kingma and Jimmy~Ba Adam. 2014.
+\newblock A method for stochastic optimization.
+\newblock {\em arXiv preprint arXiv:1412.6980\/} .
+
+\bibitem[{Koehn(2004)}]{koehn2004statistical}
+Philipp Koehn. 2004.
+\newblock Statistical significance tests for machine translation evaluation.
+\newblock In {\em Proc. of EMNLP\/}.
+
+\bibitem[{Lample et~al.(2017)Lample, Denoyer, and Ranzato}]{guillaume2017}
+Guillaume Lample, Ludovic Denoyer, and Marc'Aurelio Ranzato. 2017.
+\newblock Unsupervised machine translation using monolingual corpora only.
+\newblock {\em arXive preprint arXiv:1711.00043\/} .
+
+\bibitem[{Luong et~al.(2015)Luong, Pham, and Manning}]{luong2015effective}
+Minh-Thang Luong, Hieu Pham, and Christopher~D Manning. 2015.
+\newblock Effective approaches to attention-based neural machine translation.
+\newblock In {\em Proc of EMNLP\/}.
+
+\bibitem[{Nagata(1994)}]{nagata1994stochastic}
+Masaaki Nagata. 1994.
+\newblock A stochastic japanese morphological analyzer using a forward-dp
+  backward-a* n-best search algorithm.
+\newblock In {\em Proc. of COLING\/}.
+
+\bibitem[{Nakazawa et~al.(2017)Nakazawa, Higashiyama, Ding, Mino, Goto, Kazawa,
+  Oda, Neubig, and Kurohashi}]{nakazawa2017overview}
+Toshiaki Nakazawa, Shohei Higashiyama, Chenchen Ding, Hideya Mino, Isao Goto,
+  Hideto Kazawa, Yusuke Oda, Graham Neubig, and Sadao Kurohashi. 2017.
+\newblock Overview of the 4th workshop on asian translation.
+\newblock In {\em Proceedings of the 4th Workshop on Asian Translation
+  (WAT2017)\/}. pages 1--54.
+
+\bibitem[{Nong et~al.(2009)Nong, Zhang, and Chan}]{nong2009linear}
+Ge~Nong, Sen Zhang, and Wai~Hong Chan. 2009.
+\newblock Linear suffix array construction by almost pure induced-sorting.
+\newblock In {\em Proc. of DCC\/}.
+
+\bibitem[{Papineni et~al.(2002)Papineni, Roukos, Ward, and
+  Zhu}]{papineni2002bleu}
+Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu. 2002.
+\newblock Bleu: a method for automatic evaluation of machine translation.
+\newblock In {\em Proc. of ACL\/}.
+
+\bibitem[{Rush et~al.(2015)Rush, Chopra, and Weston}]{rush2015neural}
+Alexander~M Rush, Sumit Chopra, and Jason Weston. 2015.
+\newblock A neural attention model for abstractive sentence summarization.
+\newblock In {\em Proc. of EMNLP\/}.
+
+\bibitem[{Schuster and Nakajima(2012)}]{schuster2012japanese}
+Mike Schuster and Kaisuke Nakajima. 2012.
+\newblock Japanese and korean voice search.
+\newblock In {\em Proc. of ICASSP\/}.
+
+\bibitem[{Scott(2002)}]{scott2002bayesian}
+Steven~L Scott. 2002.
+\newblock Bayesian methods for hidden markov models: Recursive computing in the
+  21st century.
+\newblock {\em Journal of the American Statistical Association\/} .
+
+\bibitem[{Sennrich et~al.(2016)Sennrich, Haddow, and Birch}]{sennrichneural}
+Rico Sennrich, Barry Haddow, and Alexandra Birch. 2016.
+\newblock Neural machine translation of rare words with subword units.
+\newblock In {\em Proc. of ACL\/}.
+
+\bibitem[{Sperber et~al.(2017)Sperber, Neubig, Niehues, and
+  Waibel}]{sperber2017neural}
+Matthias Sperber, Graham Neubig, Jan Niehues, and Alex Waibel. 2017.
+\newblock Neural lattice-to-sequence models for uncertain inputs.
+\newblock In {\em Proc. of EMNLP\/}.
+
+\bibitem[{Srivastava et~al.(2014)Srivastava, Hinton, Krizhevsky, Sutskever, and
+  Salakhutdinov}]{srivastava2014dropout}
+Nitish Srivastava, Geoffrey~E Hinton, Alex Krizhevsky, Ilya Sutskever, and
+  Ruslan Salakhutdinov. 2014.
+\newblock Dropout: a simple way to prevent neural networks from overfitting.
+\newblock {\em JMLR\/} 15(1).
+
+\bibitem[{Su et~al.(2017)Su, Tan, Xiong, Ji, Shi, and Liu}]{su2017lattice}
+Jinsong Su, Zhixing Tan, De~yi Xiong, Rongrong Ji, Xiaodong Shi, and Yang Liu.
+  2017.
+\newblock Lattice-based recurrent neural network encoders for neural machine
+  translation.
+\newblock In {\em AAAI\/}. pages 3302--3308.
+
+\bibitem[{Tai et~al.(2015)Tai, Socher, and Manning}]{tai2015improved}
+Kai~Sheng Tai, Richard Socher, and Christopher~D Manning. 2015.
+\newblock Improved semantic representations from tree-structured long
+  short-term memory networks.
+\newblock {\em Proc. of ACL\/} .
+
+\bibitem[{Vaswani et~al.(2017)Vaswani, Shazeer, Parmar, Uszkoreit, Jones,
+  Gomez, Kaiser, and Polosukhin}]{ashish2017google}
+Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones,
+  Aidan~N. Gomez, Lukasz Kaiser, and Illia Polosukhin. 2017.
+\newblock Attention is all you need.
+\newblock {\em arXive preprint arXiv:1706.03762\/} .
+
+\bibitem[{Vincent et~al.(2008)Vincent, Larochelle, Bengio, and
+  Manzagol}]{vincent2008extracting}
+Pascal Vincent, Hugo Larochelle, Yoshua Bengio, and Pierre-Antoine Manzagol.
+  2008.
+\newblock Extracting and composing robust features with denoising autoencoders.
+\newblock In {\em Proc. of ICML\/}.
+
+\bibitem[{Vinyals and Le(2015)}]{vinyals20152}
+Oriol Vinyals and Quoc~V. Le. 2015.
+\newblock A neural conversational model.
+\newblock In {\em ICML Deep Learning Workshop\/}.
+
+\bibitem[{Vinyals et~al.(2015)Vinyals, Toshev, Bengio, and Erhan}]{vinyals2015}
+Oriol Vinyals, Alexander Toshev, Samy Bengio, and Dumitru Erhan. 2015.
+\newblock Show and tell: A neural image caption generator.
+\newblock In {\em Computer Vision and Pattern Recognition\/}.
+
+\bibitem[{Viterbi(1967)}]{viterbi67}
+Andrew Viterbi. 1967.
+\newblock Error bounds for convolutional codes and an asymptotically optimum
+  decoding algorithm.
+\newblock {\em IEEE transactions on Information Theory\/} 13(2):260--269.
+
+\bibitem[{Wu et~al.(2016)Wu, Schuster et~al.}]{wu2016google}
+Yonghui Wu, Mike Schuster, et~al. 2016.
+\newblock Google's neural machine translation system: Bridging the gap between
+  human and machine translation.
+\newblock {\em arXiv preprint arXiv:1609.08144\/} .
+
+\bibitem[{Xie et~al.(2017)Xie, Wang, Li, L{\'{e}}vy, Nie, Jurafsky, and
+  Ng}]{xie2017}
+Ziang Xie, Sida~I. Wang, Jiwei Li, Daniel L{\'{e}}vy, Aiming Nie, Dan Jurafsky,
+  and Andrew~Y. Ng. 2017.
+\newblock Data noising as smoothing in neural network language models.
+\newblock In {\em Proc. of ICLR\/}.
+
+\end{thebibliography}

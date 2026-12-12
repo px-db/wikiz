@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# archive
+*.zip
+*.7z
+*.rar
+!db/backup/*.7z
+*.gz

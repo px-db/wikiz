@@ -1,0 +1,189 @@
+\begin{thebibliography}{30}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+
+\bibitem[{Ba et~al.(2016)Ba, Kiros, and Hinton}]{ba2016}
+Jimmy~Lei Ba, Jamie~Ryan Kiros, and Geoffrey~E Hinton. 2016.
+\newblock Layer normalization.
+\newblock \emph{arXiv preprint arXiv:1607.06450}.
+
+\bibitem[{Bahdanau et~al.(2015)Bahdanau, Cho, and Bengio}]{bahdanau14}
+Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Bengio. 2015.
+\newblock Neural machine translation by jointly learning to align and
+  translate.
+\newblock \emph{International Conference on Learning Representation (ICLR)}.
+
+\bibitem[{Bojanowski et~al.(2016)Bojanowski, Grave, Joulin, and
+  Mikolov}]{bojanowski2016}
+Piotr Bojanowski, Edouard Grave, Armand Joulin, and Tomas Mikolov. 2016.
+\newblock Enriching word vectors with subword information.
+\newblock \emph{arXiv preprint arXiv:1607.04606}.
+
+\bibitem[{Chorowski and Jaitly(2016)}]{chorowski2016}
+Jan Chorowski and Navdeep Jaitly. 2016.
+\newblock Towards better decoding and language model integration in sequence to
+  sequence models.
+\newblock \emph{arXiv preprint arXiv:1612.02695}.
+
+\bibitem[{Dauphin et~al.(2017)Dauphin, Fan, Auli, and Grangier}]{dauphin17}
+Yann~N. Dauphin, Angela Fan, Michael Auli, and David Grangier. 2017.
+\newblock Language modeling with gated convolutional networks.
+
+\bibitem[{Gehring et~al.(2017)Gehring, Auli, Grangier, Yarats, and
+  Dauphin}]{gehring17}
+Jonas Gehring, Michael Auli, David Grangier, Denis Yarats, and Yann Dauphin.
+  2017.
+\newblock Convolutional sequence to sequence learning.
+
+\bibitem[{Gulcehre et~al.(2015)Gulcehre, Firat, Xu, Cho, Barrault, Lin,
+  Bougares, Schwenk, and Bengio}]{gulcehre2015}
+Caglar Gulcehre, Orhan Firat, Kelvin Xu, Kyunghyun Cho, Loic Barrault, Huei-Chi
+  Lin, Fethi Bougares, Holger Schwenk, and Yoshua Bengio. 2015.
+\newblock On using monolingual corpora in neural machine translation.
+\newblock \emph{arXiv preprint arXiv:1503.03535}.
+
+\bibitem[{Harrison et~al.(2017)Harrison, Purdy, and Riedl}]{harrison2017toward}
+Brent Harrison, Christopher Purdy, and Mark~O Riedl. 2017.
+\newblock Toward automated story generation with markov chain monte carlo
+  methods and deep neural networks.
+
+\bibitem[{Jain et~al.(2017)Jain, Agrawal, Mishra, Sukhwani, Laha, and
+  Sankaranarayanan}]{jain2017}
+Parag Jain, Priyanka Agrawal, Abhijit Mishra, Mohak Sukhwani, Anirban Laha, and
+  Karthik Sankaranarayanan. 2017.
+\newblock Story generation from sequence of independent short descriptions.
+\newblock \emph{arXiv preprint arXiv:1707.05501}.
+
+\bibitem[{Johnson et~al.(2017)Johnson, Douze, and J{\'e}gou}]{faiss}
+Jeff Johnson, Matthijs Douze, and Herv{\'e} J{\'e}gou. 2017.
+\newblock Billion-scale similarity search with gpus.
+\newblock \emph{arXiv preprint arXiv:1702.08734}.
+
+\bibitem[{Jozefowicz et~al.(2016)Jozefowicz, Vinyals, Schuster, Shazeer, and
+  Wu}]{jozefowicz2016exploring}
+Rafal Jozefowicz, Oriol Vinyals, Mike Schuster, Noam Shazeer, and Yonghui Wu.
+  2016.
+\newblock Exploring the limits of language modeling.
+\newblock \emph{arXiv preprint arXiv:1602.02410}.
+
+\bibitem[{Kiros et~al.(2015)Kiros, Zhu, Salakhutdinov, Zemel, Torralba,
+  Urtasun, and Fidler}]{kiros2015}
+Ryan Kiros, Yukun Zhu, Ruslan Salakhutdinov, Richard~S Zemel, Antonio Torralba,
+  Raquel Urtasun, and Sanja Fidler. 2015.
+\newblock Skip-thought vectors.
+\newblock \emph{arXiv preprint arXiv:1506.06726}.
+
+\bibitem[{Li et~al.(2015{\natexlab{a}})Li, Galley, Brockett, Gao, and
+  Dolan}]{li:2015}
+Jiwei Li, Michel Galley, Chris Brockett, Jianfeng Gao, and Bill Dolan.
+  2015{\natexlab{a}}.
+\newblock A diversity-promoting objective function for neural conversation
+  models.
+\newblock \emph{arXiv preprint arXiv:1510.03055}.
+
+\bibitem[{Li et~al.(2015{\natexlab{b}})Li, Luong, and
+  Jurafsky}]{li2015hierarchical}
+Jiwei Li, Minh-Thang Luong, and Dan Jurafsky. 2015{\natexlab{b}}.
+\newblock A hierarchical neural autoencoder for paragraphs and documents.
+\newblock \emph{arXiv preprint arXiv:1506.01057}.
+
+\bibitem[{Liu et~al.(2018)Liu, Saleh, Pot, Goodrich, Sepassi, Kaiser, and
+  Shazeer}]{liu2018}
+Peter~J. Liu, Mohammad Saleh, Etienne Pot, Ben Goodrich, Ryan Sepassi, Lukasz
+  Kaiser, and Noam Shazeer. 2018.
+\newblock Generating wikipedia by summarizing long sequences.
+\newblock \emph{arXiv preprint arXiv:1801.10198}.
+
+\bibitem[{Martin et~al.(2017)Martin, Ammanabrolu, Hancock, Singh, Harrison, and
+  Riedl}]{martin2017event}
+Lara~J Martin, Prithviraj Ammanabrolu, William Hancock, Shruti Singh, Brent
+  Harrison, and Mark~O Riedl. 2017.
+\newblock Event representations for automated story generation with deep neural
+  nets.
+\newblock \emph{arXiv preprint arXiv:1706.01331}.
+
+\bibitem[{Pascanu et~al.(2013)Pascanu, Mikolov, and Bengio}]{pascanu13}
+Razvan Pascanu, Tomas Mikolov, and Yoshua Bengio. 2013.
+\newblock On the difficulty of training recurrent neural networks.
+\newblock In \emph{ICML}.
+
+\bibitem[{Ramachandran et~al.(2016)Ramachandran, Liu, and
+  Le}]{ramachandran2016}
+Prajit Ramachandran, Peter~J Liu, and Quoc~V Le. 2016.
+\newblock Unsupervised pretraining for sequence to sequence learning.
+\newblock \emph{arXiv preprint arXiv:1611.02683}.
+
+\bibitem[{Roemmele(2016)}]{roemmele2016}
+Melissa Roemmele. 2016.
+\newblock Writing stories with help from recurrent neural networks.
+\newblock In \emph{AAAI}.
+
+\bibitem[{Rush et~al.(2015)Rush, Chopra, and Weston}]{rush2015neural}
+Alexander~M Rush, Sumit Chopra, and Jason Weston. 2015.
+\newblock A neural attention model for abstractive sentence summarization.
+\newblock \emph{arXiv preprint arXiv:1509.00685}.
+
+\bibitem[{Shao et~al.(2017)Shao, Gouws, Britz, Goldie, Strope, and
+  Kurzweil}]{shao2017generating}
+Louis Shao, Stephan Gouws, Denny Britz, Anna Goldie, Brian Strope, and Ray
+  Kurzweil. 2017.
+\newblock Generating long and diverse responses with neural conversation
+  models.
+\newblock \emph{arXiv preprint arXiv:1701.03185}.
+
+\bibitem[{Sriram et~al.(2017)Sriram, Jun, Satheesh, and Coates}]{sriram2017}
+Anuroop Sriram, Heewoo Jun, Sanjeev Satheesh, and Adam Coates. 2017.
+\newblock Cold fusion: Training seq2seq models together with language models.
+\newblock \emph{arXiv preprint arXiv:1708.06426}.
+
+\bibitem[{Sukhbaatar et~al.(2015)Sukhbaatar, Weston, Fergus
+  et~al.}]{sukhbaatar2015end}
+Sainbayar Sukhbaatar, Jason Weston, Rob Fergus, et~al. 2015.
+\newblock End-to-end memory networks.
+\newblock In \emph{Advances in neural information processing systems}, pages
+  2440--2448.
+
+\bibitem[{Sutskever et~al.(2013)Sutskever, Martens, Dahl, and
+  Hinton}]{sutskever13}
+Ilya Sutskever, James Martens, George~E. Dahl, and Geoffrey~E. Hinton. 2013.
+\newblock On the importance of initialization and momentum in deep learning.
+\newblock In \emph{ICML}.
+
+\bibitem[{Sutskever et~al.(2014)Sutskever, Vinyals, and Le}]{sutskever14}
+Ilya Sutskever, Oriol Vinyals, and Quoc~V Le. 2014.
+\newblock Sequence to sequence learning with neural networks.
+\newblock In \emph{Neural Information Processing Systems (NIPS)}.
+
+\bibitem[{Vaswani et~al.(2017)Vaswani, Shazeer, Parmar, Uszkoreit, Jones,
+  Gomez, Kaiser, and Polosukhin}]{vaswani2017}
+Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones,
+  Aidan~N Gomez, {\L}ukasz Kaiser, and Illia Polosukhin. 2017.
+\newblock Attention is all you need.
+\newblock In \emph{Advances in Neural Information Processing Systems}, pages
+  6000--6010.
+
+\bibitem[{Vijayakumar et~al.(2016)Vijayakumar, Cogswell, Selvaraju, Sun, Lee,
+  Crandall, and Batra}]{vijayakumar2016diverse}
+Ashwin~K Vijayakumar, Michael Cogswell, Ramprasath~R Selvaraju, Qing Sun,
+  Stefan Lee, David Crandall, and Dhruv Batra. 2016.
+\newblock Diverse beam search: Decoding diverse solutions from neural sequence
+  models.
+\newblock \emph{arXiv preprint arXiv:1610.02424}.
+
+\bibitem[{Wiseman et~al.(2017)Wiseman, Shieber, and
+  Rush}]{wiseman2017challenges}
+Sam Wiseman, Stuart~M Shieber, and Alexander~M Rush. 2017.
+\newblock Challenges in data-to-document generation.
+\newblock \emph{arXiv preprint arXiv:1707.08052}.
+
+\bibitem[{Yarats and Lewis(2017)}]{yarats2017hierarchical}
+Denis Yarats and Mike Lewis. 2017.
+\newblock Hierarchical text generation and planning for strategic dialogue.
+\newblock \emph{arXiv preprint arXiv:1712.05846}.
+
+\bibitem[{Zhang and Lapata(2014)}]{zhang2014chinese}
+Xingxing Zhang and Mirella Lapata. 2014.
+\newblock Chinese poetry generation with recurrent neural networks.
+\newblock In \emph{Proceedings of the 2014 Conference on Empirical Methods in
+  Natural Language Processing (EMNLP)}, pages 670--680.
+
+\end{thebibliography}

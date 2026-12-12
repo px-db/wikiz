@@ -1,0 +1,308 @@
+\begin{thebibliography}{45}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Abadi~et al.(2016)]{Abadi16}
+Martin Abadi~et al.
+\newblock {Tensorflow}: Large-scale machine learning on heterogeneous
+  distributed systems.
+\newblock \emph{arXiv preprint arXiv:1603.04467}, 2016.
+
+\bibitem[Akrour et~al.(2011)Akrour, Schoenauer, and Sebag]{Akrour11}
+Riad Akrour, Marc Schoenauer, and Michele Sebag.
+\newblock Preference-based policy learning.
+\newblock \emph{Machine learning and knowledge discovery in databases}, pages
+  12--27, 2011.
+
+\bibitem[Akrour et~al.(2012)Akrour, Schoenauer, and Sebag]{Akrour12}
+Riad Akrour, Marc Schoenauer, and Michèle Sebag.
+\newblock {April}: Active preference learning-based reinforcement learning.
+\newblock In \emph{Joint European Conference on Machine Learning and Knowledge
+  Discovery in Databases}, pages 116--131, 2012.
+
+\bibitem[Akrour et~al.(2014)Akrour, Schoenauer, Sebag, and Souplet]{Akrour14}
+Riad Akrour, Marc Schoenauer, Michèle Sebag, and Jean-Christophe Souplet.
+\newblock Programming by feedback.
+\newblock In \emph{International Conference on Machine Learning}, pages
+  1503--1511, 2014.
+
+\bibitem[Amodei et~al.(2016)Amodei, Olah, Steinhardt, Christiano, Schulman, and
+  Mané]{Amodei16}
+Dario Amodei, Chris Olah, Jacob Steinhardt, Paul Christiano, John Schulman, and
+  Dan Mané.
+\newblock Concrete problems in {AI} safety.
+\newblock \emph{arXiv preprint arXiv:1606.06565}, 2016.
+
+\bibitem[Bellemare et~al.(2013)Bellemare, Naddaf, Veness, and
+  Bowling]{Bellemare13}
+Marc~G Bellemare, Yavar Naddaf, Joel Veness, and Michael Bowling.
+\newblock The {A}rcade {L}earning {E}nvironment: An evaluation platform for
+  general agents.
+\newblock \emph{Journal of Artificial Intelligence Research}, 47:\penalty0
+  253--279, 2013.
+
+\bibitem[Bostrom(2014)]{Bostrom14}
+Nick Bostrom.
+\newblock \emph{Superintelligence: Paths, Dangers, Strategies}.
+\newblock Oxford University Press, 2014.
+
+\bibitem[Bradley and Terry(1952)]{Bradley52}
+Ralph~Allan Bradley and Milton~E Terry.
+\newblock Rank analysis of incomplete block designs: {I.} {T}he method of
+  paired comparisons.
+\newblock \emph{Biometrika}, 39\penalty0 (3/4):\penalty0 324--345, 1952.
+
+\bibitem[Brochu et~al.(2010)Brochu, Brochu, and de~Freitas]{Brochu10}
+Eric Brochu, Tyson Brochu, and Nando de~Freitas.
+\newblock A bayesian interactive optimization approach to procedural animation
+  design.
+\newblock In \emph{Proceedings of the 2010 ACM SIGGRAPH/Eurographics Symposium
+  on Computer Animation}, pages 103--112. Eurographics Association, 2010.
+
+\bibitem[Brockman et~al.(2016)Brockman, Cheung, Pettersson, Schneider,
+  Schulman, Tang, and Zaremba]{Brockman16}
+Greg Brockman, Vicki Cheung, Ludwig Pettersson, Jonas Schneider, John Schulman,
+  Jie Tang, and Wojciech Zaremba.
+\newblock {OpenAI} {G}ym.
+\newblock \emph{arXiv preprint arXiv:1606.01540}, 2016.
+
+\bibitem[Daniel et~al.(2014)Daniel, Viering, Metz, Kroemer, and
+  Peters]{Daniel14}
+Christian Daniel, Malte Viering, Jan Metz, Oliver Kroemer, and Jan Peters.
+\newblock Active reward learning.
+\newblock In \emph{Robotics: Science and Systems}, 2014.
+
+\bibitem[Daniel et~al.(2015)Daniel, Kroemer, Viering, Metz, and
+  Peters]{Daniel15}
+Christian Daniel, Oliver Kroemer, Malte Viering, Jan Metz, and Jan Peters.
+\newblock Active reward learning with a novel acquisition function.
+\newblock \emph{Autonomous Robots}, 39\penalty0 (3):\penalty0 389--405, 2015.
+
+\bibitem[El~Asri et~al.(2016)El~Asri, Piot, Geist, Laroche, and
+  Pietquin]{ElAsri16}
+Layla El~Asri, Bilal Piot, Matthieu Geist, Romain Laroche, and Olivier
+  Pietquin.
+\newblock Score-based inverse reinforcement learning.
+\newblock In \emph{International Conference on Autonomous Agents and Multiagent
+  Systems}, pages 457--465, 2016.
+
+\bibitem[Elo(1978)]{Elo78}
+Arpad Elo.
+\newblock \emph{The Rating of Chessplayers, Past and Present}.
+\newblock Arco Pub., 1978.
+
+\bibitem[Finn et~al.(2016)Finn, Levine, and Abbeel]{Finn16}
+Chelsea Finn, Sergey Levine, and Pieter Abbeel.
+\newblock Guided cost learning: Deep inverse optimal control via policy
+  optimization.
+\newblock In \emph{International Conference on Machine Learning}, volume~48,
+  2016.
+
+\bibitem[Finn et~al.(2017)Finn, Yu, Fu, Abbeel, and Levine]{Finn17}
+Chelsea Finn, Tianhe Yu, Justin Fu, Pieter Abbeel, and Sergey Levine.
+\newblock Generalizing skills with semi-supervised reinforcement learning.
+\newblock In \emph{International Conference on Learning Representations}, 2017.
+
+\bibitem[Fürnkranz et~al.(2012)Fürnkranz, Hüllermeier, Cheng, and
+  Park]{Furnkranz12}
+Johannes Fürnkranz, Eyke Hüllermeier, Weiwei Cheng, and Sang-Hyeun Park.
+\newblock Preference-based reinforcement learning: A formal framework and a
+  policy iteration algorithm.
+\newblock \emph{Machine learning}, 89\penalty0 (1-2):\penalty0 123--156, 2012.
+
+\bibitem[Hadfield-Menell et~al.(2016)Hadfield-Menell, Russell, Abbeel, and
+  Dragan]{CIRL}
+Dylan Hadfield-Menell, Stuart Russell, Pieter Abbeel, and Anca Dragan.
+\newblock Cooperative inverse reinforcement learning.
+\newblock In \emph{Advances in Neural Information Processing Systems}, pages
+  3909--3917, 2016.
+
+\bibitem[Hester et~al.(2017)Hester, Vecerik, Pietquin, Lanctot, Schaul, Piot,
+  Sendonaris, Dulac-Arnold, Osband, Agapiou, Leibo, and Gruslys]{Hester17}
+Todd Hester, Matej Vecerik, Olivier Pietquin, Marc Lanctot, Tom Schaul, Bilal
+  Piot, Andrew Sendonaris, Gabriel Dulac-Arnold, Ian Osband, John Agapiou,
+  Joel~Z Leibo, and Audrunas Gruslys.
+\newblock Learning from demonstrations for real world reinforcement learning.
+\newblock \emph{arXiv preprint arXiv:1704.03732}, 2017.
+
+\bibitem[Ho and Ermon(2016)]{Ho16}
+Jonathan Ho and Stefano Ermon.
+\newblock Generative adversarial imitation learning.
+\newblock In \emph{Advances in Neural Information Processing Systems}, pages
+  4565--4573, 2016.
+
+\bibitem[Knox and Stone(2009)]{Knox09}
+W~Bradley Knox and Peter Stone.
+\newblock Interactively shaping agents via human reinforcement: The {TAMER}
+  framework.
+\newblock In \emph{International Conference on Knowledge Capture}, pages 9--16,
+  2009.
+
+\bibitem[Knox and Stone(2013)]{Knox13}
+W.~Bradley Knox and Peter Stone.
+\newblock Learning non-myopically from human-generated reward.
+\newblock In Jihie Kim, Jeffrey Nichols, and Pedro~A. Szekely, editors,
+  \emph{IUI}, pages 191--202. ACM, 2013.
+\newblock ISBN 978-1-4503-1965-2.
+\newblock URL \url{http://doi.acm.org/10.1145/2449396}.
+
+\bibitem[Knox(2012)]{Knox12}
+William~Bradley Knox.
+\newblock \emph{Learning from human-generated reward}.
+\newblock PhD thesis, University of Texas at Austin, 2012.
+
+\bibitem[Krueger et~al.(2016)Krueger, Leike, Evans, and Salvatier]{Krueger16}
+David Krueger, Jan Leike, Owain Evans, and John Salvatier.
+\newblock Active reinforcement learning: Observing rewards at a cost.
+\newblock In \emph{Future of Interactive Learning Machines, NIPS Workshop},
+  2016.
+
+\bibitem[Luce(2005)]{Luce05}
+R~Duncan Luce.
+\newblock \emph{Individual choice behavior: A theoretical analysis}.
+\newblock Courier Corporation, 2005.
+
+\bibitem[MacGlashan et~al.(2017)MacGlashan, Ho, Loftin, Peng, Roberts, Taylor,
+  and Littman]{MacGlashan17}
+James MacGlashan, Mark~K Ho, Robert Loftin, Bei Peng, David Roberts, Matthew~E
+  Taylor, and Michael~L Littman.
+\newblock Interactive learning from policy-dependent human feedback.
+\newblock \emph{arXiv preprint arXiv:1701.06049}, 2017.
+
+\bibitem[Machwe and Parmee(2006)]{Machwe06}
+AT~Machwe and IC~Parmee.
+\newblock Introducing machine learning within an interactive evolutionary
+  design environment.
+\newblock In \emph{DS 36: Proceedings DESIGN 2006, the 9th International Design
+  Conference, Dubrovnik, Croatia}, 2006.
+
+\bibitem[Mnih et~al.(2013)Mnih, Kavukcuoglu, Silver, Graves, Antonoglou,
+  Wierstra, and Riedmiller]{Mnih13}
+Volodymyr Mnih, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis
+  Antonoglou, Daan Wierstra, and Martin Riedmiller.
+\newblock Playing {Atari} with deep reinforcement learning.
+\newblock \emph{arXiv preprint arXiv:1312.5602}, 2013.
+
+\bibitem[Mnih et~al.(2015)Mnih, Kavukcuoglu, Silver, Rusu, Veness, Bellemare,
+  Graves, Riedmiller, Fidjeland, Ostrovski, Petersen, Beattie, Sadik,
+  Antonoglou, King, Kumaran, Wierstra, Legg, and Hassabis]{Mnih15}
+Volodymyr Mnih, Koray Kavukcuoglu, David Silver, Andrei~A Rusu, Joel Veness,
+  Marc~G Bellemare, Alex Graves, Martin Riedmiller, Andreas~K Fidjeland, Georg
+  Ostrovski, Stig Petersen, Charles Beattie, Amir Sadik, Ioannis Antonoglou,
+  Helen King, Dharshan Kumaran, Daan Wierstra, Shane Legg, and Demis Hassabis.
+\newblock Human-level control through deep reinforcement learning.
+\newblock \emph{Nature}, 518\penalty0 (7540):\penalty0 529--533, 2015.
+
+\bibitem[Mnih et~al.(2016)Mnih, Badia, Mirza, Graves, Lillicrap, Harley,
+  Silver, and Kavukcuoglu]{Mnih16}
+Volodymyr Mnih, Adria~Puigdomenech Badia, Mehdi Mirza, Alex Graves, Timothy
+  Lillicrap, Tim Harley, David Silver, and Koray Kavukcuoglu.
+\newblock Asynchronous methods for deep reinforcement learning.
+\newblock In \emph{International Conference on Machine Learning}, pages
+  1928--1937, 2016.
+
+\bibitem[Ng and Russell(2000)]{Ng00}
+Andrew~Y Ng and Stuart Russell.
+\newblock Algorithms for inverse reinforcement learning.
+\newblock In \emph{International Conference on Machine learning}, pages
+  663--670, 2000.
+
+\bibitem[Pilarski et~al.(2011)Pilarski, Dawson, Degris, Fahimi, Carey, and
+  Sutton]{Pilarski11}
+Patrick~M Pilarski, Michael~R Dawson, Thomas Degris, Farbod Fahimi, Jason~P
+  Carey, and Richard Sutton.
+\newblock Online human training of a myoelectric prosthesis controller via
+  actor-critic reinforcement learning.
+\newblock In \emph{International Conference on Rehabilitation Robotics}, pages
+  1--7, 2011.
+
+\bibitem[Russell(2016)]{Russell16}
+Stuart Russell.
+\newblock Should we fear supersmart robots?
+\newblock \emph{Scientific American}, 314\penalty0 (6):\penalty0 58, 2016.
+
+\bibitem[Schulman et~al.(2015)Schulman, Levine, Abbeel, Jordan, and
+  Moritz]{Schulman15}
+John Schulman, Sergey Levine, Pieter Abbeel, Michael~I Jordan, and Philipp
+  Moritz.
+\newblock Trust region policy optimization.
+\newblock In \emph{International Conference on Machine Learning}, pages
+  1889--1897, 2015.
+
+\bibitem[Secretan et~al.(2008)Secretan, Beato, D~Ambrosio, Rodriguez, Campbell,
+  and Stanley]{Secretan08}
+Jimmy Secretan, Nicholas Beato, David~B D~Ambrosio, Adelein Rodriguez, Adam
+  Campbell, and Kenneth~O Stanley.
+\newblock Picbreeder: Evolving pictures collaboratively online.
+\newblock In \emph{Conference on Human Factors in Computing Systems}, pages
+  1759--1768, 2008.
+
+\bibitem[Shepard(1957)]{Shepard57}
+Roger~N Shepard.
+\newblock Stimulus and response generalization: A stochastic model relating
+  generalization to distance in psychological space.
+\newblock \emph{Psychometrika}, 22\penalty0 (4):\penalty0 325--345, 1957.
+
+\bibitem[Silver et~al.(2016)Silver, Huang, Maddison, Guez, Sifre, Van
+  Den~Driessche, Schrittwieser, Antonoglou, Panneershelvam, Lanctot, Dieleman,
+  Grewe, Nham, Kalchbrenner, Sutskever, Lillicrap, Leach, Kavukcuoglu, Graepel,
+  and Hassabis]{Silver16}
+David Silver, Aja Huang, Chris~J Maddison, Arthur Guez, Laurent Sifre, George
+  Van Den~Driessche, Julian Schrittwieser, Ioannis Antonoglou, Veda
+  Panneershelvam, Marc Lanctot, Sander Dieleman, Dominik Grewe, John Nham, Nal
+  Kalchbrenner, Ilya Sutskever, Timothy Lillicrap, Madeleine Leach, Koray
+  Kavukcuoglu, Thore Graepel, and Demis Hassabis.
+\newblock Mastering the game of {Go} with deep neural networks and tree search.
+\newblock \emph{Nature}, 529\penalty0 (7587):\penalty0 484--489, 2016.
+
+\bibitem[S{\o}rensen et~al.(2016)S{\o}rensen, Olsen, and Risi]{Sorensen16}
+Patrikk~D S{\o}rensen, Jeppeh~M Olsen, and Sebastian Risi.
+\newblock Breeding a diversity of super mario behaviors through interactive
+  evolution.
+\newblock In \emph{Computational Intelligence and Games (CIG), 2016 IEEE
+  Conference on}, pages 1--7. IEEE, 2016.
+
+\bibitem[Stadie et~al.(2017)Stadie, Abbeel, and Sutskever]{Stadie17}
+Bradly~C Stadie, Pieter Abbeel, and Ilya Sutskever.
+\newblock Third-person imitation learning.
+\newblock In \emph{International Conference on Learning Representations}, 2017.
+
+\bibitem[Sugiyama et~al.(2012)Sugiyama, Meguro, and Minami]{Sugiyama12}
+Hiroaki Sugiyama, Toyomi Meguro, and Yasuhiro Minami.
+\newblock Preference-learning based inverse reinforcement learning for dialog
+  control.
+\newblock In \emph{INTERSPEECH}, pages 222--225, 2012.
+
+\bibitem[Todorov et~al.(2012)Todorov, Erez, and Tassa]{Todorov12}
+Emanuel Todorov, Tom Erez, and Yuval Tassa.
+\newblock {Mujoco}: A physics engine for model-based control.
+\newblock In \emph{International Conference on Intelligent Robots and Systems},
+  pages 5026--5033, 2012.
+
+\bibitem[Wang et~al.(2016)Wang, Liang, and Manning]{Wang16}
+Sida~I Wang, Percy Liang, and Christopher~D Manning.
+\newblock Learning language games through interaction.
+\newblock \emph{arXiv preprint arXiv:1606.02447}, 2016.
+
+\bibitem[Wilson et~al.(2012)Wilson, Fern, and Tadepalli]{Wilson12}
+Aaron Wilson, Alan Fern, and Prasad Tadepalli.
+\newblock A {B}ayesian approach for policy learning from trajectory preference
+  queries.
+\newblock In \emph{Advances in Neural Information Processing Systems}, pages
+  1133--1141, 2012.
+
+\bibitem[Wirth and Fürnkranz(2013)]{Wirth13}
+Christian Wirth and Johannes Fürnkranz.
+\newblock Preference-based reinforcement learning: A preliminary survey.
+\newblock In \emph{ECML/PKDD Workshop on Reinforcement Learning from
+  Generalized Feedback: Beyond Numeric Rewards}, 2013.
+
+\bibitem[Wirth et~al.(2016)Wirth, Fürnkranz, Neumann, et~al.]{Wirth16}
+Christian Wirth, J~Fürnkranz, Gerhard Neumann, et~al.
+\newblock Model-free preference-based reinforcement learning.
+\newblock In \emph{AAAI}, pages 2222--2228, 2016.
+
+\end{thebibliography}
