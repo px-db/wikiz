@@ -17,11 +17,11 @@ SRC_DIR = PROJECT_ROOT / "src"
 if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
-from wikiz.config import WikizConfig  # noqa: E402
-from wikiz.models import LintReport, WikiPage  # noqa: E402
-from wikiz.retrieval.search import SearchHit, hybrid_search  # noqa: E402
-from wikiz.wiki.linter import lint_wiki  # noqa: E402
-from wikiz.wiki.parser import load_wiki_pages  # noqa: E402
+from wikiz.config import WikizConfig
+from wikiz.models import LintReport, WikiPage
+from wikiz.retrieval.search import SearchHit, hybrid_search
+from wikiz.wiki.linter import lint_wiki
+from wikiz.wiki.parser import load_wiki_pages
 
 
 def get_wikiz_config() -> WikizConfig:
@@ -216,7 +216,6 @@ def simulate_latent_geometry(
     # 2. Rotasi Ortogonal Acak (QR decomposition)
     q_rand, _ = np.linalg.qr(rng.standard_normal((rank, rank)))
     u_rot = u_svd @ q_rand
-    v_rot = v_svd @ q_rand
 
     # 3. Joint-ITQ (Procrustes bergantian pada Z = [U; V])
     z = np.vstack([u_svd, v_svd])
@@ -227,8 +226,6 @@ def simulate_latent_geometry(
         r_itq = psi_t.T @ phi.T
 
     u_itq = u_svd @ r_itq
-    v_itq = v_svd @ r_itq
-
     lam_svd = local_distortion(u_svd)
     lam_rot = local_distortion(u_rot)
     lam_itq = local_distortion(u_itq)

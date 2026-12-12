@@ -10,15 +10,15 @@ tags:
   - transformer
   - qkv
 created_at: "2026-12-04T14:48:00Z"
-updated_at: "2026-12-04T14:48:00Z"
+updated_at: "2026-12-12T11:14:00Z"
 sources:
-  - path: raw/arXiv-1706.03762v7/model_architecture.tex
+  - path: raw/papers/arXiv-1706.03762v7/model_architecture.tex
     title: Attention Is All You Need — Model Architecture
     credibility: high
-  - path: raw/arXiv-1706.03762v7/why_self_attention.tex
+  - path: raw/papers/arXiv-1706.03762v7/why_self_attention.tex
     title: Attention Is All You Need — Why Self-Attention
     credibility: high
-  - path: raw/arXiv-2408.04619v2/main.tex
+  - path: raw/papers/arXiv-2408.04619v2/main.tex
     title: Transformer Explainer (Cho et al., CHI '26)
     credibility: high
 relations:

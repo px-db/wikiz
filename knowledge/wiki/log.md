@@ -27,3 +27,7 @@
   - `concepts/littlebit-2.md`
   - `syntheses/evolusi-transformer-ke-kuantisasi-sub-1-bit.md`
 - Menyinkronkan 11 entitas dan graf relasi OKF ke `knowledge/okf/`, membangun ulang `knowledge/wiki/index.md`, dan memverifikasi dengan `wikiz lint --strict`.
+
+## [2026-12-12T11:14:00Z] LINT — Memperbaiki jalur sumber setelah pemindahan folder
+- Memperbarui `sources.path` pada halaman Transformer, Self-Attention, Transformer Explainer, LittleBit, LittleBit-2, Kuantisasi Sub-1-Bit, dan sintesis terkait agar menunjuk ke `raw/papers/`.
+- Memverifikasi perubahan dengan `wikiz lint`; seluruh peringatan `MISSING_RAW_SOURCE` telah hilang.

@@ -5,7 +5,8 @@ from __future__ import annotations
 import altair as alt
 import pandas as pd
 import streamlit as st
-from sim_utils import (
+
+from st.sim_utils import (
     compute_sampling_distribution,
     compute_self_attention,
     tokenize_prompt,

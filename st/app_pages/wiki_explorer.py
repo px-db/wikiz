@@ -163,24 +163,22 @@ elif view_mode == "Pembaca halaman wiki":
             st.metric("Confidence", f"{fm.confidence:.2f}", border=True)
 
         meta_col, body_col = st.columns([1, 2])
-        with meta_col:
-            with st.container(border=True):
-                st.markdown("**Tag & Provenance**")
-                if fm.tags:
-                    with st.container(horizontal=True):
-                        for tag in fm.tags:
-                            st.badge(tag, color="blue")
-                st.markdown("**Sumber mentah (`sources`)**")
-                for src in fm.sources:
-                    st.markdown(f"- `{src.path}` (*{src.credibility}*)")
-                st.markdown("**Tautan `[[wikilinks]]`**")
-                if selected_page.wikilinks:
-                    st.markdown(", ".join(f"`[[{w}]]`" for w in selected_page.wikilinks))
-                else:
-                    st.caption("Tidak ada tautan keluar.")
-        with body_col:
-            with st.container(border=True):
-                st.markdown(selected_page.body)
+        with meta_col, st.container(border=True):
+            st.markdown("**Tag & Provenance**")
+            if fm.tags:
+                with st.container(horizontal=True):
+                    for tag in fm.tags:
+                        st.badge(tag, color="blue")
+            st.markdown("**Sumber mentah (`sources`)**")
+            for src in fm.sources:
+                st.markdown(f"- `{src.path}` (*{src.credibility}*)")
+            st.markdown("**Tautan `[[wikilinks]]`**")
+            if selected_page.wikilinks:
+                st.markdown(", ".join(f"`[[{w}]]`" for w in selected_page.wikilinks))
+            else:
+                st.caption("Tidak ada tautan keluar.")
+        with body_col, st.container(border=True):
+            st.markdown(selected_page.body)
 
 else:
     st.subheader("Laporan audit kesehatan (`wikiz lint`)")

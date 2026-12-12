@@ -10,9 +10,9 @@ tags:
   - gpt-2
   - transformer
 created_at: "2026-12-04T14:48:00Z"
-updated_at: "2026-12-04T14:48:00Z"
+updated_at: "2026-12-12T11:14:00Z"
 sources:
-  - path: raw/arXiv-2408.04619v2/main.tex
+  - path: raw/papers/arXiv-2408.04619v2/main.tex
     title: "Transformer Explainer: Learning LLM Transformers with Interactive Visual Explanation and Experimentation (Cho et al., CHI '26)"
     credibility: high
 relations:

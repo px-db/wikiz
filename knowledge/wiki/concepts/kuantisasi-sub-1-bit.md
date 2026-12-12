@@ -10,12 +10,12 @@ tags:
   - kompresi-llm
   - low-rank
 created_at: "2026-12-04T14:48:00Z"
-updated_at: "2026-12-04T14:48:00Z"
+updated_at: "2026-12-12T11:14:00Z"
 sources:
-  - path: raw/arXiv-2506.13771v5/main.tex
+  - path: raw/papers/arXiv-2506.13771v5/main.tex
     title: "LittleBit: Ultra Low-Bit Quantization via Latent Factorization"
     credibility: high
-  - path: raw/arXiv-2603.00042v2/main.tex
+  - path: raw/papers/arXiv-2603.00042v2/main.tex
     title: "LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment"
     credibility: high
 relations:
