@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import hashlib
 import math
-import sys
 from pathlib import Path
 from typing import Any
 
@@ -12,16 +11,13 @@ import numpy as np
 import pandas as pd
 import yaml
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-SRC_DIR = PROJECT_ROOT / "src"
-if str(SRC_DIR) not in sys.path:
-    sys.path.insert(0, str(SRC_DIR))
-
 from wikiz.config import WikizConfig
 from wikiz.models import LintReport, WikiPage
 from wikiz.retrieval.search import SearchHit, hybrid_search
 from wikiz.wiki.linter import lint_wiki
 from wikiz.wiki.parser import load_wiki_pages
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 
 
 def get_wikiz_config() -> WikizConfig:

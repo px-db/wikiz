@@ -4,7 +4,8 @@ from __future__ import annotations
 
 import pandas as pd
 import streamlit as st
-from sim_utils import load_knowledge_snapshot, run_hybrid_search
+
+from wikiz.sim_utils import load_knowledge_snapshot, run_hybrid_search
 
 st.caption(
     "Jelajahi halaman wiki terkompilasi dalam Bahasa Indonesia, graf entitas Open Knowledge Format (OKF), "

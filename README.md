@@ -24,7 +24,6 @@ wikiz/
 ├── st/                  # Aplikasi simulasi interaktif berbasis Streamlit
 │   ├── .streamlit/      # Konfigurasi tema dual light/dark Streamlit
 │   ├── app_pages/       # Halaman simulasi (Wiki/OKF, Self-Attention, Kuantisasi Sub-1-Bit)
-│   ├── sim_utils.py     # Modul komputasi simulasi & pemuat snapshot Wikiz
 │   └── streamlit_app.py # Entrypoint multi-halaman Streamlit (`st.navigation`)
 └── tests/               # Unit test dan fixture data sampel
 ```

@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-from st.sim_utils import (
+from wikiz.sim_utils import (
     compute_spectral_breakeven_df,
     estimate_memory_comparison,
     simulate_latent_geometry,

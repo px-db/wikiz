@@ -2,23 +2,20 @@
 
 from __future__ import annotations
 
-import sys
 from pathlib import Path
 
 from streamlit.testing.v1 import AppTest
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-ST_DIR = REPO_ROOT / "st"
-if str(ST_DIR) not in sys.path:
-    sys.path.insert(0, str(ST_DIR))
-
-from sim_utils import (  # noqa: E402
+from wikiz.sim_utils import (
     compute_sampling_distribution,
     compute_self_attention,
     compute_spectral_breakeven_df,
     estimate_memory_comparison,
     simulate_latent_geometry,
 )
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+ST_DIR = REPO_ROOT / "st"
 
 
 def test_self_attention_scaling_reduces_saturation() -> None:

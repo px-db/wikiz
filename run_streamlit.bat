@@ -1,7 +1,7 @@
 @echo off
-title Wikiz - Streamlit Portal (main.py)
+title Wikiz - Streamlit Portal
 echo ================================================================
-echo  Menjalankan st Streamlit Portal (main.py)
+echo  Menjalankan st Streamlit Portal
 echo ================================================================
 
 cd /d "%~dp0"
