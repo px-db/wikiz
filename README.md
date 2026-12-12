@@ -21,6 +21,11 @@ wikiz/
 │   ├── wiki/            # Halaman wiki Markdown terkompilasi (index.md, log.md, concepts/, guides/, syntheses/)
 │   └── prompts/         # Templat prompt untuk ingest, rekonsiliasi, query, dan lint
 ├── src/wikiz/           # Kode aplikasi & pipeline otomasi Python
+├── st/                  # Aplikasi simulasi interaktif berbasis Streamlit
+│   ├── .streamlit/      # Konfigurasi tema dual light/dark Streamlit
+│   ├── app_pages/       # Halaman simulasi (Wiki/OKF, Self-Attention, Kuantisasi Sub-1-Bit)
+│   ├── sim_utils.py     # Modul komputasi simulasi & pemuat snapshot Wikiz
+│   └── streamlit_app.py # Entrypoint multi-halaman Streamlit (`st.navigation`)
 └── tests/               # Unit test dan fixture data sampel
 ```
 
@@ -30,7 +35,22 @@ wikiz/
 python -m venv .venv
 # Windows PowerShell: .venv\Scripts\Activate.ps1
 # Linux/macOS: source .venv/bin/activate
-pip install -e ".[dev]"
+# Memasang termasuk dukungan simulasi interaktif Streamlit
+pip install -e ".[dev,st]"
+```
+
+### Simulasi Interaktif (`st/`)
+
+Folder `st/` menyediakan antarmuka web **Streamlit** berbahasa Indonesia untuk mengeksplorasi basis pengetahuan Wikiz dan mensimulasikan konsep inti dari makalah yang telah diserap:
+
+1. **Eksplorasi Wiki & OKF (`st/app_pages/wiki_explorer.py`)**: Pencarian hibrida (skor leksikal + ekspansi graf OKF 1-hop), visualisasi graf relasi entitas OKF interaktif, pembaca halaman Markdown, serta laporan `wikiz lint` dan `log.md`.
+2. **Simulasi Self-Attention (`st/app_pages/attention_sim.py`)**: Perbandingan *heatmap* bobot *Scaled* vs *Unscaled Dot-Product Attention*, *causal masking*, serta eksperimen hiperparameter *temperature*, *top-k*, dan *top-p*.
+3. **Simulasi Kuantisasi Sub-1-Bit (`st/app_pages/quantization_sim.py`)**: Simulasi langsung penyelarasan geometri laten **LittleBit-2** (**Joint-ITQ** vs Rotasi Acak vs SVD standar), kurva *Spectral Break-Even Condition*, serta kalkulator kebutuhan VRAM dan reduksi KV-cache.
+
+Menjalankan aplikasi simulasi:
+
+```bash
+streamlit run st/streamlit_app.py
 ```
 
 ### Perintah CLI Utama
