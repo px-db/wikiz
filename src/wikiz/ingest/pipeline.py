@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import subprocess
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -16,7 +17,7 @@ from wikiz.okf.sync import sync_okf
 from wikiz.wiki.indexer import append_log, build_index
 from wikiz.wiki.parser import dump_frontmatter, load_wiki_pages, slugify
 
-SUPPORTED_EXTENSIONS = {".md", ".txt", ".json", ".yaml", ".yml", ".csv"}
+SUPPORTED_EXTENSIONS = {".md", ".txt", ".json", ".yaml", ".yml", ".csv", ".tex", ".pdf"}
 
 _CATEGORY_DIR_MAP = {
     "guide": "guides",
@@ -32,6 +33,7 @@ class IngestResult:
     skipped_files: list[str] = field(default_factory=list)
     created_pages: list[str] = field(default_factory=list)
     updated_pages: list[str] = field(default_factory=list)
+    failed_files: list[str] = field(default_factory=list)
 
 
 def _sha256(path: Path) -> str:
@@ -192,11 +194,56 @@ def _resolve_raw_files(config: WikizConfig, target_file: Path | None) -> list[Pa
     if not config.raw_dir.exists():
         return []
 
-    return [
-        path
-        for path in sorted(config.raw_dir.rglob("*"))
-        if path.is_file() and not path.name.startswith(".") and path.suffix.lower() in SUPPORTED_EXTENSIONS
-    ]
+    files: list[Path] = []
+    for path in sorted(config.raw_dir.rglob("*")):
+        if not path.is_file() or path.name.startswith("."):
+            continue
+        suffix = path.suffix.lower()
+        if suffix not in SUPPORTED_EXTENSIONS:
+            continue
+        relative_parts = path.relative_to(config.raw_dir).parts
+        parts_lower = {part.lower() for part in relative_parts[:-1]}
+        # Berkas TeX di dalam ekspor makalah biasanya berisi bagian, bukan sumber lengkap.
+        if suffix == ".tex" and path.name.lower() != "main.tex":
+            continue
+        # PDF di direktori gambar/grafik adalah ilustrasi, bukan makalah untuk diserap.
+        if suffix == ".pdf":
+            image_dirs = {"figures", "figure", "graphs", "graph", "img", "images", "figs", "pics", "vis", "eps"}
+            if parts_lower.intersection(image_dirs):
+                continue
+            # Ambil PDF yang memang berada di direktori koleksi atau PDF utama tunggal
+            # dari ekspor makalah tanpa sumber main.tex; abaikan PDF lampiran/gambar.
+            if len(relative_parts) > 2 and "main" not in path.stem.lower():
+                continue
+        files.append(path)
+    return files
+
+
+def _read_raw_text(raw_file: Path) -> str:
+    """Baca sumber teks atau ekstrak teks PDF tanpa menyentuh berkas mentah."""
+    if raw_file.suffix.lower() != ".pdf":
+        return raw_file.read_text(encoding="utf-8-sig", errors="replace")
+
+    try:
+        result = subprocess.run(
+            ["pdftotext", "-layout", str(raw_file), "-"],
+            check=True,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+    except FileNotFoundError as exc:
+        raise RuntimeError(
+            "Perintah `pdftotext` tidak ditemukan. Pasang Poppler atau MiKTeX agar PDF dapat diproses."
+        ) from exc
+    except subprocess.CalledProcessError as exc:
+        detail = exc.stderr.strip() if exc.stderr else str(exc)
+        raise RuntimeError(f"Gagal mengekstrak teks PDF {raw_file.name}: {detail}") from exc
+
+    if not result.stdout.strip():
+        raise ValueError(f"PDF tidak berisi teks yang dapat diekstrak: {raw_file}")
+    return result.stdout
 
 
 def ingest_sources(
@@ -233,7 +280,11 @@ def ingest_sources(
             result.skipped_files.append(rel_raw)
             continue
 
-        raw_text = raw_file.read_text(encoding="utf-8")
+        try:
+            raw_text = _read_raw_text(raw_file)
+        except (OSError, UnicodeError, RuntimeError, ValueError) as exc:
+            result.failed_files.append(f"{rel_raw}: {exc}")
+            continue
         if llm.is_online_ready:
             try:
                 concepts = _extract_llm_concepts(llm, rel_raw, raw_text, existing_pages)

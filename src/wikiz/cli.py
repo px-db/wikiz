@@ -54,6 +54,10 @@ def cmd_ingest(
     typer.echo(f"Sumber dilewati : {len(result.skipped_files)}")
     typer.echo(f"Halaman dibuat  : {', '.join(result.created_pages) or '-'}")
     typer.echo(f"Halaman diubah  : {', '.join(result.updated_pages) or '-'}")
+    if result.failed_files:
+        typer.echo(f"Sumber gagal    : {len(result.failed_files)}")
+        for failure in result.failed_files:
+            typer.echo(f"- {failure}", err=True)
 
 
 @app.command("sync-okf")
