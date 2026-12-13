@@ -228,3 +228,14 @@ __marimo__/
 *.rar
 !db/backup/*.7z
 *.gz
+
+# Obsidian local settings and cache
+.obsidian/workspace.json
+*/.obsidian/workspace.json
+*/.obsidian/workspace
+*/.obsidian/workspace.json
+*/.obsidian/cache
+*/.obsidian/cache/
+*/.obsidian/indexed_db
+*/.obsidian/indexed_db/
+*/.obsidian/snippets/*.css.map
