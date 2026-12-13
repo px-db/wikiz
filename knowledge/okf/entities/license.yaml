@@ -1,0 +1,15 @@
+id: okf:concept:license
+slug: license
+title: License
+type: concept
+status: draft
+confidence: 0.75
+summary: 'Ringkasan sumber raw/papers/arXiv-2104.09864v5/License.txt mengenai License: MIT License'
+wiki_path: wiki/concepts/license.md
+tags:
+- ingest-otomatis
+sources:
+- path: raw/papers/arXiv-2104.09864v5/License.txt
+  title: License
+  credibility: medium
+updated_at: '2026-12-13T04:44:38Z'

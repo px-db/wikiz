@@ -1,0 +1,24 @@
+id: okf:concept:00readme
+slug: 00readme
+title: 00Readme
+type: concept
+status: draft
+confidence: 0.75
+summary: 'Ringkasan sumber raw/papers/arXiv-2305.16264v5/00README.json mengenai 00Readme: {'
+wiki_path: wiki/concepts/00readme.md
+tags:
+- ingest-otomatis
+sources:
+- path: raw/papers/arXiv-2305.16264v5/00README.json
+  title: 00Readme
+  credibility: medium
+- path: raw/papers/arXiv-2408.04619v2/00README.json
+  title: 00Readme
+  credibility: medium
+- path: raw/papers/arXiv-2506.13771v5/00README.json
+  title: 00Readme
+  credibility: medium
+- path: raw/papers/arXiv-2603.00042v2/00README.json
+  title: 00Readme
+  credibility: medium
+updated_at: '2026-12-13T04:44:38Z'

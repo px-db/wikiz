@@ -1,0 +1,23 @@
+id: okf:concept:description
+slug: description
+title: 'Description:'
+type: concept
+status: draft
+confidence: 0.75
+summary: 'Ringkasan sumber raw/papers/arXiv-2104.09864v5/README.md mengenai Description:: The project
+  hosts an aesthetic and simple LaTeX style suitable for "preprint" publications such a...'
+wiki_path: wiki/concepts/description.md
+tags:
+- ingest-otomatis
+- description
+- why-neurips
+- usage
+- instructions
+sources:
+- path: raw/papers/arXiv-2104.09864v5/README.md
+  title: Readme
+  credibility: medium
+- path: raw/papers/arXiv-2307.09288v2/README.md
+  title: Readme
+  credibility: medium
+updated_at: '2026-12-13T04:44:38Z'

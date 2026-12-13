@@ -36,7 +36,7 @@ Panduan ini menjelaskan siklus kerja harian untuk memelihara basis pengetahuan *
 1. **Tambahkan Sumber Mentah**: Letakkan berkas baru (`.md`, `.txt`) ke `knowledge/raw/`. Jangan ubah berkas yang sudah ada di folder ini.
 2. **Jalankan Ingest**:
    - Mode LLM: `wikiz ingest`
-   - Mode luring deterministik (tanpa API key): `wikiz ingest --offline`
+   - Mode offline deterministik (tanpa API key): `wikiz ingest --offline`
 3. **Sinkronkan Lapisan OKF & Indeks**:
    - `wikiz sync-okf` untuk mengekstrak entitas & graf relasi ke `knowledge/okf/`.
    - `wikiz build-index` untuk memperbarui peta topik di `knowledge/wiki/index.md`.

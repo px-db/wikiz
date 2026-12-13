@@ -31,3 +31,8 @@
 ## [2026-12-12T11:14:00Z] LINT — Memperbaiki jalur sumber setelah pemindahan folder
 - Memperbarui `sources.path` pada halaman Transformer, Self-Attention, Transformer Explainer, LittleBit, LittleBit-2, Kuantisasi Sub-1-Bit, dan sintesis terkait agar menunjuk ke `raw/papers/`.
 - Memverifikasi perubahan dengan `wikiz lint`; seluruh peringatan `MISSING_RAW_SOURCE` telah hilang.
+
+## [2026-12-13T04:44:38Z] INGEST — Penyerapan 7 sumber mentah
+- Sumber diproses: raw/papers/arXiv-2104.09864v5/License.txt, raw/papers/arXiv-2104.09864v5/README.md, raw/papers/arXiv-2305.16264v5/00README.json, raw/papers/arXiv-2307.09288v2/README.md, raw/papers/arXiv-2408.04619v2/00README.json, raw/papers/arXiv-2506.13771v5/00README.json, raw/papers/arXiv-2603.00042v2/00README.json
+- Halaman baru: concepts/license.md, concepts/description.md, concepts/00readme.md
+- Halaman diperbarui: concepts/description.md, concepts/00readme.md
