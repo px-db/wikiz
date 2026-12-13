@@ -1,0 +1,11 @@
+# Alignment and Preference Optimization  ## Daftar Topik 
+1. [[pengertian-model-alignment|Pengertian Model Alignment]]
+2. [[human-feedback|Human Feedback]]
+3. [[reinforcement-learning-from-human-feedback-rlhf|Reinforcement Learning from Human Feedback (RLHF)]]
+4. [[reward-model|Reward Model]]
+5. [[proximal-policy-optimization-ppo|Proximal Policy Optimization (PPO)]]
+6. [[direct-preference-optimization-dpo|Direct Preference Optimization (DPO)]]
+7. [[preference-dataset|Preference Dataset]]
+8. [[constitutional-ai|Constitutional AI]]
+9. [[safety-alignment|Safety Alignment]]
+10. [[alignment-evaluation|Alignment Evaluation]]

@@ -1,0 +1,23 @@
+---
+id: okf:concept:transformer-llm:transformer-architecture:transformer-encoder:input-embedding
+title: "Input Embedding"
+type: concept
+status: draft
+confidence: 0.5
+tags:
+  - transformer
+  - large-language-model
+created_at: "2026-12-13T00:00:00Z"
+updated_at: "2026-12-13T00:00:00Z"
+sources: []
+relations: []
+---
+
+# 
+Input Embedding
+
+Topik **Input Embedding** merupakan bagian dari bab **Transformer Encoder**.
+
+## Cakupan
+
+Halaman ini menjadi kerangka pembahasan; uraian rinci dan rujukan dapat ditambahkan kemudian.

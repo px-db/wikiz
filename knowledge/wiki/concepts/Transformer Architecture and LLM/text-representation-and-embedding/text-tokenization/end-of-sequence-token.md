@@ -1,0 +1,23 @@
+---
+id: okf:concept:transformer-llm:text-representation-and-embedding:text-tokenization:end-of-sequence-token
+title: "End-of-Sequence Token"
+type: concept
+status: draft
+confidence: 0.5
+tags:
+  - transformer
+  - large-language-model
+created_at: "2026-12-13T00:00:00Z"
+updated_at: "2026-12-13T00:00:00Z"
+sources: []
+relations: []
+---
+
+# 
+End-of-Sequence Token
+
+Topik **End-of-Sequence Token** merupakan bagian dari bab **Text Tokenization**.
+
+## Cakupan
+
+Halaman ini menjadi kerangka pembahasan; uraian rinci dan rujukan dapat ditambahkan kemudian.

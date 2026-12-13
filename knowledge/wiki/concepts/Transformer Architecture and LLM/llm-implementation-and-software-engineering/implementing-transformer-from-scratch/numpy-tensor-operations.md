@@ -1,0 +1,23 @@
+---
+id: okf:concept:transformer-llm:llm-implementation-and-software-engineering:implementing-transformer-from-scratch:numpy-tensor-operations
+title: "NumPy Tensor Operations"
+type: concept
+status: draft
+confidence: 0.5
+tags:
+  - transformer
+  - large-language-model
+created_at: "2026-12-13T00:00:00Z"
+updated_at: "2026-12-13T00:00:00Z"
+sources: []
+relations: []
+---
+
+# 
+NumPy Tensor Operations
+
+Topik **NumPy Tensor Operations** merupakan bagian dari bab **Implementing Transformer from Scratch**.
+
+## Cakupan
+
+Halaman ini menjadi kerangka pembahasan; uraian rinci dan rujukan dapat ditambahkan kemudian.

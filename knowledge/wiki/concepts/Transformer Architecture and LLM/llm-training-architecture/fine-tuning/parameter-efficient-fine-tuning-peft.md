@@ -1,0 +1,23 @@
+---
+id: okf:concept:transformer-llm:llm-training-architecture:fine-tuning:parameter-efficient-fine-tuning-peft
+title: "Parameter-Efficient Fine-Tuning (PEFT)"
+type: concept
+status: draft
+confidence: 0.5
+tags:
+  - transformer
+  - large-language-model
+created_at: "2026-12-13T00:00:00Z"
+updated_at: "2026-12-13T00:00:00Z"
+sources: []
+relations: []
+---
+
+# 
+Parameter-Efficient Fine-Tuning (PEFT)
+
+Topik **Parameter-Efficient Fine-Tuning (PEFT)** merupakan bagian dari bab **Fine-Tuning**.
+
+## Cakupan
+
+Halaman ini menjadi kerangka pembahasan; uraian rinci dan rujukan dapat ditambahkan kemudian.

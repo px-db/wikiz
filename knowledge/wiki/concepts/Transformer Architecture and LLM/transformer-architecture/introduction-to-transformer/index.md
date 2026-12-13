@@ -1,0 +1,11 @@
+# Introduction to Transformer  ## Daftar Topik 
+1. [[sejarah-transformer|Sejarah Transformer]]
+2. [[paper-attention-is-all-you-need|Paper Attention Is All You Need]]
+3. [[permasalahan-rnn-dan-lstm|Permasalahan RNN dan LSTM]]
+4. [[konsep-attention-based-architecture|Konsep Attention-Based Architecture]]
+5. [[parallel-processing|Parallel Processing]]
+6. [[sequence-modeling|Sequence Modeling]]
+7. [[encoder-decoder-transformer|Encoder-Decoder Transformer]]
+8. [[transformer-architecture-overview|Transformer Architecture Overview]]
+9. [[komponen-utama-transformer|Komponen Utama Transformer]]
+10. [[data-flow-dalam-transformer|Data Flow dalam Transformer]]

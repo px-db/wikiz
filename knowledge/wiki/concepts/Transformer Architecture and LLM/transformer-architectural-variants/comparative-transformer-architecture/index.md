@@ -1,0 +1,11 @@
+# Comparative Transformer Architecture  ## Daftar Topik 
+1. [[encoder-only-vs-decoder-only|Encoder-Only vs Decoder-Only]]
+2. [[encoder-only-vs-encoder-decoder|Encoder-Only vs Encoder-Decoder]]
+3. [[decoder-only-vs-encoder-decoder|Decoder-Only vs Encoder-Decoder]]
+4. [[attention-masking-comparison|Attention Masking Comparison]]
+5. [[information-flow-comparison|Information Flow Comparison]]
+6. [[training-objective-comparison|Training Objective Comparison]]
+7. [[inference-process-comparison|Inference Process Comparison]]
+8. [[parameter-efficiency|Parameter Efficiency]]
+9. [[application-comparison|Application Comparison]]
+10. [[pemilihan-arsitektur-berdasarkan-kebutuhan|Pemilihan Arsitektur Berdasarkan Kebutuhan]]

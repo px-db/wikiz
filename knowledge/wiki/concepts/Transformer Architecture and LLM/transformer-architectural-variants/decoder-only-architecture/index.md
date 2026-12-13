@@ -1,0 +1,13 @@
+# Decoder-Only Architecture  ## Daftar Topik 
+1. [[konsep-decoder-only|Konsep Decoder-Only]]
+2. [[causal-self-attention|Causal Self-Attention]]
+3. [[autoregressive-language-modeling|Autoregressive Language Modeling]]
+4. [[next-token-prediction|Next Token Prediction]]
+5. [[gpt-architecture|GPT Architecture]]
+6. [[gpt-2|GPT-2]]
+7. [[gpt-3|GPT-3]]
+8. [[gpt-4-sebagai-keluarga-model|GPT-4 sebagai Keluarga Model]]
+9. [[llama-architecture|Llama Architecture]]
+10. [[qwen-architecture|Qwen Architecture]]
+11. [[mistral-architecture|Mistral Architecture]]
+12. [[karakteristik-decoder-only-llm|Karakteristik Decoder-Only LLM]]

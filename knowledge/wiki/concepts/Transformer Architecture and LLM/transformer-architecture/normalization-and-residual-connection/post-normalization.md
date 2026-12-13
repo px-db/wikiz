@@ -1,0 +1,23 @@
+---
+id: okf:concept:transformer-llm:transformer-architecture:normalization-and-residual-connection:post-normalization
+title: "Post-Normalization"
+type: concept
+status: draft
+confidence: 0.5
+tags:
+  - transformer
+  - large-language-model
+created_at: "2026-12-13T00:00:00Z"
+updated_at: "2026-12-13T00:00:00Z"
+sources: []
+relations: []
+---
+
+# 
+Post-Normalization
+
+Topik **Post-Normalization** merupakan bagian dari bab **Normalization and Residual Connection**.
+
+## Cakupan
+
+Halaman ini menjadi kerangka pembahasan; uraian rinci dan rujukan dapat ditambahkan kemudian.

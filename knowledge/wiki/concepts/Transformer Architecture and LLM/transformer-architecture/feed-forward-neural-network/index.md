@@ -1,0 +1,12 @@
+# Feed Forward Neural Network  ## Daftar Topik 
+1. [[pengertian-feed-forward-network|Pengertian Feed Forward Network]]
+2. [[position-wise-feed-forward-network|Position-Wise Feed Forward Network]]
+3. [[linear-transformation|Linear Transformation]]
+4. [[hidden-dimension|Hidden Dimension]]
+5. [[activation-functions|Activation Functions]]
+6. [[relu|ReLU]]
+7. [[gelu|GELU]]
+8. [[swiglu|SwiGLU]]
+9. [[gated-feed-forward-network|Gated Feed Forward Network]]
+10. [[parameter-matrix|Parameter Matrix]]
+11. [[implementasi-feed-forward-network|Implementasi Feed Forward Network]]

@@ -1,0 +1,23 @@
+---
+id: okf:concept:transformer-llm:transformer-architectural-variants:comparative-transformer-architecture:parameter-efficiency
+title: "Parameter Efficiency"
+type: concept
+status: draft
+confidence: 0.5
+tags:
+  - transformer
+  - large-language-model
+created_at: "2026-12-13T00:00:00Z"
+updated_at: "2026-12-13T00:00:00Z"
+sources: []
+relations: []
+---
+
+# 
+Parameter Efficiency
+
+Topik **Parameter Efficiency** merupakan bagian dari bab **Comparative Transformer Architecture**.
+
+## Cakupan
+
+Halaman ini menjadi kerangka pembahasan; uraian rinci dan rujukan dapat ditambahkan kemudian.

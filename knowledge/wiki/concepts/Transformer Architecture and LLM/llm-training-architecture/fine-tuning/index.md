@@ -1,0 +1,12 @@
+# Fine-Tuning  ## Daftar Topik 
+1. [[pengertian-fine-tuning|Pengertian Fine-Tuning]]
+2. [[pretrained-model|Pretrained Model]]
+3. [[supervised-fine-tuning-sft|Supervised Fine-Tuning (SFT)]]
+4. [[instruction-tuning|Instruction Tuning]]
+5. [[domain-specific-fine-tuning|Domain-Specific Fine-Tuning]]
+6. [[full-fine-tuning|Full Fine-Tuning]]
+7. [[parameter-efficient-fine-tuning-peft|Parameter-Efficient Fine-Tuning (PEFT)]]
+8. [[lora-fine-tuning|LoRA Fine-Tuning]]
+9. [[qlora-fine-tuning|QLoRA Fine-Tuning]]
+10. [[fine-tuning-dataset-preparation|Fine-Tuning Dataset Preparation]]
+11. [[fine-tuning-evaluation|Fine-Tuning Evaluation]]

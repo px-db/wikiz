@@ -1,0 +1,10 @@
+# Encoder-Decoder Architecture  ## Daftar Topik 
+1. [[konsep-encoder-decoder|Konsep Encoder-Decoder]]
+2. [[bidirectional-encoder|Bidirectional Encoder]]
+3. [[autoregressive-decoder|Autoregressive Decoder]]
+4. [[cross-attention|Cross-Attention]]
+5. [[text-to-text-framework|Text-to-Text Framework]]
+6. [[t5-architecture|T5 Architecture]]
+7. [[bart-architecture|BART Architecture]]
+8. [[flan-t5|FLAN-T5]]
+9. [[applications-of-encoder-decoder-models|Applications of Encoder-Decoder Models]]

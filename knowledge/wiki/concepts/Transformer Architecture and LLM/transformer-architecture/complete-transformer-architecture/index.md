@@ -1,0 +1,12 @@
+# Complete Transformer Architecture  ## Daftar Topik 
+1. [[encoder-decoder-integration|Encoder-Decoder Integration]]
+2. [[input-sequence-processing|Input Sequence Processing]]
+3. [[encoder-decoder-information-flow|Encoder-Decoder Information Flow]]
+4. [[cross-attention-data-flow|Cross-Attention Data Flow]]
+5. [[output-projection|Output Projection]]
+6. [[linear-output-layer|Linear Output Layer]]
+7. [[softmax-output-distribution|Softmax Output Distribution]]
+8. [[parameter-sharing|Parameter Sharing]]
+9. [[weight-tying|Weight Tying]]
+10. [[complete-mathematical-formulation|Complete Mathematical Formulation]]
+11. [[implementasi-transformer-sederhana-menggunakan-pytorch|Implementasi Transformer Sederhana Menggunakan PyTorch]]

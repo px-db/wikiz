@@ -1,0 +1,11 @@
+# Beyond Traditional Transformer  ## Daftar Topik 
+1. [[limitations-of-transformer|Limitations of Transformer]]
+2. [[state-space-models|State Space Models]]
+3. [[structured-state-space-models|Structured State Space Models]]
+4. [[mamba-architecture|Mamba Architecture]]
+5. [[hybrid-transformer-ssm|Hybrid Transformer-SSM]]
+6. [[retnet|RetNet]]
+7. [[rwkv|RWKV]]
+8. [[linear-recurrent-architecture|Linear Recurrent Architecture]]
+9. [[transformer-alternatives|Transformer Alternatives]]
+10. [[future-architectural-directions|Future Architectural Directions]]

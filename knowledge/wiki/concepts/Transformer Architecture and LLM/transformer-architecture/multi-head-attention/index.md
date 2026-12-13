@@ -1,0 +1,12 @@
+# Multi-Head Attention  ## Daftar Topik 
+1. [[konsep-multi-head-attention|Konsep Multi-Head Attention]]
+2. [[single-head-attention|Single-Head Attention]]
+3. [[multiple-attention-heads|Multiple Attention Heads]]
+4. [[query-key-value-projection-per-head|Query, Key, Value Projection per Head]]
+5. [[head-dimension|Head Dimension]]
+6. [[parallel-attention-computation|Parallel Attention Computation]]
+7. [[concatenation|Concatenation]]
+8. [[output-projection|Output Projection]]
+9. [[multi-head-attention-equation|Multi-Head Attention Equation]]
+10. [[hubungan-jumlah-head-dan-embedding-dimension|Hubungan Jumlah Head dan Embedding Dimension]]
+11. [[implementasi-multi-head-attention|Implementasi Multi-Head Attention]]

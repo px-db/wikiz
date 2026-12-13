@@ -1,0 +1,23 @@
+---
+id: okf:concept:transformer-llm:fundamental-concepts-of-artificial-intelligence:natural-language-processing:statistical-language-model
+title: "Statistical Language Model"
+type: concept
+status: draft
+confidence: 0.5
+tags:
+  - transformer
+  - large-language-model
+created_at: "2026-12-13T00:00:00Z"
+updated_at: "2026-12-13T00:00:00Z"
+sources: []
+relations: []
+---
+
+# 
+Statistical Language Model
+
+Topik **Statistical Language Model** merupakan bagian dari bab **Natural Language Processing**.
+
+## Cakupan
+
+Halaman ini menjadi kerangka pembahasan; uraian rinci dan rujukan dapat ditambahkan kemudian.

@@ -1,0 +1,10 @@
+# Information Theory  ## Daftar Topik 
+1. [[information-theory-fundamentals|Information Theory Fundamentals]]
+2. [[information-content|Information Content]]
+3. [[entropy|Entropy]]
+4. [[conditional-entropy|Conditional Entropy]]
+5. [[cross-entropy|Cross Entropy]]
+6. [[kullback-leibler-divergence|Kullback-Leibler Divergence]]
+7. [[mutual-information|Mutual Information]]
+8. [[perplexity|Perplexity]]
+9. [[applications-in-language-modeling|Applications in Language Modeling]]

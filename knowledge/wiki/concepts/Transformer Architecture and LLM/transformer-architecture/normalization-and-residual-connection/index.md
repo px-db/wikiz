@@ -1,0 +1,11 @@
+# Normalization and Residual Connection  ## Daftar Topik 
+1. [[permasalahan-training-deep-neural-network|Permasalahan Training Deep Neural Network]]
+2. [[residual-connection|Residual Connection]]
+3. [[skip-connection|Skip Connection]]
+4. [[layer-normalization|Layer Normalization]]
+5. [[batch-normalization|Batch Normalization]]
+6. [[rmsnorm|RMSNorm]]
+7. [[pre-normalization|Pre-Normalization]]
+8. [[post-normalization|Post-Normalization]]
+9. [[residual-stream|Residual Stream]]
+10. [[numerical-stability|Numerical Stability]]

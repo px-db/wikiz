@@ -1,0 +1,13 @@
+# Self-Attention Mechanism  ## Daftar Topik 
+1. [[pengertian-self-attention|Pengertian Self-Attention]]
+2. [[perbedaan-attention-dan-self-attention|Perbedaan Attention dan Self-Attention]]
+3. [[input-representation|Input Representation]]
+4. [[query-projection|Query Projection]]
+5. [[key-projection|Key Projection]]
+6. [[value-projection|Value Projection]]
+7. [[weight-matrix|Weight Matrix]]
+8. [[self-attention-equation|Self-Attention Equation]]
+9. [[self-attention-matrix-calculation|Self-Attention Matrix Calculation]]
+10. [[contextualized-representation|Contextualized Representation]]
+11. [[self-attention-pada-sequence|Self-Attention pada Sequence]]
+12. [[implementasi-self-attention-menggunakan-python|Implementasi Self-Attention Menggunakan Python]]

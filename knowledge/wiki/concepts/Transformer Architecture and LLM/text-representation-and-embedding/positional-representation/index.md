@@ -1,0 +1,11 @@
+# Positional Representation  ## Daftar Topik 
+1. [[permutation-invariance-pada-self-attention|Permutation Invariance pada Self-Attention]]
+2. [[kebutuhan-positional-information|Kebutuhan Positional Information]]
+3. [[absolute-positional-encoding|Absolute Positional Encoding]]
+4. [[sinusoidal-positional-encoding|Sinusoidal Positional Encoding]]
+5. [[learned-positional-embedding|Learned Positional Embedding]]
+6. [[relative-positional-encoding|Relative Positional Encoding]]
+7. [[rotary-position-embedding-rope|Rotary Position Embedding (RoPE)]]
+8. [[alibi|ALiBi]]
+9. [[positional-interpolation|Positional Interpolation]]
+10. [[long-context-position-encoding|Long Context Position Encoding]]

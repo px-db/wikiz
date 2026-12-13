@@ -1,0 +1,11 @@
+# Long Context Architecture  ## Daftar Topik 
+1. [[context-window|Context Window]]
+2. [[maximum-sequence-length|Maximum Sequence Length]]
+3. [[context-length-extension|Context Length Extension]]
+4. [[positional-encoding-limitations|Positional Encoding Limitations]]
+5. [[rope-scaling|RoPE Scaling]]
+6. [[yarn|YaRN]]
+7. [[long-context-attention|Long Context Attention]]
+8. [[recurrent-memory-mechanism|Recurrent Memory Mechanism]]
+9. [[context-compression|Context Compression]]
+10. [[long-context-evaluation|Long Context Evaluation]]

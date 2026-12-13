@@ -1,0 +1,12 @@
+# Evolution of Neural Network Architectures  ## Daftar Topik 
+1. [[perceptron|Perceptron]]
+2. [[multilayer-perceptron-mlp|Multilayer Perceptron (MLP)]]
+3. [[feedforward-neural-network|Feedforward Neural Network]]
+4. [[recurrent-neural-network-rnn|Recurrent Neural Network (RNN)]]
+5. [[long-short-term-memory-lstm|Long Short-Term Memory (LSTM)]]
+6. [[gated-recurrent-unit-gru|Gated Recurrent Unit (GRU)]]
+7. [[convolutional-neural-network-cnn|Convolutional Neural Network (CNN)]]
+8. [[sequence-to-sequence-architecture|Sequence-to-Sequence Architecture]]
+9. [[encoder-decoder-architecture|Encoder-Decoder Architecture]]
+10. [[permasalahan-arsitektur-rnn-dan-lstm|Permasalahan Arsitektur RNN dan LSTM]]
+11. [[kebutuhan-terhadap-arsitektur-transformer|Kebutuhan terhadap Arsitektur Transformer]]

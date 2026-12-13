@@ -1,0 +1,11 @@
+# Transformer Decoder  ## Daftar Topik 
+1. [[decoder-architecture|Decoder Architecture]]
+2. [[masked-self-attention|Masked Self-Attention]]
+3. [[causal-attention|Causal Attention]]
+4. [[encoder-decoder-attention|Encoder-Decoder Attention]]
+5. [[cross-attention|Cross-Attention]]
+6. [[feed-forward-network|Feed Forward Network]]
+7. [[residual-connection|Residual Connection]]
+8. [[decoder-layer|Decoder Layer]]
+9. [[decoder-stacking|Decoder Stacking]]
+10. [[autoregressive-generation|Autoregressive Generation]]

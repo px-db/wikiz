@@ -36,3 +36,8 @@
 - Sumber diproses: raw/papers/arXiv-2104.09864v5/License.txt, raw/papers/arXiv-2104.09864v5/README.md, raw/papers/arXiv-2305.16264v5/00README.json, raw/papers/arXiv-2307.09288v2/README.md, raw/papers/arXiv-2408.04619v2/00README.json, raw/papers/arXiv-2506.13771v5/00README.json, raw/papers/arXiv-2603.00042v2/00README.json
 - Halaman baru: concepts/license.md, concepts/description.md, concepts/00readme.md
 - Halaman diperbarui: concepts/description.md, concepts/00readme.md
+
+## [2026-12-13] STRUKTUR — Memecah daftar isi Transformer dan LLM menjadi halaman bertopik
+- Membuat halaman topik berdasarkan penomoran dalam `concepts/Transformer Architecture and LLM/toc.md`.
+- Menata direktori dan nama berkas dengan huruf kecil serta tanda hubung, tanpa nomor pada nama.
+- Menambahkan `index.md` bernomor pada direktori utama, setiap bagian, bab, dan subbab bertingkat.

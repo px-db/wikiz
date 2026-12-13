@@ -1,0 +1,10 @@
+# TRANSFORMER ARCHITECTURE  ## Daftar Bab 
+11. [[introduction-to-transformer/index|Introduction to Transformer]]
+12. [[attention-mechanism/index|Attention Mechanism]]
+13. [[self-attention-mechanism/index|Self-Attention Mechanism]]
+14. [[multi-head-attention/index|Multi-Head Attention]]
+15. [[feed-forward-neural-network/index|Feed Forward Neural Network]]
+16. [[normalization-and-residual-connection/index|Normalization and Residual Connection]]
+17. [[transformer-encoder/index|Transformer Encoder]]
+18. [[transformer-decoder/index|Transformer Decoder]]
+19. [[complete-transformer-architecture/index|Complete Transformer Architecture]]

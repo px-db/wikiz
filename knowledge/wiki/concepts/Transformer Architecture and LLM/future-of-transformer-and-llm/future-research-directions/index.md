@@ -1,0 +1,11 @@
+# Future Research Directions  ## Daftar Topik 
+1. [[efficient-attention|Efficient Attention]]
+2. [[long-term-memory|Long-Term Memory]]
+3. [[persistent-memory-architecture|Persistent Memory Architecture]]
+4. [[continual-learning|Continual Learning]]
+5. [[online-learning|Online Learning]]
+6. [[multimodal-reasoning|Multimodal Reasoning]]
+7. [[neuro-symbolic-ai|Neuro-Symbolic AI]]
+8. [[hybrid-ai-architecture|Hybrid AI Architecture]]
+9. [[autonomous-ai-systems|Autonomous AI Systems]]
+10. [[research-challenges|Research Challenges]]

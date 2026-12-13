@@ -1,0 +1,23 @@
+---
+id: okf:concept:transformer-llm:fundamental-concepts-of-artificial-intelligence:introduction-to-artificial-intelligence:symbolic-ai-dan-connectionist-ai
+title: "Symbolic AI dan Connectionist AI"
+type: concept
+status: draft
+confidence: 0.5
+tags:
+  - transformer
+  - large-language-model
+created_at: "2026-12-13T00:00:00Z"
+updated_at: "2026-12-13T00:00:00Z"
+sources: []
+relations: []
+---
+
+# 
+Symbolic AI dan Connectionist AI
+
+Topik **Symbolic AI dan Connectionist AI** merupakan bagian dari bab **Introduction to Artificial Intelligence**.
+
+## Cakupan
+
+Halaman ini menjadi kerangka pembahasan; uraian rinci dan rujukan dapat ditambahkan kemudian.

@@ -1,0 +1,11 @@
+# Transformer Optimization  ## Daftar Topik 
+1. [[parameter-efficiency|Parameter Efficiency]]
+2. [[weight-sharing|Weight Sharing]]
+3. [[parameter-reduction|Parameter Reduction]]
+4. [[quantization|Quantization]]
+5. [[pruning|Pruning]]
+6. [[knowledge-distillation|Knowledge Distillation]]
+7. [[low-rank-approximation|Low-Rank Approximation]]
+8. [[lora|LoRA]]
+9. [[qlora|QLoRA]]
+10. [[model-compression|Model Compression]]

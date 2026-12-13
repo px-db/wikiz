@@ -1,0 +1,11 @@
+# Language Model Training Fundamentals  ## Daftar Topik 
+1. [[pengertian-language-modeling|Pengertian Language Modeling]]
+2. [[statistical-language-modeling|Statistical Language Modeling]]
+3. [[neural-language-modeling|Neural Language Modeling]]
+4. [[autoregressive-language-modeling|Autoregressive Language Modeling]]
+5. [[masked-language-modeling|Masked Language Modeling]]
+6. [[next-token-prediction|Next Token Prediction]]
+7. [[training-dataset|Training Dataset]]
+8. [[training-samples|Training Samples]]
+9. [[input-dan-target-sequence|Input dan Target Sequence]]
+10. [[loss-calculation|Loss Calculation]]

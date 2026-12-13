@@ -1,0 +1,11 @@
+# Scaling Laws and Model Intelligence  ## Daftar Topik 
+1. [[model-scaling|Model Scaling]]
+2. [[parameter-scaling|Parameter Scaling]]
+3. [[dataset-scaling|Dataset Scaling]]
+4. [[compute-scaling|Compute Scaling]]
+5. [[scaling-laws|Scaling Laws]]
+6. [[chinchilla-scaling-laws|Chinchilla Scaling Laws]]
+7. [[compute-optimal-training|Compute-Optimal Training]]
+8. [[emergent-abilities|Emergent Abilities]]
+9. [[test-time-compute|Test-Time Compute]]
+10. [[reasoning-models|Reasoning Models]]

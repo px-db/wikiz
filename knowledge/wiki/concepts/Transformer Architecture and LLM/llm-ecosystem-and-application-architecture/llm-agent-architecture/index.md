@@ -1,0 +1,13 @@
+# LLM Agent Architecture  ## Daftar Topik 
+1. [[pengertian-ai-agent|Pengertian AI Agent]]
+2. [[llm-as-reasoning-engine|LLM as Reasoning Engine]]
+3. [[agent-architecture|Agent Architecture]]
+4. [[planning|Planning]]
+5. [[memory|Memory]]
+6. [[tool-calling|Tool Calling]]
+7. [[function-execution|Function Execution]]
+8. [[observation|Observation]]
+9. [[feedback-loop|Feedback Loop]]
+10. [[multi-agent-architecture|Multi-Agent Architecture]]
+11. [[agent-orchestration|Agent Orchestration]]
+12. [[agent-evaluation|Agent Evaluation]]

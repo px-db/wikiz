@@ -1,0 +1,23 @@
+---
+id: okf:concept:transformer-llm:llm-inference-and-text-generation:llm-inference-architecture:embedding-lookup
+title: "Embedding Lookup"
+type: concept
+status: draft
+confidence: 0.5
+tags:
+  - transformer
+  - large-language-model
+created_at: "2026-12-13T00:00:00Z"
+updated_at: "2026-12-13T00:00:00Z"
+sources: []
+relations: []
+---
+
+# 
+Embedding Lookup
+
+Topik **Embedding Lookup** merupakan bagian dari bab **LLM Inference Architecture**.
+
+## Cakupan
+
+Halaman ini menjadi kerangka pembahasan; uraian rinci dan rujukan dapat ditambahkan kemudian.

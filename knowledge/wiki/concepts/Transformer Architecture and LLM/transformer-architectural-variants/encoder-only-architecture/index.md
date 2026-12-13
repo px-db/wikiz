@@ -1,0 +1,10 @@
+# Encoder-Only Architecture  ## Daftar Topik 
+1. [[konsep-encoder-only|Konsep Encoder-Only]]
+2. [[bidirectional-self-attention|Bidirectional Self-Attention]]
+3. [[masked-language-modeling|Masked Language Modeling]]
+4. [[next-sentence-prediction|Next Sentence Prediction]]
+5. [[bert-architecture|BERT Architecture]]
+6. [[roberta|RoBERTa]]
+7. [[albert|ALBERT]]
+8. [[deberta|DeBERTa]]
+9. [[kelebihan-dan-keterbatasan-encoder-only|Kelebihan dan Keterbatasan Encoder-Only]]
