@@ -1,0 +1,52 @@
+\section{Feed-Forward Layers as Unnormalized Key-Value Memories}
+\label{sec:hypothesis}
+
+\paragraph{Feed-forward layers}
+A transformer language model \cite{vaswani2017attention} is made of intertwined self-attention and feed-forward layers.
+Each feed-forward layer is a position-wise function, processing each input vector independently.
+Let $\xx \in \mathbb{R}^d$ be a vector corresponding to some input text prefix.
+We can express the feed-forward layer $\text{FF}(\cdot)$ as follows (bias terms are omitted):
+\begin{align}
+\text{FF}(\xx) = f(\xx \cdot K^{\top}) \cdot V
+\label{eq:ffn}
+\end{align}
+Here, $K, V \in \mathbb{R}^{d_m \times d}$ are parameter matrices, and $f$ is a non-linearity such as ReLU.
+
+\paragraph{Neural memory}
+A neural memory \cite{sukhbaatar2015end} consists of $d_m$ key-value pairs, which we call \textit{memories}.\footnote{We use the terms ``memory cells'' and ``memories'' interchangeably.}
+Each key is represented by a $d$-dimensional vector $\kk_i \in \mathbb{R}^d$, and together form the parameter matrix $K \in \mathbb{R}^{d_m \times d}$; likewise, we define the value parameters as $V \in \mathbb{R}^{d_m \times d}$.
+Given an input vector $\xx \in \mathbb{R}^d$, we compute a distribution over the keys, and use it to compute the expected value:
+\begin{align*}
+p(k_i \mid x) &\propto \exp(\xx \cdot \kk_i) \\
+\text{MN}(\xx) &= \sum_{i=1}^{d_m} p(k_i \mid x) \vv_i
+\end{align*}
+With matrix notation, we arrive at a more compact formulation:
+\begin{align}
+\text{MN}(\xx) &= \text{softmax}(\xx \cdot K^{\top}) \cdot V
+\label{eq:mn}
+\end{align}
+
+
+
+\paragraph{Feed-forward layers emulate neural memory} Comparing equations \ref{eq:ffn} and \ref{eq:mn} shows that feed-forward layers are almost identical to key-value neural memories;
+the only difference is that neural memory uses softmax as the non-linearity $f(\cdot)$, while the canonical transformer does not use a normalizing function in the feed-forward layer.
+The \textit{hidden dimension} $d_m$ is essentially the number of memories in the layer, and the activation $\mm = f(\xx \cdot K^\top)$, commonly referred to as the \textit{hidden layer}, is a vector containing an unnormalized non-negative coefficient for each memory.
+We refer to each $\mm_i$ as the \textit{memory coefficient} of the $i$th memory cell.
+
+\citet{sukhbaatar2019} make an analogous observation, and incorporate the parameters of the feed-forward layers as persistent memory cells in the self-attention layers.
+While this reparameterization works in practice, the experiment does not tell us much about the role of feed-forward layers in the canonical transformer.
+If transformer feed-forward layers are indeed key-value memories, then what memories do they store?
+
+We conjecture that each key vector $\kk_i$ captures a particular pattern (or set of patterns) in the input sequence (Section~\ref{sec:w1_as_keys}), and that its corresponding value vector $\vv_i$ represents the distribution of tokens that follows said pattern (Section~\ref{sec:w2_as_values}).
+
+% \paragraph{Residual connections}
+% \omer{maybe call this paragraph "Limitations"? Not sure...}
+% \roei{We might want to say something here about the residual connections and justify the simplification made by Figure 1. Note that in Section 4 we apply this simplification to all layers (kind of treat all of them like their weighted values are simply multiplied with the output embedding, and refer to Fig 1).}
+% \omer{I agree. Maybe this is a good way to close this section by mentioning that the residual is super-important, but we're going to put it aside for now until section 5.}
+
+
+
+
+
+
+

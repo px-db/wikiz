@@ -1,0 +1,94 @@
+\section{Keys Capture Input Patterns}
+\label{sec:w1_as_keys}
+
+\input{03_1_example_table}
+
+We posit that the key vectors $K$ in feed-forward layers act as pattern detectors over the input sequence, where each individual key vector $\kk_i$ corresponds to a specific pattern over the input prefix $x_1, \ldots, x_j$.
+% \roei{The meaning of ``pattern'' here is a series of tokens and then it becomes a human-identifiable concept. Also $\xx$ is used for input to FFN as well as input to model which might be confusing..} \mg{We don't say what is the meaning of pattern here, just say that it is a pattern over the input vectors $\xx_1, ..., \xx_j$. The notation is consistent -- every input $\xx_1,...$ is a vector, right? }
+To test our claim, we analyze the keys of a trained language model's feed-forward layers.
+We first retrieve the training examples (prefixes of a sentence)
+% \jb{is it indeed sentences or something else?} \mg{we break the text into sentences with spacy, most inputs are paragraphs so we get real sentences. the exception is page titles, which are not really sentences, but we treat them the same way.}
+most associated with a given key, that is, the input texts where the memory coefficient is highest. 
+We then ask humans to identify patterns within the retrieved examples.
+For almost 
+% \jb{why almost?} \mg{because there were a few cases where the identified pattern(s) did not cover the majority of prefixes. see the first paragraph in 3.2.}
+every key $\kk_i$ in our sample, a small set of well-defined patterns, recognizable by humans, covers most of the examples associated with the key.
+% \omer{We might need to write the last part of this overview a bit differently after the results section is written.}
+
+
+\subsection{Experiment}
+
+We conduct our experiment over the language model of \citet{baevski2018adaptive}, a 16-layer transformer language model trained on WikiText-103 \cite{merity2017pointer}.
+This model defines $d=1024$ and $d_m=4096$, and has a total of $d_m\cdot 16=65,536$ potential keys to analyze.
+We randomly sample 10 keys per layer (160 in total).
+
+\paragraph{Retrieving trigger examples}
+We assume that patterns stored in memory cells originate from examples the model was trained on. Therefore, given a key $\kk_i^\ell$ that corresponds to the $i$-th hidden dimension of the $\ell$-th feed-forward layer, we compute the memory coefficient $\text{ReLU} (\xx_j^\ell \cdot \kk_i^\ell)$ for every prefix $x_1,\ldots,x_j$ of every sentence from the WikiText-103's training set.\footnote{We segment training examples into sentences to simplify the annotation task and later analyses.} For example, for the hypothetical sentence \nl{I love dogs}, we will compute three coefficients, for the prefixes \nl{I}, \nl{I love}, and \nl{I love dogs}. Then, we retrieve the \emph{top-$t$ trigger examples}, that is, the $t$ prefixes whose representation at layer $\ell$ yielded the highest inner product with $\kk_i^\ell$.
+% We denote the set of top $t$ trigger examples for $\kk_i^\ell$ by $\mathcal{S}_{\ell,i}^t$.
+% \begin{align*}
+% \argmax_{x_1,\dots,x_j} \left( \text{ReLU} (\xx_j^\ell \cdot \kk_i^\ell) \right)
+% \end{align*}
+% \mg{this is still not clear, should refine...}
+% \done\jb{we used $\top$ when doing matrix product before}
+% \done\jb{I think the relation between $x$ and $\xx$ is unclear - the fact that it's the representation of the last token. I would prefer $\arg\max_{x_1,\dots,x_j}$ and $\xx_j^\ell$}
+% \done\roei{Following JB's comment I commented out the equation and put it in text, I think it's more readable, but feel free to reinstate}
+
+
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/pattern_annotations.pdf}
+    \caption{Breakdown of the labels experts assigned to trigger examples in each layer. Some examples were not associated with any pattern (``not-covered'').
+    }
+    \label{figure:pattern_annotations}
+\end{figure}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[scale=0.4]{figures/input_modifications.pdf}
+    \caption{Relative change in memory coefficient caused by removing the first, the last, or a random token from the input.}
+    \label{figure:input_modifications}
+\end{figure}
+
+\paragraph{Pattern analysis} 
+We let human experts (NLP graduate students) annotate the top-25 prefixes retrieved for each key, and asked them to (a) identify repetitive patterns that occur in at least 3 prefixes (which would strongly indicate a connection to the key, as this would unlikely happen if sentences were drawn at random) (b) describe each recognized pattern, and (c) classify each recognized pattern as \nl{shallow} (e.g. recurring n-grams) or \nl{semantic} (recurring topic).
+Each key and its corresponding top-25 prefixes were annotated by one expert.
+% For each key, we provide human experts (NLP graduate students) with the retrieved top-25 prefixes and ask them to (a) identify repetitive patterns that occur in at least 3 prefixes, (b) describe each recognized pattern, and (c) classify each recognized pattern as \nl{shallow} (e.g. recurring n-grams) or \nl{semantic} (recurring topic).
+To assure that every pattern is grounded in at least 3 prefixes, we instruct the experts to specify, for each of the top-25 prefixes, which pattern(s) it contains. A prefix may be associated with multiple (shallow or semantic) patterns. 
+
+Table~\ref{table:pattern_examples} shows example patterns.
+A fully-annotated example of the top-25 prefixes from a single memory key 
+is shown in Appendix~\ref{subsec:pattern_analysis_full_example}.
+
+
+\subsection{Results}
+
+\paragraph{Memories are associated with human-recognizable patterns}
+Experts were able to identify at least one pattern for every key, with an average of 3.6 identified patterns per key.
+Furthermore, the vast majority of retrieved prefixes (65\%-80\%) were associated with at least one identified pattern (Figure~\ref{figure:pattern_annotations}).
+Thus, the top examples triggering each key share clear patterns that humans can recognize.
+
+% *** How many patterns per key? Are they related?
+
+\paragraph{Shallow layers detect shallow patterns}
+% *** Which patterns are shallow vs semantic
+Comparing the amount of prefixes associated with shallow patterns and semantic patterns (Figure~\ref{figure:pattern_annotations}), the lower layers (layers 1-9) are dominated by shallow patterns, often with prefixes that share the last word (e.g. $\kk_{449}^{1}$ in Table~\ref{table:pattern_examples}). In contrast, the upper layers (layers 10-16) are characterized by more semantic patterns, with prefixes from similar contexts but without clear surface-form similarities (e.g. $\kk_{1935}^{16}$ in Table~\ref{table:pattern_examples}).
+This observation corroborates recent findings that lower (upper) layers in deep contextualized models encode shallow (semantic) features of the inputs
+\cite{peters2018elmo,jawahar2019bert, liu2019linguistic}.
+
+To further test this hypothesis, we sample 1600 random keys (100 keys per layer) and apply local modifications to the top-50 trigger examples of every key.
+Specifically, we remove either the \textit{first}, \textit{last}, or a \textit{random} token from the input, and measure how this mutation affects the memory coefficient.
+Figure~\ref{figure:input_modifications} shows that the model considers the end of an example as more salient than the beginning for predicting the next token. 
+In upper layers, removing the last token has less impact, supporting our conclusion that upper-layer keys are less correlated with shallow patterns.
+% \roei{not sure inter-layer numbers are comparable...} we measure the difference in every layer with respect to itself, so I don't see a problem here.
+
+
+
+% \paragraph{Language diversity of patterns across layers.}
+% We use Self-BLEU, an n-gram based metric for evaluating diversity.
+% \mg{Describe the procedure and results...}
+% Figure~\ref{figure:pattern_diversity}
+
+
+% *** Are the patterns of a specific key unique to it? Do other keys share that pattern?
+

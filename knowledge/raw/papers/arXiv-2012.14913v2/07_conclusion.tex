@@ -1,0 +1,39 @@
+
+\section{Discussion and Conclusion}
+\label{sec:conclusion}
+
+Understanding how and why transformers work is crucial to many aspects of modern NLP, including model interpretability, data security, and development of better models. Feed-forward layers account for most of a transformer's parameters, yet little is known about their function in the network. 
+% So far, they have largely been regarded as black boxes.
+
+In this work, we propose that feed-forward layers emulate key-value memories, and provide a set of experiments showing that: (a) keys are correlated with human-interpretable input patterns; (b) values, mostly in the model's upper layers, induce distributions over the output vocabulary that correlate with the next-token distribution of patterns in the corresponding key; and (c) the model's output is formed via an aggregation of these distributions, whereby they are first composed to form individual layer outputs, which are then refined throughout the model's layers using residual connections.
+
+
+Our findings open important research directions:
+\begin{itemize}[leftmargin=*,topsep=3pt,itemsep=3pt,parsep=3pt]
+    \item \textbf{Layer embedding space.} 
+% We know that \roei{I hope we can state this without tediously explaining.}
+% Value embeddings determine the space of layer outputs, and 
+We observe a correlation between value distributions over the output vocabulary and key patterns, that increases from lower to upper layers (Section~\ref{sec:w2_as_values}).
+%Value distributions correspond to dot-products of value embeddings with output embeddings.
+Is this because the layer's output space transforms across layers? If so, how? 
+We note that this possible transformation cannot be explained solely by the function of feed-forward layers: if the model only did a series of key-value look-ups and value-distribution aggregation via weighted addition, then a single, unifying embedding space would appear more natural. Thus, the transformation might have to do with the interplay between feed-forward layers and self-attention layers.
+% , and would seem to underlie some of the core aspects of transformers operation.
+
+    \item \textbf{Beyond language modeling.} 
+% In this work, we focused on a single transformer-based language-model decoder. 
+Our formulation of feed-forward networks as key-value memories generalizes to any transformer model, e.g. BERT encoders and neural translation models. 
+We thus expect our qualitative empirical observations to hold across diverse settings, and leave verification of this for future work.
+
+    \item \textbf{Practical implications.} A better understanding of feed-forward layers has many implications in NLP. For example, future studies may offer interpretability methods by automating the pattern-identification process; memory cells might affect training-data privacy as they could facilitate white-box membership inference \cite{nasr2019comprehensive}; and studying cases where a correct pattern is identified but then suppressed during aggregation may guide architectural novelties.
+    
+% Yet, more experiments are needed to verify that our empirical observations hold in these settings.
+
+\end{itemize}
+
+%While in some cases it is possible to identify the model's final prediction already in lower layers of the model, in general, projecting values from these layers to the embedding space does not result in distributions that correlate with the patterns stored in the corresponding keys. 
+%Whether there exists a simple function that allows interpreting the distributions by values in the lower layers is an interesting research direction.
+%Another important question which we leave for future work is \emph{how} the feed-forward layers tune the network residual predictions throughout the layers.
+
+
+\vspace{2mm}
+Thus, by illuminating the role of feed-forward layers, we move towards a better understanding of the inner workings of transformers, and open new research threads on modern NLP models.

@@ -1,0 +1,12 @@
+
+\section{Related Work}
+\label{sec:related_work}
+
+Considerable attention has been given to demystifying the operation of neural NLP models. 
+An extensive line of work targeted neuron functionality in general, extracting the properties that neurons and subsets of neurons capture \cite{durrani2020analyzing, dalvi2019one, rethmeier2020tx, mu2020compositional, vig2020investigating}, regardless of the model architecture or neurons' position in it. \citet{jacovi2018understanding} analyzed CNN architectures in text classification and showed that they extract key n-grams from the inputs. 
+
+The study of the transformer architecture has focused on the role and function of self-attention layers \cite{voita2019analyzing, clark2019what, vig2019analyzing} and on inter-layer differences (i.e. lower vs. upper layers)~\cite{tenney2019bert, jawahar2019bert}. Previous work also highlighted the importance of feed-forward layers in transformers \cite{press2020improving, pulugundla2021attention, xu2020transformer}. Still, to date, the role of feed-forward layers remains under-explored.
+
+Also related are interpretability methods that explain predictions \cite{han2020explaining, wiegreffe2019attention}, however, our focus is entirely different: we do not interpret individual predictions, but aim to understand the mechanism of transformers.
+
+Characterizing the functionality of memory cells based on examples that trigger maximal activations has been used previously in NLP \cite{rethmeier2020tx} and vision \cite{erhan2009visualizing}.

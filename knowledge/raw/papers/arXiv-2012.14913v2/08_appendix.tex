@@ -1,0 +1,59 @@
+
+\appendix
+
+\section{Pattern Analysis}
+\label{subsec:pattern_analysis_full_example}
+Table~\ref{table:pattern_analysis_full_example} provides a fully-annotated example of 25 prefixes from the memory cell $\kk_{895}^{5}$.
+
+\begin{table*}[t!]
+    \centering
+    \footnotesize
+    \begin{tabular}{|c|l|}
+        \hline
+        1 & It requires players to press \\ \hline
+        1 & The video begins at a press \\ \hline
+        1 & The first player would press \\ \hline
+        1 & Ivy, disguised as her former self, interrupts a Wayne Enterprises press \\ \hline
+        1 & The video then cuts back to the press \\ \hline
+        1 & The player is able to press \\ \hline
+         & Leto switched \\ \hline
+        1 & In the Nintendo DS version, the player can choose to press \\ \hline
+        1 & In-house engineer Nick Robbins said Shields made it clear from the outset that he (Robbins) ``was just there to press \\ \hline
+        1 & She decides not to press \\ \hline
+        1 & she decides not to press \\ \hline
+        1 & Originally Watson signaled electronically, but show staff requested that it press \\ \hline
+        1 & At post-game press \\ \hline
+        1 & In the buildup to the game, the press \\ \hline
+        2 & Hard to go back to the game after that news \\ \hline
+        1 & In post-trailer interviews, Bungie staff members told gaming press \\ \hline
+         & Space Gun was well received by the video game \\ \hline
+        1 & As Bong Load struggled to press \\ \hline
+         & At Michigan, Clancy started as a quarterback, switched \\ \hline
+        1 & Crush used his size advantage to perform a Gorilla press \\ \hline
+        1,2 & Groening told the press \\ \hline
+        1 & Creative director Gregoire \texttt{<unk>} argued that existing dance games were merely instructing players to press \\ \hline
+        1,2 & Mattingly would be named most outstanding player that year by the press \\ \hline
+        1 & At the post-match press \\ \hline
+        1,2 & The company receives bad press  \\ \hline
+    \end{tabular}
+    \vspace*{1mm}
+    \newline
+    \begin{tabular}{|c|l|l|}
+        \hline
+        \textbf{ID} & \textbf{Description} & \textbf{shallow / semantic} \\ \hline
+        1 & Ends with the word ``press''  & shallow \\ \hline
+        2 & Press/news related & semantic \\ \hline
+    \end{tabular}
+    \caption{A pattern annotation of trigger examples for the cell memory $\kk_{895}^{5}$. Trigger examples are annotated with repetitive patterns (upper table), which are classified as ``shallow'' or ``semantic'' (bottom table).}
+    \label{table:pattern_analysis_full_example}
+\end{table*}
+
+
+\section{Implementation details}
+\label{subsec:implementation_details}
+In this section, we provide further implementation details for reproducibility of our experiments.
+
+For all our experiments, we used the language model of \citet{baevski2018adaptive} (247M parameters) trained on WikiText-103 \cite{merity2017pointer}. Specifically, we used the model \texttt{transformer\_lm.wiki103.adaptive} trained with the fairseq toolkit\footnote{\url{https://github.com/pytorch/fairseq}}.
+
+WikiText-103\footnote{\url{https://blog.einstein.ai/the-wikitext-long-term-dependency-language-modeling-dataset/}} is a well known language modeling dataset and a collection of over 100M tokens extracted from Wikipedia.
+We used spaCy\footnote{\url{https://spacy.io/}} to split examples into sentences (Section~\ref{sec:w1_as_keys}).

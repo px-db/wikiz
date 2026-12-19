@@ -1,0 +1,191 @@
+% This must be in the first 5 lines to tell arXiv to use pdfLaTeX, which is strongly recommended.
+\pdfoutput=1
+% In particular, the hyperref package requires pdfLaTeX in order to break URLs across lines.
+\RequirePackage[hyphens]{url}
+\documentclass[11pt]{article}
+
+% Remove the "review" option to generate the final version.
+% \usepackage[review]{emnlp2021}
+\usepackage[]{emnlp2021}
+
+% Standard package includes
+\usepackage{times}
+\usepackage{latexsym}
+
+% For proper rendering and hyphenation of words containing Latin characters (including in bib files)
+\usepackage[T1]{fontenc}
+% For Vietnamese characters
+% \usepackage[T5]{fontenc}
+% See https://www.latex-project.org/help/documentation/encguide.pdf for other character sets
+
+% This assumes your files are encoded as UTF8
+\usepackage[utf8]{inputenc}
+
+% This is not strictly necessary, and may be commented out,
+% but it will improve the layout of the manuscript,
+% and will typically save some space.
+\usepackage{microtype}
+
+% If the title and author information does not fit in the area allocated, uncomment the following
+%
+%\setlength\titlebox{<dim>}
+%
+% and set <dim> to something 5cm or larger.
+
+
+% \newcommand\BibTeX{B\textsc{ib}\TeX}
+
+
+
+\usepackage{amssymb}
+\usepackage{enumitem}
+
+\newcommand{\roei}[1]{\dtcolornote[RS]{blue}{#1}}
+\newcommand{\mg}[1]{\dtcolornote[MG]{purple}{#1}}
+\newcommand{\omer}[1]{\dtcolornote[OL]{orange}{#1}}
+\newcommand{\jb}[1]{\dtcolornote[JB]{brown}{#1}}
+\newcommand{\ts}[1]{\dtcolornote[TS C/O RS]{pink}{#1}}
+
+\newcommand{\bb}{\mathbf{b}}
+\newcommand{\rr}{\mathbf{r}}
+\newcommand{\xx}{\mathbf{x}}
+\newcommand{\yy}{\mathbf{y}}
+\newcommand{\hh}{\mathbf{h}}
+\newcommand{\mm}{\mathbf{m}}
+\newcommand{\oo}{\mathbf{o}}
+\newcommand{\kk}{\mathbf{k}}
+\newcommand{\vv}{\mathbf{v}}
+\newcommand{\pp}{\mathbf{p}}
+\newcommand{\coeffvec}{\mm}
+
+\newcommand{\vocab}{\mathbb{V}}
+\newcommand{\temper}{\coeffvec'}
+
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\brac}[1]{\left(#1\right)}
+\newcommand{\curbrac}[1]{\left\{#1\right\}}
+\newcommand{\sqbrac}[1]{\left[#1\right]}
+\newcommand{\abrac}[1]{\langle#1\rangle}
+\newcommand{\size}[1]{\left|#1\right|}
+\newcommand{\dotprod}[2]{{#1}\cdot {#2}}
+
+\newcommand{\paragraphbe}[1]{\vspace{0.75ex}\noindent{\bf \em #1} }
+
+\newcommand{\pattern}{property}
+\newcommand{\Pattern}{Property}
+\newcommand{\patternss}{properties}
+\newcommand{\coefficient}{score}
+\newcommand{\coefficients}{scores}
+
+\usepackage{amsmath}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[normalem]{ulem}
+\usepackage[cal=boondoxo]{mathalfa}
+
+\DeclareMathOperator*{\argmax}{argmax}
+\DeclareMathOperator*{\relu}{ReLU}
+
+\usepackage{amsthm}
+
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}{Corollary}[theorem]
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\vect}[1]{\overrightarrow{#1}}
+\newcommand{\infvec}{\mathcal{I}}
+
+\newif\ifcomments
+% Uncomment line below to keep comments; comment line below to make them regular text
+\commentstrue
+\ifcomments
+    \providecommand{\mg}[1]{{\small \color{teal} [MG: #1]}}
+    \providecommand{\rs}[1]{{\small \color{red} [RS: #1]}}
+    \providecommand{\ol}[1]{{\small \color{orange} [OL: #1]}}
+    \providecommand{\jb}[1]{{\small \color{blue} [JB: #1]}}
+\else
+    \providecommand{\mg}[1]{}
+    \providecommand{\rs}[1]{}
+    \providecommand{\ol}[1]{}
+    \providecommand{\jb}[1]{}  
+    \fi
+\newcommand\nl[1]{{\it``#1''}}
+
+\newcommand{\bluetarget}[1]{{\color{blue} #1}}
+
+
+\interfootnotelinepenalty=10000
+
+\title{Transformer Feed-Forward Layers Are Key-Value Memories}
+
+
+
+% Author information can be set in various styles:
+% For several authors from the same institution:
+% \author{Author 1 \and ... \and Author n \\
+%         Address line \\ ... \\ Address line}
+% if the names do not fit well on one line use
+%         Author 1 \\ {\bf Author 2} \\ ... \\ {\bf Author n} \\
+% For authors from different institutions:
+% \author{Author 1 \\ Address line \\  ... \\ Address line
+%         \And  ... \And
+%         Author n \\ Address line \\ ... \\ Address line}
+% To start a seperate ``row'' of authors use \AND, as in
+% \author{Author 1 \\ Address line \\  ... \\ Address line
+%         \AND
+%         Author 2 \\ Address line \\ ... \\ Address line \And
+%         Author 3 \\ Address line \\ ... \\ Address line}
+
+% \author{First Author \\
+%   Affiliation / Address line 1 \\
+%   Affiliation / Address line 2 \\
+%   Affiliation / Address line 3 \\
+%   \texttt{email@domain} \\\And
+%   Second Author \\
+%   Affiliation / Address line 1 \\
+%   Affiliation / Address line 2 \\
+%   Affiliation / Address line 3 \\
+%   \texttt{email@domain} \\}
+
+
+\author{Mor Geva$^{1,2}$ ~~~~~ Roei Schuster$^{1,3}$ ~~~~~ Jonathan Berant$^{1,2}$ ~~~~~
+Omer Levy$^{1}$ \\
+% \mbox{}\\
+$^1$Blavatnik School of Computer Science, Tel-Aviv University \\
+$^2$Allen Institute for Artificial Intelligence \\
+$^3$Cornell Tech \\
+\small{\texttt{\{morgeva@mail,joberant@cs,levyomer@cs\}.tau.ac.il}},  \small{\texttt{rs864@cornell.edu}}
+}
+
+\begin{document}
+\maketitle
+
+\input{00_abstract}
+\input{01_introduction}
+\input{02_hypothesis}
+\input{03_A_as_keys}
+\input{04_B_as_values}
+\input{05_layer_output}
+\input{06_related_work}
+\input{07_conclusion}
+
+% \newpage
+\section*{Acknowledgements}
+
+We thank Shimi Salant and Tal Schuster for helpful feedback.
+This work was supported in part by the Yandex Initiative for Machine Learning, the Blavatnik Interdisciplinary Cyber Research Center (ICRC), the Alon Scholarship, and Intel Corporation.
+Roei Schuster is a member of the Check Point Institute of Information Technology.
+This work was completed in partial fulfillment for the Ph.D degree of Mor Geva.
+
+
+% Entries for the entire Anthology, followed by custom entries
+\bibliographystyle{acl_natbib}
+\bibliography{all}
+
+\newpage
+% \clearpage
+\input{08_appendix}
+
+\end{document}

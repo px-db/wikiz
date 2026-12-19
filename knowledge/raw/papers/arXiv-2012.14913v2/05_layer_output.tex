@@ -1,0 +1,132 @@
+\section{Aggregating Memories}
+
+So far, our discussion has been about the function of a single memory cell in feed-forward layers.
+How does the information from \textit{multiple} cells in multiple \textit{layers} aggregate to form a model-wide prediction?
+We show that every feed-forward layer combines multiple memories to produce a distribution that is qualitatively different from each of its component memories' value distributions (Section~\ref{subsec:ffn_pattern_aggregation}).
+These layer-wise distributions are then combined via residual connections in a refinement process, where each feed-forward layer updates the residual's distribution to finally form the model's output (Section~\ref{subsec:ffn_residual}).
+
+
+\subsection{Intra-Layer Memory Composition}
+\label{subsec:ffn_pattern_aggregation}
+
+The feed-forward layer's output can be defined as the sum of value vectors weighted by their memory coefficients, plus a bias term:
+\begin{align*}
+\yy^\ell = \sum_i \text{ReLU} (\xx^\ell \cdot \kk_i^\ell ) \cdot \vv_i^\ell + \bb^\ell.
+\end{align*}
+If each value vector $\vv_i^\ell$ contains information about the target token's distribution, how is this information aggregated into a single output distribution?
+To find out, we analyze the behavior of 4,000 randomly-sampled prefixes from the validation set. Here, the validation set is used (rather than the training set used to find trigger examples) since we are trying to characterize the model's behavior at inference time, not find the examples it ``memorizes'' during training.
+% \roei{added this sentence following Shimi's comment}
+
+We first measure the fraction of ``active'' memories (cells with a non-zero coefficient).
+Figure~\ref{figure:coeffs_l0} shows that a typical example triggers hundreds of memories per layer (10\%-50\% of 4096 dimensions), but the majority of cells remain inactive.
+Interestingly, the number of active memories drops towards layer 10, which is the same layer in which semantic patterns become more prevalent than shallow patterns, according to expert annotations (see Section~\ref{sec:w1_as_keys}, Figure~\ref{figure:pattern_annotations}).
+% Interestingly, the number of active memories drops towards layer 10, which is the same layer in which semantic patterns become more prevalent than shallow patterns (Section~\ref{sec:w1_as_keys}, Figure~\ref{figure:pattern_annotations}), and when the agreement rate between keys and values on the identity of the top-ranked token starts to increase (Section~\ref{sec:w2_as_values}, Figure~\ref{figure:w2_embedding_match_top_target}).
+
+
+
+% In what follows, we denote by:
+% $$\text{top}(\hh) = \argmax(\hh \cdot E) $$ 
+% the top prediction over the output vocabulary by a vector $\hh$.
+
+
+While there are cases where a single memory cell dominates the output of a layer, the majority of outputs are clearly compositional.
+We count the number of instances where the feed-forward layer's top prediction is \textit{different} from all of the memories' top predictions. Formally, we denote:
+\begin{align*}
+\text{top}(\hh) = \argmax(\hh \cdot E)
+\end{align*}
+as a generic shorthand for the top prediction from the vocabulary distribution induced by the vector $\hh$, and compute the number of examples where the following condition holds:
+\begin{align*}
+\forall i : \text{top}(\vv^\ell_i) \neq \text{top}(\yy^\ell)
+\end{align*}
+Figure~\ref{figure:compositionality} shows that, for any layer in the network, the layer's final prediction is different than \emph{every one} of the memories' predictions in at least $\sim$68\% of the examples. Even in the upper layers, where the memories' values are more correlated with the output space (Section~\ref{sec:w2_as_values}), the layer-level prediction is typically not the result of a single dominant memory cell, but a composition of multiple memories.
+% \jb{this assumes that the value vectors are in embedding space, which we said might be false in the lower layers. Maybe add 'This shows that, even in the upper layers, the layer's output is typically...' Note that the number is actually lowest in the upper layers.}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[scale=0.45, trim= 0.8cm 0cm 0cm 0cm]{figures/all_coeffs_l0_dist_across_layers.pdf}
+    \caption{The fraction of active memories (i.e., with positive memory coefficient) out of 4096 memories in every layer, for a random sample of 4,000 examples.}
+    \label{figure:coeffs_l0}
+\end{figure}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/ffn_prediction_zero_agreement.pdf}
+    \caption{The fraction of examples in a random sample of 4,000 examples where the layer's prediction is different from the prediction of all of its memories. }
+    \label{figure:compositionality}
+\end{figure}
+
+We further analyze cases where at least one memory cell agrees with the layer's prediction, and find that (a) in 60\% of the examples the target token is a common stop word in the vocabulary (e.g. \nl{the} or \nl{of}), and (b) in 43\% of the cases the input prefix has less than 5 tokens. This suggests that very common patterns in the training data might be ``cached'' in individual memory cells, and do not require compositionality.
+
+
+
+
+\subsection{Inter-Layer Prediction Refinement}
+\label{subsec:ffn_residual}
+
+While a single feed-forward layer composes its memories in parallel, a multi-layer model uses the residual connection $\rr$ to \textit{sequentially} compose predictions to produce the model's final output:\footnote{The residual propagates information from previous layers, including the transformer's self-attention layers.}
+\begin{align*}
+\xx^\ell &= \text{LayerNorm}(\rr^\ell) \\
+\yy^\ell &= \text{FF}(\xx^\ell) \\
+\oo^{\ell} &= \yy^\ell + \rr^\ell
+\end{align*}
+% \mg{the output of the FFN+residual of layer $\ell$ is not the residual of layer $\ell+1$, because of the self-attention layer in-between them.} \jb{yup, we need to add this nuance, maybe abandon the recursive notation replacing $\rr$ with two symbols, one for the output of self attention and for for input to self attention.}
+We hypothesize that the model uses the sequential composition apparatus as a means to \textit{refine} its prediction from layer to layer, often deciding what the prediction will be at one of the lower layers.
+
+
+To test our hypothesis, we first measure how often the probability distribution induced by the residual vector $\rr^\ell$ matches the model's final output $\oo^{L}$ ($L$ being the total number of layers):
+\begin{align*}
+\text{top}(\rr^\ell) = \text{top}(\oo^{L})
+\end{align*}
+Figure~\ref{figure:residual_final_output_preds} shows that roughly a third of the model's predictions are determined in the bottom few layers.
+This number grows rapidly from layer 10 onwards, implying that the majority of ``hard'' decisions occur before the final layer.
+
+We also measure the probability mass $p$ that each layer's residual vector $\rr^\ell$ assigns to the model's final prediction:
+\begin{align*}
+w &= \text{top}(\oo^{L}) \\
+\pp &= \text{softmax} (\rr^\ell \cdot E) \\
+p &= \pp_w
+\end{align*}
+Figure~\ref{figure:residual_output_prob} shows a similar trend, but emphasizes that it is not only the top prediction's identity that is refined as we progress through the layers, it is also the model's confidence in its decision.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/residual_predicts_final_output.pdf}
+    \caption{Fraction of examples in each layer, where the residual's top prediction matches the model's output.}
+    \label{figure:residual_final_output_preds}
+\end{figure}
+
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/residual_output_prob_dist_across_layers.pdf}
+    \caption{Probability of the token output by the model according to the residual of each layer.}
+    \label{figure:residual_output_prob}
+\end{figure}
+
+
+
+To better understand how the refinement process works at each layer, we measure how often the residual's top prediction changes following its interaction with the feed-forward layer ($\text{top}(\rr^\ell) \neq \text{top}(\oo^{\ell})$), and whether this change results from the feed-forward layer overriding the residual ($\text{top}(\oo^{\ell}) = \text{top}(\yy^\ell)$) or from a true composition ($\text{top}(\rr^\ell) \neq \text{top}(\oo^{\ell}) \neq \text{top}(\yy^\ell)$).
+
+Figure~\ref{figure:prediction_cases} shows the breakdown of different cases per layer.
+In the vast majority of examples, the residual's top prediction ends up being the model's prediction (\textit{residual+agreement}). In most of these cases, the feed forward layer predicts something different (\textit{residual}).
+Perhaps surprisingly, when the residual's prediction does change (\textit{composition+ffn}), it rarely changes to the feed-forward layer's prediction (\textit{ffn}).
+Instead, we observe that composing the residual's distribution with that of the feed-forward layer produces a ``compromise'' prediction, which is equal to neither (\textit{composition}).
+This behavior is similar to the intra-layer composition we observe in Section~\ref{subsec:ffn_pattern_aggregation}.
+A possible conjecture is that the feed-forward layer acts as an elimination mechanism to ``veto'' the top prediction in the residual, and thus shifts probability mass towards one of the other candidate predictions in the head of the residual's distribution.
+
+Finally, we manually analyze 100 random cases of last-layer composition, where the feed-forward layer modifies the residual output in the \textit{final} layer.
+We find that in most cases (66 examples), the output changes to a semantically distant word (e.g.,~~~~~\nl{people} $\rightarrow$ \nl{same}) and in the rest of the cases (34 examples), the feed-forward layer's output shifts the residual prediction to a related word (e.g. \nl{later} $\rightarrow$ \nl{earlier} and \nl{gastric}~~$\rightarrow$~~\nl{stomach}).
+% also \nl{1} $\rightarrow$ \nl{10}
+This suggests that feed-forward layers tune the residual predictions at varying granularity, even in the last layer of the model.
+
+
+
+
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/prediction_cases.pdf}
+    \caption{Breakdown of examples by prediction cases: the layer's output prediction matches the residual's prediction (\emph{residual}), matches the feed-forward layer's prediction (\emph{ffn}), matches both of the predictions (\emph{agreement}), or none of the predictions (\emph{composition}). By construction, there are no cases where the residual's prediction matches the feed-forward layer's prediction and does not match the output's prediction.}
+    \label{figure:prediction_cases}
+\end{figure}
+

@@ -1,0 +1,222 @@
+\begin{thebibliography}{27}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+
+\bibitem[{Baevski and Auli(2019)}]{baevski2018adaptive}
+Alexei Baevski and Michael Auli. 2019.
+\newblock \href {https://openreview.net/forum?id=ByxZX20qFQ} {Adaptive input
+  representations for neural language modeling}.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}.
+
+\bibitem[{Brown et~al.(2020)Brown, Mann, Ryder, Subbiah, Kaplan, Dhariwal,
+  Neelakantan, Shyam, Sastry, Askell, Agarwal, Herbert-Voss, Krueger, Henighan,
+  Child, Ramesh, Ziegler, Wu, Winter, Hesse, Chen, Sigler, Litwin, Gray, Chess,
+  Clark, Berner, McCandlish, Radford, Sutskever, and
+  Amodei}]{brown2020language}
+Tom~B Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla
+  Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell,
+  Sandhini Agarwal, Ariel Herbert-Voss, Gretchen Krueger, Tom Henighan, Rewon
+  Child, Aditya Ramesh, Daniel~M Ziegler, Jeffrey Wu, Clemens Winter,
+  Christopher Hesse, Mark Chen, Eric Sigler, Mateusz Litwin, Scott Gray,
+  Benjamin Chess, Jack Clark, Christopher Berner, Sam McCandlish, Alec Radford,
+  Ilya Sutskever, and Dario Amodei. 2020.
+\newblock Language models are few-shot learners.
+\newblock In \emph{Proceedings of Neural Information Processing Systems
+  (NeurIPS)}.
+
+\bibitem[{Clark et~al.(2019)Clark, Khandelwal, Levy, and
+  Manning}]{clark2019what}
+Kevin Clark, Urvashi Khandelwal, Omer Levy, and Christopher~D. Manning. 2019.
+\newblock What does {BERT} look at? {A}n analysis of {BERT}'s attention.
+\newblock In \emph{BlackBoxNLP Workshop at ACL}.
+
+\bibitem[{Dalvi et~al.(2019)Dalvi, Durrani, Sajjad, Belinkov, Bau, and
+  Glass}]{dalvi2019one}
+Fahim Dalvi, Nadir Durrani, Hassan Sajjad, Yonatan Belinkov, Anthony Bau, and
+  James Glass. 2019.
+\newblock What is one grain of sand in the desert? analyzing individual neurons
+  in deep nlp models.
+\newblock In \emph{Proceedings of the AAAI Conference on Artificial
+  Intelligence}, volume~33, pages 6309--6317.
+
+\bibitem[{Devlin et~al.(2019)Devlin, Chang, Lee, and
+  Toutanova}]{devlin2018bert}
+Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. 2019.
+\newblock \href {https://doi.org/10.18653/v1/N19-1423} {{BERT}: Pre-training of
+  deep bidirectional transformers for language understanding}.
+\newblock In \emph{North American Association for Computational Linguistics
+  (NAACL)}, pages 4171--4186, Minneapolis, Minnesota.
+
+\bibitem[{Durrani et~al.(2020)Durrani, Sajjad, Dalvi, and
+  Belinkov}]{durrani2020analyzing}
+Nadir Durrani, Hassan Sajjad, Fahim Dalvi, and Yonatan Belinkov. 2020.
+\newblock Analyzing individual neurons in pre-trained language models.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in
+  Natural Language Processing (EMNLP)}.
+
+\bibitem[{Erhan et~al.(2009)Erhan, Bengio, Courville, and
+  Vincent}]{erhan2009visualizing}
+Dumitru Erhan, Yoshua Bengio, Aaron Courville, and Pascal Vincent. 2009.
+\newblock Visualizing higher-layer features of a deep network.
+\newblock \emph{University of Montreal}, 1341(3):1.
+
+\bibitem[{Han et~al.(2020)Han, Wallace, and Tsvetkov}]{han2020explaining}
+Xiaochuang Han, Byron~C. Wallace, and Yulia Tsvetkov. 2020.
+\newblock \href {https://doi.org/10.18653/v1/2020.acl-main.492} {Explaining
+  black box predictions and unveiling data artifacts through influence
+  functions}.
+\newblock In \emph{Proceedings of the 58th Annual Meeting of the Association
+  for Computational Linguistics}, pages 5553--5563, Online. Association for
+  Computational Linguistics.
+
+\bibitem[{Jacovi et~al.(2018)Jacovi, Sar~Shalom, and
+  Goldberg}]{jacovi2018understanding}
+Alon Jacovi, Oren Sar~Shalom, and Yoav Goldberg. 2018.
+\newblock \href {https://doi.org/10.18653/v1/W18-5408} {Understanding
+  convolutional neural networks for text classification}.
+\newblock In \emph{Proceedings of the 2018 {EMNLP} Workshop {B}lackbox{NLP}:
+  Analyzing and Interpreting Neural Networks for {NLP}}, pages 56--65,
+  Brussels, Belgium. Association for Computational Linguistics.
+
+\bibitem[{Jawahar et~al.(2019)Jawahar, Sagot, and Seddah}]{jawahar2019bert}
+Ganesh Jawahar, Beno{\^\i}t Sagot, and Djam{\'e} Seddah. 2019.
+\newblock \href {https://doi.org/10.18653/v1/P19-1356} {What does {BERT} learn
+  about the structure of language?}
+\newblock In \emph{Proceedings of the 57th Annual Meeting of the Association
+  for Computational Linguistics}, pages 3651--3657, Florence, Italy.
+  Association for Computational Linguistics.
+
+\bibitem[{Liu et~al.(2019)Liu, Gardner, Belinkov, Peters, and
+  Smith}]{liu2019linguistic}
+Nelson~F. Liu, Matt Gardner, Yonatan Belinkov, Matthew~E. Peters, and Noah~A.
+  Smith. 2019.
+\newblock \href {https://doi.org/10.18653/v1/N19-1112} {Linguistic knowledge
+  and transferability of contextual representations}.
+\newblock In \emph{Proceedings of the 2019 Conference of the North {A}merican
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies, Volume 1 (Long and Short Papers)}, pages 1073--1094,
+  Minneapolis, Minnesota. Association for Computational Linguistics.
+
+\bibitem[{Merity et~al.(2017)Merity, Xiong, Bradbury, and
+  Socher}]{merity2017pointer}
+Stephen Merity, Caiming Xiong, James Bradbury, and Richard Socher. 2017.
+\newblock Pointer sentinel mixture models.
+\newblock \emph{International Conference on Learning Representations (ICLR)}.
+
+\bibitem[{Mu and Andreas(2020)}]{mu2020compositional}
+Jesse Mu and Jacob Andreas. 2020.
+\newblock Compositional explanations of neurons.
+\newblock In \emph{Proceedings of Neural Information Processing Systems
+  (NeurIPS)}.
+
+\bibitem[{Nasr et~al.(2019)Nasr, Shokri, and
+  Houmansadr}]{nasr2019comprehensive}
+Milad Nasr, Reza Shokri, and Amir Houmansadr. 2019.
+\newblock \href {https://doi.org/10.1109/SP.2019.00065} {Comprehensive privacy
+  analysis of deep learning: Passive and active white-box inference attacks
+  against centralized and federated learning}.
+\newblock In \emph{2019 IEEE Symposium on Security and Privacy (SP)}, pages
+  739--753.
+
+\bibitem[{Peters et~al.(2018)Peters, Neumann, Iyyer, Gardner, Clark, Lee, and
+  Zettlemoyer}]{peters2018elmo}
+Matthew Peters, Mark Neumann, Mohit Iyyer, Matt Gardner, Christopher Clark,
+  Kenton Lee, and Luke Zettlemoyer. 2018.
+\newblock \href {https://www.aclweb.org/anthology/N18-1202} {Deep
+  contextualized word representations}.
+\newblock In \emph{North {A}merican Chapter of the Association for
+  Computational Linguistics (NAACL)}.
+
+\bibitem[{Press et~al.(2020)Press, Smith, and Levy}]{press2020improving}
+Ofir Press, Noah~A. Smith, and Omer Levy. 2020.
+\newblock \href {https://doi.org/10.18653/v1/2020.acl-main.270} {Improving
+  transformer models by reordering their sublayers}.
+\newblock In \emph{Proceedings of the 58th Annual Meeting of the Association
+  for Computational Linguistics}, pages 2996--3005, Online. Association for
+  Computational Linguistics.
+
+\bibitem[{Pulugundla et~al.(2021)Pulugundla, Gao, King, Keskin, Mallidi, Wu,
+  Droppo, and Maas}]{pulugundla2021attention}
+Bhargav Pulugundla, Yang Gao, Brian King, Gokce Keskin, Harish Mallidi, Minhua
+  Wu, Jasha Droppo, and Roland Maas. 2021.
+\newblock Attention-based neural beamforming layers for multi-channel speech
+  recognition.
+\newblock \emph{arXiv preprint arXiv:2105.05920}.
+
+\bibitem[{Rethmeier et~al.(2020)Rethmeier, Saxena, and
+  Augenstein}]{rethmeier2020tx}
+Nils Rethmeier, Vageesh~Kumar Saxena, and Isabelle Augenstein. 2020.
+\newblock Tx-ray: Quantifying and explaining model-knowledge transfer in (un-)
+  supervised nlp.
+\newblock In \emph{Conference on Uncertainty in Artificial Intelligence}, pages
+  440--449. PMLR.
+
+\bibitem[{Sukhbaatar et~al.(2015)Sukhbaatar, Weston, and
+  Fergus}]{sukhbaatar2015end}
+S.~Sukhbaatar, J.~Weston, and R.~Fergus. 2015.
+\newblock End-to-end memory networks.
+\newblock In \emph{Advances in Neural Information Processing Systems (NIPS)}.
+
+\bibitem[{Sukhbaatar et~al.(2019)Sukhbaatar, Grave, Lample, Jegou, and
+  Joulin}]{sukhbaatar2019}
+Sainbayar Sukhbaatar, Edouard Grave, Guillaume Lample, Herve Jegou, and Armand
+  Joulin. 2019.
+\newblock Augmenting self-attention with persistent memory.
+\newblock \emph{arXiv preprint arXiv:1907.01470}.
+
+\bibitem[{Tenney et~al.(2019)Tenney, Das, and Pavlick}]{tenney2019bert}
+Ian Tenney, Dipanjan Das, and Ellie Pavlick. 2019.
+\newblock \href {https://doi.org/10.18653/v1/P19-1452} {{BERT} rediscovers the
+  classical {NLP} pipeline}.
+\newblock In \emph{Proceedings of the 57th Annual Meeting of the Association
+  for Computational Linguistics}, pages 4593--4601, Florence, Italy.
+  Association for Computational Linguistics.
+
+\bibitem[{Vaswani et~al.(2017)Vaswani, Shazeer, Parmar, Uszkoreit, Jones,
+  Gomez, Kaiser, and Polosukhin}]{vaswani2017attention}
+Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones,
+  Aidan~N Gomez, {\L}ukasz Kaiser, and Illia Polosukhin. 2017.
+\newblock Attention is all you need.
+\newblock In \emph{Advances in Neural Information Processing Systems (NIPS)},
+  pages 5998--6008.
+
+\bibitem[{Vig and Belinkov(2019)}]{vig2019analyzing}
+Jesse Vig and Yonatan Belinkov. 2019.
+\newblock \href {https://doi.org/10.18653/v1/W19-4808} {Analyzing the structure
+  of attention in a transformer language model}.
+\newblock In \emph{Proceedings of the 2019 ACL Workshop BlackboxNLP: Analyzing
+  and Interpreting Neural Networks for NLP}, pages 63--76, Florence, Italy.
+  Association for Computational Linguistics.
+
+\bibitem[{Vig et~al.(2020)Vig, Gehrmann, Belinkov, Qian, Nevo, Singer, and
+  Shieber}]{vig2020investigating}
+Jesse Vig, Sebastian Gehrmann, Yonatan Belinkov, Sharon Qian, Daniel Nevo,
+  Yaron Singer, and Stuart Shieber. 2020.
+\newblock Investigating gender bias in language models using causal mediation
+  analysis.
+\newblock \emph{Advances in Neural Information Processing Systems}, 33.
+
+\bibitem[{Voita et~al.(2019)Voita, Talbot, Moiseev, Sennrich, and
+  Titov}]{voita2019analyzing}
+Elena Voita, David Talbot, Fedor Moiseev, Rico Sennrich, and Ivan Titov. 2019.
+\newblock \href {https://www.aclweb.org/anthology/P19-1580} {Analyzing
+  multi-head self-attention: Specialized heads do the heavy lifting, the rest
+  can be pruned}.
+\newblock In \emph{Proceedings of the 57th Annual Meeting of the Association
+  for Computational Linguistics}.
+
+\bibitem[{Wiegreffe and Pinter(2019)}]{wiegreffe2019attention}
+Sarah Wiegreffe and Yuval Pinter. 2019.
+\newblock \href {https://doi.org/10.18653/v1/D19-1002} {Attention is not not
+  explanation}.
+\newblock In \emph{Proceedings of the 2019 Conference on Empirical Methods in
+  Natural Language Processing and the 9th International Joint Conference on
+  Natural Language Processing (EMNLP-IJCNLP)}, pages 11--20, Hong Kong, China.
+  Association for Computational Linguistics.
+
+\bibitem[{Xu et~al.(2020)Xu, Liu, Xiong, and van Genabith}]{xu2020transformer}
+Hongfei Xu, Qiuhui Liu, Deyi Xiong, and Josef van Genabith. 2020.
+\newblock Transformer with depth-wise lstm.
+\newblock \emph{arXiv preprint arXiv:2007.06257}.
+
+\end{thebibliography}

@@ -1,0 +1,109 @@
+\section{Values Represent Distributions}
+\label{sec:w2_as_values}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/w2_embedding_match_top_target.pdf}
+    \caption{Agreement rate between the top-ranked token based on the value vector $\vv_i^\ell$, and the next token of the top-ranked trigger example associated with the key vector $\kk_i^\ell$.}
+    \label{figure:w2_embedding_match_top_target} 
+    
+\end{figure}
+
+
+After establishing that keys capture patterns in training examples, we turn to analyze the information stored in their corresponding values.
+We show that each value $\vv_i^\ell$ can be viewed as a distribution over the output vocabulary, and demonstrate that this distribution complements the patterns in the corresponding key $\kk_i^\ell$ in the model's upper layers (see Figure~\ref{figure:hypothesis}). 
+
+\paragraph{Casting values as distributions over the vocabulary.}
+We begin by converting each value vector $\vv_i^\ell$ into a probability distribution over the vocabulary by multiplying it by the output embedding matrix $E$ and applying a softmax:\footnote{This is a simplification; in practice, we use the adaptive softmax \cite{baevski2018adaptive} to compute probabilities.}
+\begin{align*}
+\pp_i^\ell = \text{softmax} (\vv_i^\ell \cdot E).
+\end{align*}
+The probability distribution $\pp_i^\ell$ is uncalibrated, since the value vector $\vv_i^\ell$ is typically multiplied by the input-dependent memory coefficient $\mm_i^\ell$, changing the skewness of the output distribution.
+That said, the \textit{ranking} induced by $\pp_i^\ell$ is invariant to the coefficient, and can still be examined.
+This conversion assumes (na\"ively) that all model's layers operate in the same embedding space.
+
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/target_token_rankings_in_w2_embedding_dist_box.pdf}
+    \caption{Distribution of the rank of the next-token in the top-1 trigger example of $\kk_i^\ell$ ($w_i^\ell$), according to the ranking induced by the value vector $\vv_i^\ell$. We cut the tail of the distribution, which stretches up to the vocabulary size ($\sim$270K tokens).
+    }
+    \label{figure:target_rank_in_w2_embedding_dist}
+    
+\end{figure}
+
+\paragraph{Value predictions follow key patterns in upper layers.}
+For every layer $\ell$ and memory dimension $i$, we compare the top-ranked token according to $\vv_i^\ell$, ($\argmax(\pp_i^\ell)$) to the next token $w_i^\ell$ in the top-1 trigger example according to $\kk_i^\ell$ (the example whose memory coefficient for $\kk_i^\ell$ is the highest).
+Figure~\ref{figure:w2_embedding_match_top_target} shows the \emph{agreement rate}, i.e. the fraction of memory cells (dimensions) where the value's top prediction matches the key's top trigger example ($\argmax(\pp_i^\ell) = w_i^\ell$). 
+It can be seen that the agreement rate is close to zero in the lower layers (1-10), but starting from layer 11, the agreement rate quickly rises until 3.5\%, showing higher agreement between keys and values on the identity of the top-ranked token.
+Importantly, this value is orders of magnitude higher than a random token prediction from the vocabulary, which would produce a far lower agreement rate ($0.0004\%$), showing that upper-layer memories manifest non-trivial predictive power.
+
+Next, we take the next token of $\kk_i^\ell$'s top-1 trigger example ($w_i^\ell$), and find where it ranks in the value vector's distribution $\pp_i^\ell$.
+Figure~\ref{figure:target_rank_in_w2_embedding_dist} shows that the rank of the next token of a trigger example increases through the layers, meaning that $w_i^\ell$ tends to get higher probability in the upper layers.
+
+\paragraph{Detecting predictive values.}
+To examine if we can automatically detect values with high agreement rate, we analyze the probability of the values' top prediction, i.e., ($\max (\pp_i^\ell)$).
+Figure~\ref{figure:agreement_rate_prediction_confidence} shows that although these distributions are not calibrated, distributions with higher maximum probabilities are more likely to agree with their key's top trigger example.
+We then 
+% Finally, we sort values by the probability given to their top prediction, i.e. $\max (\pp_i^\ell)$, and
+take the 100 values with highest probability across all layers and dimensions (97 out of the 100 are in the upper layers, 11-16), and
+for each value $\vv_i^\ell$ , analyze the top-50 trigger examples of $\kk_i^\ell$. 
+We find that in almost half of the values (46 out of 100), there is at least one trigger example that agrees with the value's top prediction. 
+Examples are provided in Table~\ref{table:w2_embedding_match_in_top_targets}.
+
+\paragraph{Discussion.} When viewed as distributions over the output vocabulary, values in the upper layers tend to assign higher probability to the next-token of examples triggering the corresponding keys.
+This suggests that memory cells often store information on how to directly predict the output (the distribution of the next word) from the input (patterns in the prefix).
+Conversely, the lower layers do not exhibit such clear correlation between the keys' patterns and the corresponding values' distributions.
+A possible explanation is that the lower layers do not operate in the same embedding space, and therefore, projecting values onto the vocabulary using the output embeddings does not produce distributions that follow the trigger examples. However, our results imply that some intermediate layers \emph{do} operate in the same or similar space to upper layers (exhibiting some agreement), which in itself is non-trivial.
+We leave further exploration of this phenomenon to future work.
+
+
+
+
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[scale=0.44]{figures/agreement_rate_max_prob.pdf}
+    \caption{Agreement rate (between the top-ranked token based on the value vector $\vv_i^\ell$ and the next token of the top-ranked trigger example associated with the key vector $\kk_i^\ell$) as a function of the maximal probability assigned by the value vector.}
+    \label{figure:agreement_rate_prediction_confidence} 
+    
+\end{figure}
+
+% \begin{table}[t]
+%     \centering
+%     \footnotesize
+%     \begin{tabular}{llr}
+%         \toprule
+%         Value & Prediction & Precision@50 \\
+%         \midrule
+%         $\vv_{222}^{15}$ & \textit{each} & 68\% \\
+%         $\vv_{752}^{16}$ & \textit{played} & 16\% \\ 
+%         $\vv_{2601}^{13}$ & \textit{extratropical} & ~~4\% \\ 
+%         $\vv_{881}^{15}$ & \textit{part} & 92\% \\
+%         $\vv_{2070}^{16}$ & \textit{line} & 84\% \\
+%         $\vv_{3186}^{12}$ & \textit{jail} & ~~4\% \\
+%         \bottomrule
+%     \end{tabular}
+%     \caption{Example values, their top prediction, and the fraction of their key's top-50 trigger examples that agree with their prediction.}
+%     \label{table:w2_embedding_match_in_top_targets}
+% \end{table}
+
+\begin{table*}[t]
+    \centering
+    \footnotesize
+    \begin{tabular}{llrp{10cm}}
+        % \toprule
+        Value & Prediction & Precision@50 & Trigger example\\
+        \toprule
+        $\vv_{222}^{15}$ & \textit{each} & 68\% & \emph{But when bees and wasps resemble \bluetarget{each}} \\ \midrule
+        $\vv_{752}^{16}$ & \textit{played} & 16\% & \emph{Her first role was in Vijay Lalwani's psychological thriller Karthik Calling Karthik, where Padukone was cast as the supportive girlfriend of a depressed man (\bluetarget{played}} \\ \midrule
+        $\vv_{2601}^{13}$ & \textit{extratropical} & ~~4\% & \emph{Most of the winter precipitation is the result of synoptic scale, low pressure weather systems (large scale storms such as \bluetarget{extratropical}} \\ \midrule
+        $\vv_{881}^{15}$ & \textit{part} & 92\% & \emph{Comet served only briefly with the fleet, owing in large \bluetarget{part}} \\ \midrule
+        $\vv_{2070}^{16}$ & \textit{line} & 84\% & \emph{Sailing from Lorient in October 1805 with one ship of the \bluetarget{line}} \\ \midrule
+        $\vv_{3186}^{12}$ & \textit{jail} & ~~4\% & \emph{On May 11, 2011, four days after scoring 6 touchdowns for the Slaughter, Grady was sentenced to twenty days in \bluetarget{jail}} \\
+        \bottomrule
+    \end{tabular}
+    \caption{Example values, their top prediction, the fraction of their key's top-50 trigger examples that agree with their prediction, and a matching trigger example (with the target token marked in blue).}
+    \label{table:w2_embedding_match_in_top_targets}
+\end{table*}
+

@@ -1,0 +1,57 @@
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/hypothesis.pdf}
+\caption{An illustration of how a feed-forward layer emulates a key-value memory. Input vectors (here, $\xx_5$) are multiplied by \emph{keys} to produce \emph{memory coefficients} (e.g., the memory coefficient for $\vv_1$ is $0.2$), which then weigh distributions over the output vocabulary, stored in the \emph{values}. The feed-forward layer's output is thus the weighted sum of its values.
+%\footnote{Some of the terms are used here as intuition and are defined explicitly in Section~\ref{sec:hypothesis}.}
+% \jb{maybe add a $\Sigma$ somewhere before $x_5'$ to denote sum. Also maybe write somewhere `coefficients' so that it is clear from the text which elements in the figure are the coefficients}
+}
+\label{figure:hypothesis}
+\end{figure}
+
+
+
+\section{Introduction}
+\label{sec:introduction}
+
+Transformer-based language models \cite{vaswani2017attention} are at the core of state-of-the-art natural language processing \cite{devlin2018bert, brown2020language}, largely due to the success of self-attention.
+%\jb{replaced  since `versatile' is somewhat of an opinion/subjective}.
+While much literature has been devoted to analyzing the function of self-attention layers \cite{voita2019analyzing, clark2019what, vig2019analyzing}, they account for only a third of a typical transformer's parameters ($4d^2$ per layer, where $d$ is the model's hidden dimension).
+Most of the parameter budget is spent on position-wise feed-forward layers ($8d^2$ per layer), yet their role remains under-explored.
+What, if so, is the function of feed-forward layers in a transformer language model?
+
+We show that feed-forward layers emulate neural memories \cite{sukhbaatar2015end}, where the
+first parameter matrix in the layer corresponds to \textit{keys}, and the second parameter matrix to \textit{values}.
+Figure~\ref{figure:hypothesis} shows how the keys (first parameter matrix) interact with the input to produce coefficients, which are then used to compute a weighted sum of the values (second parameter matrix) as the output.
+While the theoretical similarity between feed-forward layers and key-value memories has previously been suggested by \citet{sukhbaatar2019}, we take this observation one step further, and analyze the ``memories'' that the feed-forward layers store.
+% \ts{when just glancing over this, it looks like this entire paragraph is talkinng about \citet{sukhbaatar2019} (not about what you did). Maybe remove the first cite?}
+
+We find that each key correlates with a specific set of human-interpretable input patterns, such as $n$-grams or semantic topics. 
+For example, $k_2$ in Figure~\ref{figure:hypothesis} is triggered by inputs that describe a period of time and end with \nl{a}.
+Simultaneously, we observe that each \textit{value} can induce a distribution over the output vocabulary, and that this distribution correlates with the next-token distribution of the corresponding keys in the upper layers of the model.
+In the above example, the corresponding value $v_2$ represents a distribution that puts most of its probability mass on the word \nl{while}.
+% \jb{I think a slightly more gentle walk-through over the figure can improve clarity at the beginning of the paragraph. Right now there is just the conclusion directly without explaining the figure.}
+% \jb{The second part about the values is not surprising in the last layer, so I think we should mention that this happens also in previous layers somewhere here}
+
+Lastly, we analyze how the language model, as a whole, composes its final prediction from individual memories.
+We observe that each layer combines hundreds of active memories, creating a distribution that is qualitatively different from each of its component memories' values.
+Meanwhile, the residual connection between layers acts as a refinement mechanism, gently tuning the prediction at each layer while retaining most of the residual's information.
+
+%no orphan line: Lastly, we analyze how the language model, as a whole, composes its final prediction from individual memories.
+%We observe that each layer combines hundreds of active memories, creating a distribution that is qualitatively different from each single memory's values.
+%Meanwhile, the residual connection between layers acts as a refinement mechanism, gently tuning the prediction at each layer while retaining most of the information.
+
+In conclusion, our work sheds light on the function of feed-forward layers in transformer-based language models. We show that feed-forward layers act as pattern detectors over the input across all layers, and that the final output distribution is gradually constructed in a bottom-up fashion.\footnote{The code for reproducing our experiments is available at \url{https://github.com/mega002/ff-layers/}.}
+% \jb{proposal for final sentence, feel free to change/delete}
+
+% \ts{when we say ``key value'' people are thinking about attention layers, not memory networks. It’s a bit confusing that we mean something different.}
+
+% \ts{the input to the key value store is a (representation of) a prefix, not a vocabulary token, the way it's written may be confusing.}\roei{fixed}
+
+% \ts{general comment: what are the contributions is not super sharp.}
+
+% \ts{lines 42 - 47: shorten. something like: “Most of the lit has been devoted to self-att layers. However, these paremeters are only third of the transformer’s params. Specifically, if d is the hiden dim, 4d2 is for, 8d2 is for.”} \roei{I think we can safely ignore this one. It's short and readable as is.}
+
+% \ts{Fig1 looks like FFNs are *outside* the transformer layer...} \omer{I think it's clear what the meaning is, but we could maybe replace them with "self-attention layer" and then add three dots.}
+
+% \ts{fig 1: define dm. and the “over the output vocabulary” is not really clear both here and in the text... I guess I understand what you mean but you’re saying it as if it is trivial and I don’t think it is} \omer{this is a teaser figure, which will become clear in section 2.}
