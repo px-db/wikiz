@@ -50,6 +50,15 @@ page = st.navigation(
                 "Spectral Break-Even Condition, serta kalkulator VRAM dan KV-cache."
             ),
         ),
+        st.Page(
+            "app_pages/transformer_lab.py",
+            title="Simulasi Transformer",
+            icon=":material/psychology:",
+            help=(
+                "Simulasi Transfer tahap demi tahap, "
+                "dengan visualisasi"
+            ),
+        ),
     ],
     position="top",
 )

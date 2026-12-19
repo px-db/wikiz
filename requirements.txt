@@ -46,6 +46,7 @@ openai==3.63.0
 packaging==26.4
 pandas==3.1.2
 pillow==13.0.0
+plotly==7.2.0
 pluggy==1.7.0
 propcache==0.5.4
 protobuf==7.37.0
@@ -84,6 +85,6 @@ urllib3==2.8.0
 uvicorn==0.56.0
 watchdog==7.1.1
 websockets==17.4
--e git+ssh://git@github-pxdb/px-db/wikiz.git@b8f250a9e1ba2a7e41586cdc4397788d127e8c91#egg=wikiz
+-e git+ssh://git@github-pxdb/px-db/wikiz.git@3b6725812b92fc58f24c6dc94cec9b23b8afe8c7#egg=wikiz
 yarl==1.25.1
 zipp==4.1.2

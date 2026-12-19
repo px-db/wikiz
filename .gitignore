@@ -239,3 +239,6 @@ __marimo__/
 */.obsidian/indexed_db
 */.obsidian/indexed_db/
 */.obsidian/snippets/*.css.map
+
+# AZ
+tmp
