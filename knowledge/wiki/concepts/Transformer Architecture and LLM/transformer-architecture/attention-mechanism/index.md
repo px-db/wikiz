@@ -1,14 +1,18 @@
-# Attention Mechanism  ## Daftar Topik 
-1. [[pengertian-attention|Pengertian Attention]]
-2. [[biological-inspiration-vs-computational-attention|Biological Inspiration vs Computational Attention]]
-3. [[query-key-dan-value|Query, Key, dan Value]]
-4. [[attention-score|Attention Score]]
-5. [[dot-product-attention|Dot-Product Attention]]
-6. [[scaled-dot-product-attention|Scaled Dot-Product Attention]]
-7. [[softmax-function|Softmax Function]]
-8. [[attention-weight|Attention Weight]]
-9. [[weighted-sum|Weighted Sum]]
-10. [[attention-matrix|Attention Matrix]]
-11. [[masking-mechanism|Masking Mechanism]]
-12. [[computational-complexity|Computational Complexity]]
-13. [[implementasi-attention-menggunakan-numpy|Implementasi Attention Menggunakan NumPy]]
+# attention-mechanism
+
+
+## Halaman
+
+- [Pengertian Attention](pengertian-attention.md) — Topik **Pengertian Attention** merupakan bagian dari bab **Attention Mechanism**.
+- [Biological Inspiration vs Computational Attention](biological-inspiration-vs-computational-attention.md) — Topik **Biological Inspiration vs Computational Attention** merupakan bagian dari bab **Attention Mechanism**.
+- [Query, Key, dan Value](query-key-dan-value.md) — Topik **Query, Key, dan Value** merupakan bagian dari bab **Attention Mechanism**.
+- [Attention Score](attention-score.md) — Topik **Attention Score** merupakan bagian dari bab **Attention Mechanism**.
+- [Dot-Product Attention](dot-product-attention.md) — Topik **Dot-Product Attention** merupakan bagian dari bab **Attention Mechanism**.
+- [Scaled Dot-Product Attention](scaled-dot-product-attention.md) — Topik **Scaled Dot-Product Attention** merupakan bagian dari bab **Attention Mechanism**.
+- [Softmax Function](softmax-function.md) — Topik **Softmax Function** merupakan bagian dari bab **Attention Mechanism**.
+- [Attention Weight](attention-weight.md) — Topik **Attention Weight** merupakan bagian dari bab **Attention Mechanism**.
+- [Weighted Sum](weighted-sum.md) — Topik **Weighted Sum** merupakan bagian dari bab **Attention Mechanism**.
+- [Attention Matrix](attention-matrix.md) — Topik **Attention Matrix** merupakan bagian dari bab **Attention Mechanism**.
+- [Masking Mechanism](masking-mechanism.md) — Topik **Masking Mechanism** merupakan bagian dari bab **Attention Mechanism**.
+- [Computational Complexity](computational-complexity.md) — Topik **Computational Complexity** merupakan bagian dari bab **Attention Mechanism**.
+- [Implementasi Attention Menggunakan NumPy](implementasi-attention-menggunakan-numpy.md) — Topik **Implementasi Attention Menggunakan NumPy** merupakan bagian dari bab **Attention Mechanism**.

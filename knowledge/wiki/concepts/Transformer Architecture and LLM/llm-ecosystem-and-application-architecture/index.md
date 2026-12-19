@@ -1,5 +1,9 @@
-# LLM ECOSYSTEM AND APPLICATION ARCHITECTURE  ## Daftar Bab 
-36. [[prompt-engineering-and-context-management/index|Prompt Engineering and Context Management]]
-37. [[retrieval-augmented-generation/index|Retrieval-Augmented Generation]]
-38. [[llm-agent-architecture/index|LLM Agent Architecture]]
-39. [[multimodal-transformer/index|Multimodal Transformer]]
+# llm-ecosystem-and-application-architecture
+
+
+## Bagian
+
+- [Llm Agent Architecture](llm-agent-architecture/index.md)
+- [Multimodal Transformer](multimodal-transformer/index.md)
+- [Prompt Engineering And Context Management](prompt-engineering-and-context-management/index.md)
+- [Retrieval Augmented Generation](retrieval-augmented-generation/index.md)

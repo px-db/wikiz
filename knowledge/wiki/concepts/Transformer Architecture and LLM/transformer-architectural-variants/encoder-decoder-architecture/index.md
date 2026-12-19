@@ -1,10 +1,14 @@
-# Encoder-Decoder Architecture  ## Daftar Topik 
-1. [[konsep-encoder-decoder|Konsep Encoder-Decoder]]
-2. [[bidirectional-encoder|Bidirectional Encoder]]
-3. [[autoregressive-decoder|Autoregressive Decoder]]
-4. [[cross-attention|Cross-Attention]]
-5. [[text-to-text-framework|Text-to-Text Framework]]
-6. [[t5-architecture|T5 Architecture]]
-7. [[bart-architecture|BART Architecture]]
-8. [[flan-t5|FLAN-T5]]
-9. [[applications-of-encoder-decoder-models|Applications of Encoder-Decoder Models]]
+# encoder-decoder-architecture
+
+
+## Halaman
+
+- [Konsep Encoder-Decoder](konsep-encoder-decoder.md) — Topik **Konsep Encoder-Decoder** merupakan bagian dari bab **Encoder-Decoder Architecture**.
+- [Bidirectional Encoder](bidirectional-encoder.md) — Topik **Bidirectional Encoder** merupakan bagian dari bab **Encoder-Decoder Architecture**.
+- [Autoregressive Decoder](autoregressive-decoder.md) — Topik **Autoregressive Decoder** merupakan bagian dari bab **Encoder-Decoder Architecture**.
+- [Cross-Attention](cross-attention.md) — Topik **Cross-Attention** merupakan bagian dari bab **Encoder-Decoder Architecture**.
+- [Text-to-Text Framework](text-to-text-framework.md) — Topik **Text-to-Text Framework** merupakan bagian dari bab **Encoder-Decoder Architecture**.
+- [T5 Architecture](t5-architecture.md) — Topik **T5 Architecture** merupakan bagian dari bab **Encoder-Decoder Architecture**.
+- [BART Architecture](bart-architecture.md) — Topik **BART Architecture** merupakan bagian dari bab **Encoder-Decoder Architecture**.
+- [FLAN-T5](flan-t5.md) — Topik **FLAN-T5** merupakan bagian dari bab **Encoder-Decoder Architecture**.
+- [Applications of Encoder-Decoder Models](applications-of-encoder-decoder-models.md) — Topik **Applications of Encoder-Decoder Models** merupakan bagian dari bab **Encoder-Decoder Architecture**.

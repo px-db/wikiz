@@ -1,14 +1,18 @@
-# Distributed LLM Training  ## Daftar Topik 
-1. [[gpu-computing-fundamentals|GPU Computing Fundamentals]]
-2. [[cuda-architecture|CUDA Architecture]]
-3. [[cpu-vs-gpu-processing|CPU vs GPU Processing]]
-4. [[gpu-memory-management|GPU Memory Management]]
-5. [[tensor-parallelism|Tensor Parallelism]]
-6. [[pipeline-parallelism|Pipeline Parallelism]]
-7. [[data-parallelism|Data Parallelism]]
-8. [[distributed-data-parallel-ddp|Distributed Data Parallel (DDP)]]
-9. [[fully-sharded-data-parallel-fsdp|Fully Sharded Data Parallel (FSDP)]]
-10. [[zero-optimization|ZeRO Optimization]]
-11. [[expert-parallelism|Expert Parallelism]]
-12. [[communication-overhead|Communication Overhead]]
-13. [[training-scalability|Training Scalability]]
+# distributed-llm-training
+
+
+## Halaman
+
+- [GPU Computing Fundamentals](gpu-computing-fundamentals.md) — Topik **GPU Computing Fundamentals** merupakan bagian dari bab **Distributed LLM Training**.
+- [CUDA Architecture](cuda-architecture.md) — Topik **CUDA Architecture** merupakan bagian dari bab **Distributed LLM Training**.
+- [CPU vs GPU Processing](cpu-vs-gpu-processing.md) — Topik **CPU vs GPU Processing** merupakan bagian dari bab **Distributed LLM Training**.
+- [GPU Memory Management](gpu-memory-management.md) — Topik **GPU Memory Management** merupakan bagian dari bab **Distributed LLM Training**.
+- [Tensor Parallelism](tensor-parallelism.md) — Topik **Tensor Parallelism** merupakan bagian dari bab **Distributed LLM Training**.
+- [Pipeline Parallelism](pipeline-parallelism.md) — Topik **Pipeline Parallelism** merupakan bagian dari bab **Distributed LLM Training**.
+- [Data Parallelism](data-parallelism.md) — Topik **Data Parallelism** merupakan bagian dari bab **Distributed LLM Training**.
+- [Distributed Data Parallel (DDP)](distributed-data-parallel-ddp.md) — Topik **Distributed Data Parallel (DDP)** merupakan bagian dari bab **Distributed LLM Training**.
+- [Fully Sharded Data Parallel (FSDP)](fully-sharded-data-parallel-fsdp.md) — Topik **Fully Sharded Data Parallel (FSDP)** merupakan bagian dari bab **Distributed LLM Training**.
+- [ZeRO Optimization](zero-optimization.md) — Topik **ZeRO Optimization** merupakan bagian dari bab **Distributed LLM Training**.
+- [Expert Parallelism](expert-parallelism.md) — Topik **Expert Parallelism** merupakan bagian dari bab **Distributed LLM Training**.
+- [Communication Overhead](communication-overhead.md) — Topik **Communication Overhead** merupakan bagian dari bab **Distributed LLM Training**.
+- [Training Scalability](training-scalability.md) — Topik **Training Scalability** merupakan bagian dari bab **Distributed LLM Training**.

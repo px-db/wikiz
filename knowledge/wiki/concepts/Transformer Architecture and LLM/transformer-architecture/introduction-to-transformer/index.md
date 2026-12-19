@@ -1,11 +1,15 @@
-# Introduction to Transformer  ## Daftar Topik 
-1. [[sejarah-transformer|Sejarah Transformer]]
-2. [[paper-attention-is-all-you-need|Paper Attention Is All You Need]]
-3. [[permasalahan-rnn-dan-lstm|Permasalahan RNN dan LSTM]]
-4. [[konsep-attention-based-architecture|Konsep Attention-Based Architecture]]
-5. [[parallel-processing|Parallel Processing]]
-6. [[sequence-modeling|Sequence Modeling]]
-7. [[encoder-decoder-transformer|Encoder-Decoder Transformer]]
-8. [[transformer-architecture-overview|Transformer Architecture Overview]]
-9. [[komponen-utama-transformer|Komponen Utama Transformer]]
-10. [[data-flow-dalam-transformer|Data Flow dalam Transformer]]
+# introduction-to-transformer
+
+
+## Halaman
+
+- [Sejarah Transformer](sejarah-transformer.md) — Topik **Sejarah Transformer** merupakan bagian dari bab **Introduction to Transformer**.
+- [Paper Attention Is All You Need](paper-attention-is-all-you-need.md) — Topik **Paper Attention Is All You Need** merupakan bagian dari bab **Introduction to Transformer**.
+- [Permasalahan RNN dan LSTM](permasalahan-rnn-dan-lstm.md) — Topik **Permasalahan RNN dan LSTM** merupakan bagian dari bab **Introduction to Transformer**.
+- [Konsep Attention-Based Architecture](konsep-attention-based-architecture.md) — Topik **Konsep Attention-Based Architecture** merupakan bagian dari bab **Introduction to Transformer**.
+- [Parallel Processing](parallel-processing.md) — Topik **Parallel Processing** merupakan bagian dari bab **Introduction to Transformer**.
+- [Sequence Modeling](sequence-modeling.md) — Topik **Sequence Modeling** merupakan bagian dari bab **Introduction to Transformer**.
+- [Encoder-Decoder Transformer](encoder-decoder-transformer.md) — Topik **Encoder-Decoder Transformer** merupakan bagian dari bab **Introduction to Transformer**.
+- [Transformer Architecture Overview](transformer-architecture-overview.md) — Topik **Transformer Architecture Overview** merupakan bagian dari bab **Introduction to Transformer**.
+- [Komponen Utama Transformer](komponen-utama-transformer.md) — Topik **Komponen Utama Transformer** merupakan bagian dari bab **Introduction to Transformer**.
+- [Data Flow dalam Transformer](data-flow-dalam-transformer.md) — Topik **Data Flow dalam Transformer** merupakan bagian dari bab **Introduction to Transformer**.

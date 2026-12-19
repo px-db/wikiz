@@ -1,12 +1,16 @@
-# Decoding Strategies  ## Daftar Topik 
-1. [[greedy-decoding|Greedy Decoding]]
-2. [[random-sampling|Random Sampling]]
-3. [[temperature-sampling|Temperature Sampling]]
-4. [[top-k-sampling|Top-K Sampling]]
-5. [[top-p-sampling|Top-P Sampling]]
-6. [[nucleus-sampling|Nucleus Sampling]]
-7. [[beam-search|Beam Search]]
-8. [[repetition-penalty|Repetition Penalty]]
-9. [[frequency-penalty|Frequency Penalty]]
-10. [[presence-penalty|Presence Penalty]]
-11. [[deterministic-vs-stochastic-generation|Deterministic vs Stochastic Generation]]
+# decoding-strategies
+
+
+## Halaman
+
+- [Greedy Decoding](greedy-decoding.md) — Topik **Greedy Decoding** merupakan bagian dari bab **Decoding Strategies**.
+- [Random Sampling](random-sampling.md) — Topik **Random Sampling** merupakan bagian dari bab **Decoding Strategies**.
+- [Temperature Sampling](temperature-sampling.md) — Topik **Temperature Sampling** merupakan bagian dari bab **Decoding Strategies**.
+- [Top-K Sampling](top-k-sampling.md) — Topik **Top-K Sampling** merupakan bagian dari bab **Decoding Strategies**.
+- [Top-P Sampling](top-p-sampling.md) — Topik **Top-P Sampling** merupakan bagian dari bab **Decoding Strategies**.
+- [Nucleus Sampling](nucleus-sampling.md) — Topik **Nucleus Sampling** merupakan bagian dari bab **Decoding Strategies**.
+- [Beam Search](beam-search.md) — Topik **Beam Search** merupakan bagian dari bab **Decoding Strategies**.
+- [Repetition Penalty](repetition-penalty.md) — Topik **Repetition Penalty** merupakan bagian dari bab **Decoding Strategies**.
+- [Frequency Penalty](frequency-penalty.md) — Topik **Frequency Penalty** merupakan bagian dari bab **Decoding Strategies**.
+- [Presence Penalty](presence-penalty.md) — Topik **Presence Penalty** merupakan bagian dari bab **Decoding Strategies**.
+- [Deterministic vs Stochastic Generation](deterministic-vs-stochastic-generation.md) — Topik **Deterministic vs Stochastic Generation** merupakan bagian dari bab **Decoding Strategies**.

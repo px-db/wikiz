@@ -1,11 +1,15 @@
-# Introduction to Artificial Intelligence  ## Daftar Topik 
-1. [[definisi-artificial-intelligence-ai|Definisi Artificial Intelligence (AI)]]
-2. [[sejarah-perkembangan-artificial-intelligence|Sejarah perkembangan Artificial Intelligence]]
-3. [[artificial-narrow-intelligence-ani|Artificial Narrow Intelligence (ANI)]]
-4. [[artificial-general-intelligence-agi|Artificial General Intelligence (AGI)]]
-5. [[artificial-super-intelligence-asi|Artificial Super Intelligence (ASI)]]
-6. [[symbolic-ai-dan-connectionist-ai|Symbolic AI dan Connectionist AI]]
-7. [[machine-learning|Machine Learning]]
-8. [[deep-learning|Deep Learning]]
-9. [[neural-network|Neural Network]]
-10. [[hubungan-ai-ml-deep-learning-dan-llm|Hubungan AI, ML, Deep Learning, dan LLM]]
+# introduction-to-artificial-intelligence
+
+
+## Halaman
+
+- [Definisi Artificial Intelligence (AI)](definisi-artificial-intelligence-ai.md) — Topik **Definisi Artificial Intelligence (AI)** merupakan bagian dari bab **Introduction to Artificial Intelligence**.
+- [Sejarah perkembangan Artificial Intelligence](sejarah-perkembangan-artificial-intelligence.md) — Topik **Sejarah perkembangan Artificial Intelligence** merupakan bagian dari bab **Introduction to Artificial Intelligence**.
+- [Artificial Narrow Intelligence (ANI)](artificial-narrow-intelligence-ani.md) — Topik **Artificial Narrow Intelligence (ANI)** merupakan bagian dari bab **Introduction to Artificial Intelligence**.
+- [Artificial General Intelligence (AGI)](artificial-general-intelligence-agi.md) — Topik **Artificial General Intelligence (AGI)** merupakan bagian dari bab **Introduction to Artificial Intelligence**.
+- [Artificial Super Intelligence (ASI)](artificial-super-intelligence-asi.md) — Topik **Artificial Super Intelligence (ASI)** merupakan bagian dari bab **Introduction to Artificial Intelligence**.
+- [Symbolic AI dan Connectionist AI](symbolic-ai-dan-connectionist-ai.md) — Topik **Symbolic AI dan Connectionist AI** merupakan bagian dari bab **Introduction to Artificial Intelligence**.
+- [Machine Learning](machine-learning.md) — Topik **Machine Learning** merupakan bagian dari bab **Introduction to Artificial Intelligence**.
+- [Deep Learning](deep-learning.md) — Topik **Deep Learning** merupakan bagian dari bab **Introduction to Artificial Intelligence**.
+- [Neural Network](neural-network.md) — Topik **Neural Network** merupakan bagian dari bab **Introduction to Artificial Intelligence**.
+- [Hubungan AI, ML, Deep Learning, dan LLM](hubungan-ai-ml-deep-learning-dan-llm.md) — Topik **Hubungan AI, ML, Deep Learning, dan LLM** merupakan bagian dari bab **Introduction to Artificial Intelligence**.

@@ -1,4 +1,8 @@
-# TEXT REPRESENTATION AND EMBEDDING  ## Daftar Bab 
-8. [[text-tokenization/index|Text Tokenization]]
-9. [[vector-embedding/index|Vector Embedding]]
-10. [[positional-representation/index|Positional Representation]]
+# text-representation-and-embedding
+
+
+## Bagian
+
+- [Positional Representation](positional-representation/index.md)
+- [Text Tokenization](text-tokenization/index.md)
+- [Vector Embedding](vector-embedding/index.md)

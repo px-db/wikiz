@@ -1,16 +1,20 @@
-# Vector Embedding  ## Daftar Topik 
-1. [[pengertian-embedding|Pengertian Embedding]]
-2. [[one-hot-encoding|One-Hot Encoding]]
-3. [[dense-vector-representation|Dense Vector Representation]]
-4. [[word2vec|Word2Vec]]
-5. [[continuous-bag-of-words-cbow|Continuous Bag of Words (CBOW)]]
-6. [[skip-gram|Skip-Gram]]
-7. [[glove|GloVe]]
-8. [[fasttext|FastText]]
-9. [[word-embedding-vs-contextual-embedding|Word Embedding vs Contextual Embedding]]
-10. [[embedding-matrix|Embedding Matrix]]
-11. [[embedding-dimension|Embedding Dimension]]
-12. [[token-embedding-layer|Token Embedding Layer]]
-13. [[embedding-lookup|Embedding Lookup]]
-14. [[semantic-similarity|Semantic Similarity]]
-15. [[cosine-similarity|Cosine Similarity]]
+# vector-embedding
+
+
+## Halaman
+
+- [Pengertian Embedding](pengertian-embedding.md) — Topik **Pengertian Embedding** merupakan bagian dari bab **Vector Embedding**.
+- [One-Hot Encoding](one-hot-encoding.md) — Topik **One-Hot Encoding** merupakan bagian dari bab **Vector Embedding**.
+- [Dense Vector Representation](dense-vector-representation.md) — Topik **Dense Vector Representation** merupakan bagian dari bab **Vector Embedding**.
+- [Word2Vec](word2vec.md) — Topik **Word2Vec** merupakan bagian dari bab **Vector Embedding**.
+- [Continuous Bag of Words (CBOW)](continuous-bag-of-words-cbow.md) — Topik **Continuous Bag of Words (CBOW)** merupakan bagian dari bab **Vector Embedding**.
+- [Skip-Gram](skip-gram.md) — Topik **Skip-Gram** merupakan bagian dari bab **Vector Embedding**.
+- [GloVe](glove.md) — Topik **GloVe** merupakan bagian dari bab **Vector Embedding**.
+- [FastText](fasttext.md) — Topik **FastText** merupakan bagian dari bab **Vector Embedding**.
+- [Word Embedding vs Contextual Embedding](word-embedding-vs-contextual-embedding.md) — Topik **Word Embedding vs Contextual Embedding** merupakan bagian dari bab **Vector Embedding**.
+- [Embedding Matrix](embedding-matrix.md) — Topik **Embedding Matrix** merupakan bagian dari bab **Vector Embedding**.
+- [Embedding Dimension](embedding-dimension.md) — Topik **Embedding Dimension** merupakan bagian dari bab **Vector Embedding**.
+- [Token Embedding Layer](token-embedding-layer.md) — Topik **Token Embedding Layer** merupakan bagian dari bab **Vector Embedding**.
+- [Embedding Lookup](embedding-lookup.md) — Topik **Embedding Lookup** merupakan bagian dari bab **Vector Embedding**.
+- [Semantic Similarity](semantic-similarity.md) — Topik **Semantic Similarity** merupakan bagian dari bab **Vector Embedding**.
+- [Cosine Similarity](cosine-similarity.md) — Topik **Cosine Similarity** merupakan bagian dari bab **Vector Embedding**.

@@ -1,5 +1,9 @@
-# LLM IMPLEMENTATION AND SOFTWARE ENGINEERING  ## Daftar Bab 
-40. [[implementing-transformer-from-scratch/index|Implementing Transformer from Scratch]]
-41. [[building-a-small-language-model/index|Building a Small Language Model]]
-42. [[llm-frameworks-and-ecosystem/index|LLM Frameworks and Ecosystem]]
-43. [[llm-deployment-and-serving/index|LLM Deployment and Serving]]
+# llm-implementation-and-software-engineering
+
+
+## Bagian
+
+- [Building A Small Language Model](building-a-small-language-model/index.md)
+- [Implementing Transformer From Scratch](implementing-transformer-from-scratch/index.md)
+- [Llm Deployment And Serving](llm-deployment-and-serving/index.md)
+- [Llm Frameworks And Ecosystem](llm-frameworks-and-ecosystem/index.md)

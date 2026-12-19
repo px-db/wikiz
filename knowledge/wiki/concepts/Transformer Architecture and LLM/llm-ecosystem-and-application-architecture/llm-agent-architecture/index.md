@@ -1,13 +1,17 @@
-# LLM Agent Architecture  ## Daftar Topik 
-1. [[pengertian-ai-agent|Pengertian AI Agent]]
-2. [[llm-as-reasoning-engine|LLM as Reasoning Engine]]
-3. [[agent-architecture|Agent Architecture]]
-4. [[planning|Planning]]
-5. [[memory|Memory]]
-6. [[tool-calling|Tool Calling]]
-7. [[function-execution|Function Execution]]
-8. [[observation|Observation]]
-9. [[feedback-loop|Feedback Loop]]
-10. [[multi-agent-architecture|Multi-Agent Architecture]]
-11. [[agent-orchestration|Agent Orchestration]]
-12. [[agent-evaluation|Agent Evaluation]]
+# llm-agent-architecture
+
+
+## Halaman
+
+- [Pengertian AI Agent](pengertian-ai-agent.md) — Topik **Pengertian AI Agent** merupakan bagian dari bab **LLM Agent Architecture**.
+- [LLM as Reasoning Engine](llm-as-reasoning-engine.md) — Topik **LLM as Reasoning Engine** merupakan bagian dari bab **LLM Agent Architecture**.
+- [Agent Architecture](agent-architecture.md) — Topik **Agent Architecture** merupakan bagian dari bab **LLM Agent Architecture**.
+- [Planning](planning.md) — Topik **Planning** merupakan bagian dari bab **LLM Agent Architecture**.
+- [Memory](memory.md) — Topik **Memory** merupakan bagian dari bab **LLM Agent Architecture**.
+- [Tool Calling](tool-calling.md) — Topik **Tool Calling** merupakan bagian dari bab **LLM Agent Architecture**.
+- [Function Execution](function-execution.md) — Topik **Function Execution** merupakan bagian dari bab **LLM Agent Architecture**.
+- [Observation](observation.md) — Topik **Observation** merupakan bagian dari bab **LLM Agent Architecture**.
+- [Feedback Loop](feedback-loop.md) — Topik **Feedback Loop** merupakan bagian dari bab **LLM Agent Architecture**.
+- [Multi-Agent Architecture](multi-agent-architecture.md) — Topik **Multi-Agent Architecture** merupakan bagian dari bab **LLM Agent Architecture**.
+- [Agent Orchestration](agent-orchestration.md) — Topik **Agent Orchestration** merupakan bagian dari bab **LLM Agent Architecture**.
+- [Agent Evaluation](agent-evaluation.md) — Topik **Agent Evaluation** merupakan bagian dari bab **LLM Agent Architecture**.

@@ -1,5 +1,9 @@
-# MATHEMATICAL FOUNDATIONS  ## Daftar Bab 
-4. [[linear-algebra/index|Linear Algebra]]
-5. [[probability-and-statistics/index|Probability and Statistics]]
-6. [[calculus-and-optimization/index|Calculus and Optimization]]
-7. [[information-theory/index|Information Theory]]
+# mathematical-foundations
+
+
+## Bagian
+
+- [Calculus And Optimization](calculus-and-optimization/index.md)
+- [Information Theory](information-theory/index.md)
+- [Linear Algebra](linear-algebra/index.md)
+- [Probability And Statistics](probability-and-statistics/index.md)

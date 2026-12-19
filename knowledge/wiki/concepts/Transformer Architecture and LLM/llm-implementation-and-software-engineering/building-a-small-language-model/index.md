@@ -1,14 +1,18 @@
-# Building a Small Language Model  ## Daftar Topik 
-1. [[dataset-preparation|Dataset Preparation]]
-2. [[vocabulary-construction|Vocabulary Construction]]
-3. [[tokenizer-implementation|Tokenizer Implementation]]
-4. [[training-data-generation|Training Data Generation]]
-5. [[gpt-style-decoder-architecture|GPT-Style Decoder Architecture]]
-6. [[causal-attention-mask|Causal Attention Mask]]
-7. [[language-model-head|Language Model Head]]
-8. [[loss-calculation|Loss Calculation]]
-9. [[training-loop|Training Loop]]
-10. [[checkpoint-management|Checkpoint Management]]
-11. [[text-generation|Text Generation]]
-12. [[model-evaluation|Model Evaluation]]
-13. [[saving-and-loading-model|Saving and Loading Model]]
+# building-a-small-language-model
+
+
+## Halaman
+
+- [Dataset Preparation](dataset-preparation.md) — Topik **Dataset Preparation** merupakan bagian dari bab **Building a Small Language Model**.
+- [Vocabulary Construction](vocabulary-construction.md) — Topik **Vocabulary Construction** merupakan bagian dari bab **Building a Small Language Model**.
+- [Tokenizer Implementation](tokenizer-implementation.md) — Topik **Tokenizer Implementation** merupakan bagian dari bab **Building a Small Language Model**.
+- [Training Data Generation](training-data-generation.md) — Topik **Training Data Generation** merupakan bagian dari bab **Building a Small Language Model**.
+- [GPT-Style Decoder Architecture](gpt-style-decoder-architecture.md) — Topik **GPT-Style Decoder Architecture** merupakan bagian dari bab **Building a Small Language Model**.
+- [Causal Attention Mask](causal-attention-mask.md) — Topik **Causal Attention Mask** merupakan bagian dari bab **Building a Small Language Model**.
+- [Language Model Head](language-model-head.md) — Topik **Language Model Head** merupakan bagian dari bab **Building a Small Language Model**.
+- [Loss Calculation](loss-calculation.md) — Topik **Loss Calculation** merupakan bagian dari bab **Building a Small Language Model**.
+- [Training Loop](training-loop.md) — Topik **Training Loop** merupakan bagian dari bab **Building a Small Language Model**.
+- [Checkpoint Management](checkpoint-management.md) — Topik **Checkpoint Management** merupakan bagian dari bab **Building a Small Language Model**.
+- [Text Generation](text-generation.md) — Topik **Text Generation** merupakan bagian dari bab **Building a Small Language Model**.
+- [Model Evaluation](model-evaluation.md) — Topik **Model Evaluation** merupakan bagian dari bab **Building a Small Language Model**.
+- [Saving and Loading Model](saving-and-loading-model.md) — Topik **Saving and Loading Model** merupakan bagian dari bab **Building a Small Language Model**.

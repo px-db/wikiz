@@ -41,3 +41,8 @@
 - Membuat halaman topik berdasarkan penomoran dalam `concepts/Transformer Architecture and LLM/toc.md`.
 - Menata direktori dan nama berkas dengan huruf kecil serta tanda hubung, tanpa nomor pada nama.
 - Menambahkan `index.md` bernomor pada direktori utama, setiap bagian, bab, dan subbab bertingkat.
+
+## [2026-12-19] STRUKTUR — Menambahkan daftar isi dan indeks OKF pada pohon Transformer dan LLM
+- Membuat `toc.md` untuk setiap direktori dan subdirektori di `concepts/Transformer Architecture and LLM`, dengan nomor urut pada daftar pembahasan.
+- Menyeragamkan `index.md` di tiap direktori sebagai peta navigasi berisi tautan relatif ke direktori anak dan halaman konsep langsung, mengikuti pola indeks OKF.
+- Urutan halaman yang telah tersedia pada indeks lama dipertahankan; direktori lain mengikuti urutan nama berkas.

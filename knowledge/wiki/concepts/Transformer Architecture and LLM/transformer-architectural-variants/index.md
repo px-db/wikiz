@@ -1,5 +1,9 @@
-# TRANSFORMER ARCHITECTURAL VARIANTS  ## Daftar Bab 
-20. [[encoder-only-architecture/index|Encoder-Only Architecture]]
-21. [[decoder-only-architecture/index|Decoder-Only Architecture]]
-22. [[encoder-decoder-architecture/index|Encoder-Decoder Architecture]]
-23. [[comparative-transformer-architecture/index|Comparative Transformer Architecture]]
+# transformer-architectural-variants
+
+
+## Bagian
+
+- [Comparative Transformer Architecture](comparative-transformer-architecture/index.md)
+- [Decoder Only Architecture](decoder-only-architecture/index.md)
+- [Encoder Decoder Architecture](encoder-decoder-architecture/index.md)
+- [Encoder Only Architecture](encoder-only-architecture/index.md)

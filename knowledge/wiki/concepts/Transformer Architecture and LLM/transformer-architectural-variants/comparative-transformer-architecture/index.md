@@ -1,11 +1,15 @@
-# Comparative Transformer Architecture  ## Daftar Topik 
-1. [[encoder-only-vs-decoder-only|Encoder-Only vs Decoder-Only]]
-2. [[encoder-only-vs-encoder-decoder|Encoder-Only vs Encoder-Decoder]]
-3. [[decoder-only-vs-encoder-decoder|Decoder-Only vs Encoder-Decoder]]
-4. [[attention-masking-comparison|Attention Masking Comparison]]
-5. [[information-flow-comparison|Information Flow Comparison]]
-6. [[training-objective-comparison|Training Objective Comparison]]
-7. [[inference-process-comparison|Inference Process Comparison]]
-8. [[parameter-efficiency|Parameter Efficiency]]
-9. [[application-comparison|Application Comparison]]
-10. [[pemilihan-arsitektur-berdasarkan-kebutuhan|Pemilihan Arsitektur Berdasarkan Kebutuhan]]
+# comparative-transformer-architecture
+
+
+## Halaman
+
+- [Encoder-Only vs Decoder-Only](encoder-only-vs-decoder-only.md) — Topik **Encoder-Only vs Decoder-Only** merupakan bagian dari bab **Comparative Transformer Architecture**.
+- [Encoder-Only vs Encoder-Decoder](encoder-only-vs-encoder-decoder.md) — Topik **Encoder-Only vs Encoder-Decoder** merupakan bagian dari bab **Comparative Transformer Architecture**.
+- [Decoder-Only vs Encoder-Decoder](decoder-only-vs-encoder-decoder.md) — Topik **Decoder-Only vs Encoder-Decoder** merupakan bagian dari bab **Comparative Transformer Architecture**.
+- [Attention Masking Comparison](attention-masking-comparison.md) — Topik **Attention Masking Comparison** merupakan bagian dari bab **Comparative Transformer Architecture**.
+- [Information Flow Comparison](information-flow-comparison.md) — Topik **Information Flow Comparison** merupakan bagian dari bab **Comparative Transformer Architecture**.
+- [Training Objective Comparison](training-objective-comparison.md) — Topik **Training Objective Comparison** merupakan bagian dari bab **Comparative Transformer Architecture**.
+- [Inference Process Comparison](inference-process-comparison.md) — Topik **Inference Process Comparison** merupakan bagian dari bab **Comparative Transformer Architecture**.
+- [Parameter Efficiency](parameter-efficiency.md) — Topik **Parameter Efficiency** merupakan bagian dari bab **Comparative Transformer Architecture**.
+- [Application Comparison](application-comparison.md) — Topik **Application Comparison** merupakan bagian dari bab **Comparative Transformer Architecture**.
+- [Pemilihan Arsitektur Berdasarkan Kebutuhan](pemilihan-arsitektur-berdasarkan-kebutuhan.md) — Topik **Pemilihan Arsitektur Berdasarkan Kebutuhan** merupakan bagian dari bab **Comparative Transformer Architecture**.

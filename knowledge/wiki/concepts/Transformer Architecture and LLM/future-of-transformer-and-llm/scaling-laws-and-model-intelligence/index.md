@@ -1,11 +1,15 @@
-# Scaling Laws and Model Intelligence  ## Daftar Topik 
-1. [[model-scaling|Model Scaling]]
-2. [[parameter-scaling|Parameter Scaling]]
-3. [[dataset-scaling|Dataset Scaling]]
-4. [[compute-scaling|Compute Scaling]]
-5. [[scaling-laws|Scaling Laws]]
-6. [[chinchilla-scaling-laws|Chinchilla Scaling Laws]]
-7. [[compute-optimal-training|Compute-Optimal Training]]
-8. [[emergent-abilities|Emergent Abilities]]
-9. [[test-time-compute|Test-Time Compute]]
-10. [[reasoning-models|Reasoning Models]]
+# scaling-laws-and-model-intelligence
+
+
+## Halaman
+
+- [Model Scaling](model-scaling.md) — Topik **Model Scaling** merupakan bagian dari bab **Scaling Laws and Model Intelligence**.
+- [Parameter Scaling](parameter-scaling.md) — Topik **Parameter Scaling** merupakan bagian dari bab **Scaling Laws and Model Intelligence**.
+- [Dataset Scaling](dataset-scaling.md) — Topik **Dataset Scaling** merupakan bagian dari bab **Scaling Laws and Model Intelligence**.
+- [Compute Scaling](compute-scaling.md) — Topik **Compute Scaling** merupakan bagian dari bab **Scaling Laws and Model Intelligence**.
+- [Scaling Laws](scaling-laws.md) — Topik **Scaling Laws** merupakan bagian dari bab **Scaling Laws and Model Intelligence**.
+- [Chinchilla Scaling Laws](chinchilla-scaling-laws.md) — Topik **Chinchilla Scaling Laws** merupakan bagian dari bab **Scaling Laws and Model Intelligence**.
+- [Compute-Optimal Training](compute-optimal-training.md) — Topik **Compute-Optimal Training** merupakan bagian dari bab **Scaling Laws and Model Intelligence**.
+- [Emergent Abilities](emergent-abilities.md) — Topik **Emergent Abilities** merupakan bagian dari bab **Scaling Laws and Model Intelligence**.
+- [Test-Time Compute](test-time-compute.md) — Topik **Test-Time Compute** merupakan bagian dari bab **Scaling Laws and Model Intelligence**.
+- [Reasoning Models](reasoning-models.md) — Topik **Reasoning Models** merupakan bagian dari bab **Scaling Laws and Model Intelligence**.

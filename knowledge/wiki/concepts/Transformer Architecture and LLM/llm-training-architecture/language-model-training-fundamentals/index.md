@@ -1,11 +1,15 @@
-# Language Model Training Fundamentals  ## Daftar Topik 
-1. [[pengertian-language-modeling|Pengertian Language Modeling]]
-2. [[statistical-language-modeling|Statistical Language Modeling]]
-3. [[neural-language-modeling|Neural Language Modeling]]
-4. [[autoregressive-language-modeling|Autoregressive Language Modeling]]
-5. [[masked-language-modeling|Masked Language Modeling]]
-6. [[next-token-prediction|Next Token Prediction]]
-7. [[training-dataset|Training Dataset]]
-8. [[training-samples|Training Samples]]
-9. [[input-dan-target-sequence|Input dan Target Sequence]]
-10. [[loss-calculation|Loss Calculation]]
+# language-model-training-fundamentals
+
+
+## Halaman
+
+- [Pengertian Language Modeling](pengertian-language-modeling.md) — Topik **Pengertian Language Modeling** merupakan bagian dari bab **Language Model Training Fundamentals**.
+- [Statistical Language Modeling](statistical-language-modeling.md) — Topik **Statistical Language Modeling** merupakan bagian dari bab **Language Model Training Fundamentals**.
+- [Neural Language Modeling](neural-language-modeling.md) — Topik **Neural Language Modeling** merupakan bagian dari bab **Language Model Training Fundamentals**.
+- [Autoregressive Language Modeling](autoregressive-language-modeling.md) — Topik **Autoregressive Language Modeling** merupakan bagian dari bab **Language Model Training Fundamentals**.
+- [Masked Language Modeling](masked-language-modeling.md) — Topik **Masked Language Modeling** merupakan bagian dari bab **Language Model Training Fundamentals**.
+- [Next Token Prediction](next-token-prediction.md) — Topik **Next Token Prediction** merupakan bagian dari bab **Language Model Training Fundamentals**.
+- [Training Dataset](training-dataset.md) — Topik **Training Dataset** merupakan bagian dari bab **Language Model Training Fundamentals**.
+- [Training Samples](training-samples.md) — Topik **Training Samples** merupakan bagian dari bab **Language Model Training Fundamentals**.
+- [Input dan Target Sequence](input-dan-target-sequence.md) — Topik **Input dan Target Sequence** merupakan bagian dari bab **Language Model Training Fundamentals**.
+- [Loss Calculation](loss-calculation.md) — Topik **Loss Calculation** merupakan bagian dari bab **Language Model Training Fundamentals**.
