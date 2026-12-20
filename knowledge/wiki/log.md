@@ -46,3 +46,8 @@
 - Membuat `toc.md` untuk setiap direktori dan subdirektori di `concepts/Transformer Architecture and LLM`, dengan nomor urut pada daftar pembahasan.
 - Menyeragamkan `index.md` di tiap direktori sebagai peta navigasi berisi tautan relatif ke direktori anak dan halaman konsep langsung, mengikuti pola indeks OKF.
 - Urutan halaman yang telah tersedia pada indeks lama dipertahankan; direktori lain mengikuti urutan nama berkas.
+
+# Directory Update Log
+
+## 2026-12-20
+* **Creation**: Membuat konsep [Implementasi Transformer Sederhana Menggunakan PyTorch](concepts/Transformer Architecture and LLM/transformer-architecture/complete-transformer-architecture/implementasi-transformer-sederhana-menggunakan-pytorch.md) beserta kode pendamping [transformer.py](concepts/Transformer Architecture and LLM/appendices/script/transformer.py).
