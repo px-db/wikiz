@@ -8,6 +8,9 @@ confidence: 0.5
 tags: [transformer, encoder-decoder, cross-attention, attention, deep-learning, nlp]
 aliases: ["Encoder-Decoder Information Flow", "Alur Informasi Encoder-Decoder"]
 language: id
+generated:
+  by: "claude/sonnet-5.5"
+  at: "2026-12-20T00:00:00Z"
 sources:
   - id: vaswani2017
     resource: https://arxiv.org/abs/1706.03762
@@ -54,9 +57,6 @@ sources:
   - id: okf-repo
     resource: https://github.com/open-knowledge-format/open-knowledge-format
     title: "Open Knowledge Format - repositori resmi"
-generated:
-  by: "claude/sonnet-5.5"
-  at: "2026-12-20T00:00:00Z"
 relations: []
 ---
 

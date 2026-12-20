@@ -7,7 +7,7 @@ Act as a Professor and Subject Matter Expert in Artificial Intelligence (AI), wi
 Your task is to develop comprehensive, academically rigorous, and pedagogically structured learning material on the following topic:
 
 **Topic: `<GANTI JUDUL MATERI>`**
-**Context:`<KONTEKS DISINI>`**
+**Context: `<KONTEKS DISINI>`**
 
 The primary objective is to help readers develop a thorough understanding of the subject, starting from fundamental concepts and progressing toward advanced technical details.
 
