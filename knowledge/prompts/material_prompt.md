@@ -123,7 +123,7 @@ Place the answers in a separate section after all assessment questions.
 ## Additional Requirements and Constraints
 
 ### 1. Language
-- Write the entire learning material in **Bahasa Indonesia**.
+- Write the entire learning material in **Bahasa Indonesia**, Technical terms remain in English.
 - Maintain accurate technical terminology.
 - When necessary, retain the original English technical terms in parentheses after their Indonesian equivalents.
 - Use clear, formal, academically appropriate language.
