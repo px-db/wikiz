@@ -9,8 +9,26 @@ tags:
   - large-language-model
 created_at: "2026-12-13T00:00:00Z"
 updated_at: "2026-12-13T00:00:00Z"
-sources: []
-relations: []
+sources: 
+  - path: raw/papers/arXiv-1706.03762v7/ms.tex
+    title: Attention Is All You Need (Vaswani et al., 2017)
+    credibility: high
+  - path: raw/papers/arXiv-1706.03762v7/model_architecture.tex
+    title: Transformer Model Architecture
+    credibility: high
+  - path: raw/papers/arXiv-1706.03762v7/why_self_attention.tex
+    title: Why Self-Attention
+    credibility: high
+  - path: raw/papers/arXiv-1706.03762v7/results.tex
+    title: Transformer Machine Translation Results
+    credibility: high
+relations: 
+  - target: okf:concept:mekanisme-self-attention
+    type: depends_on
+    note: Transformer menggantikan lapisan rekuren dan konvolusi sepenuhnya dengan mekanisme self-attention
+  - target: okf:system:transformer-explainer
+    type: relates_to
+    note: Transformer Explainer memvisualisasikan varian decoder-only Transformer (GPT-2) secara interaktif
 ---
 
 # Persamaan Matematika Arsitektur Transformer
