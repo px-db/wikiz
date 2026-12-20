@@ -32,6 +32,9 @@ relations:
   - target: okf:concept:transformer-llm:transformer-architecture:attention-mechanism:computational-complexity
     type: relates_to
     note: Materialisasi Attention Matrix berukuran n x n menjadi sumber utama kompleksitas memori kuadratik O(n^2)
+generated:
+  by: codex
+  at: "2026-12-20T00:00:00+07:00"
 ---
 
 # Attention Matrix

@@ -32,6 +32,9 @@ relations:
   - target: okf:concept:transformer-llm:transformer-architecture:attention-mechanism:scaled-dot-product-attention
     type: part_of
     note: Scaled Dot-Product Attention menskalakan Attention Score dengan 1/sqrt(d_k) sebelum softmax
+generated:
+  by: codex
+  at: "2026-12-20T00:00:00+07:00"
 ---
 
 # Attention Score

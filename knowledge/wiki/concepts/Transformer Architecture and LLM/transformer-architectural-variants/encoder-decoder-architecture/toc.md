@@ -11,6 +11,9 @@ created_at: "2026-12-19T00:00:00Z"
 updated_at: "2026-12-19T00:00:00Z"
 sources: []
 relations: []
+generated:
+  by: codex
+  at: "2026-12-20T00:00:00+07:00"
 ---
 # Daftar Isi: encoder-decoder-architecture
 

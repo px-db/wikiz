@@ -33,6 +33,9 @@ relations:
   - target: okf:concept:transformer-llm:transformer-architecture:attention-mechanism:softmax-function
     type: depends_on
     note: Mengimplementasikan safe softmax numerik dengan keepdims=True pada sumbu terakhir
+generated:
+  by: codex
+  at: "2026-12-20T00:00:00+07:00"
 ---
 
 # Implementasi Attention Menggunakan NumPy

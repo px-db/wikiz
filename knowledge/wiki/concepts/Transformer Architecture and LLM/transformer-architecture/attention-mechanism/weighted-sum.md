@@ -32,6 +32,9 @@ relations:
   - target: okf:concept:transformer-llm:transformer-architecture:attention-mechanism:attention-matrix
     type: relates_to
     note: Dalam bentuk matriks, weighted sum dieksekusi sebagai perkalian Attention Matrix A dengan Value V
+generated:
+  by: codex
+  at: "2026-12-20T00:00:00+07:00"
 ---
 
 # Weighted Sum

@@ -32,6 +32,9 @@ relations:
   - target: okf:concept:arsitektur-transformer
     type: part_of
     note: Merupakan blok komputasi inti di dalam setiap head pada Multi-Head Attention Transformer
+generated:
+  by: codex
+  at: "2026-12-20T00:00:00+07:00"
 ---
 
 # Scaled Dot-Product Attention

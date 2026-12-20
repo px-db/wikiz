@@ -32,6 +32,9 @@ relations:
   - target: okf:concept:mekanisme-self-attention
     type: relates_to
     note: Pada self-attention, Q, K, dan V diproyeksikan dari matriks input yang sama
+generated:
+  by: codex
+  at: "2026-12-20T00:00:00+07:00"
 ---
 
 # Query, Key, dan Value

@@ -33,6 +33,9 @@ relations:
   - target: okf:concept:arsitektur-transformer
     type: part_of
     note: Masking menjaga sifat autoregresif pada decoder Transformer dan LLM modern
+generated:
+  by: codex
+  at: "2026-12-20T00:00:00+07:00"
 ---
 
 # Masking Mechanism

@@ -33,6 +33,9 @@ relations:
   - target: okf:concept:arsitektur-transformer
     type: part_of
     note: Analisis kompleksitas menjelaskan trade-off antara Self-Attention, RNN, dan CNN pada Transformer
+generated:
+  by: codex
+  at: "2026-12-20T00:00:00+07:00"
 ---
 
 # Computational Complexity

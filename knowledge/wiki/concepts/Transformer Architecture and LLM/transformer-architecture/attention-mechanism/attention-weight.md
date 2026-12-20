@@ -32,6 +32,9 @@ relations:
   - target: okf:concept:transformer-llm:transformer-architecture:attention-mechanism:attention-matrix
     type: part_of
     note: Kumpulan seluruh Attention Weight antar-pasangan token membentuk Attention Matrix
+generated:
+  by: codex
+  at: "2026-12-20T00:00:00+07:00"
 ---
 
 # Attention Weight

@@ -26,6 +26,9 @@ relations:
   - target: okf:concept:transformer-llm:transformer-architecture:attention-mechanism:softmax-function
     type: relates_to
     note: Softmax dalam attention komputasional memiliki paralel matematis dengan divisive normalization pada korteks biologis
+generated:
+  by: codex
+  at: "2026-12-20T00:00:00+07:00"
 ---
 
 # Biological Inspiration vs Computational Attention

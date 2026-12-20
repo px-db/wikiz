@@ -29,6 +29,9 @@ relations:
   - target: okf:system:transformer-explainer
     type: relates_to
     note: Transformer Explainer memvisualisasikan varian decoder-only Transformer (GPT-2) secara interaktif
+generated:
+  by: codex
+  at: "2026-12-20T00:00:00+07:00"
 ---
 
 # Persamaan Matematika Arsitektur Transformer

@@ -32,6 +32,9 @@ relations:
   - target: okf:concept:transformer-llm:transformer-architecture:attention-mechanism:softmax-function
     type: depends_on
     note: Menggunakan fungsi softmax untuk mengubah skor dot product menjadi bobot probabilitas
+generated:
+  by: codex
+  at: "2026-12-20T00:00:00+07:00"
 ---
 
 # Dot-Product Attention
