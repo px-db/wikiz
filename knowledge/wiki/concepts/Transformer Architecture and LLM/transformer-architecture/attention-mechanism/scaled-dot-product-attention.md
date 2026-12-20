@@ -33,7 +33,7 @@ relations:
     type: part_of
     note: Merupakan blok komputasi inti di dalam setiap head pada Multi-Head Attention Transformer
 generated:
-  by: codex
+  by: gemini:hydrogen
   at: "2026-12-20T00:00:00+07:00"
 ---
 

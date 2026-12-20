@@ -34,7 +34,7 @@ relations:
     type: depends_on
     note: Mengimplementasikan safe softmax numerik dengan keepdims=True pada sumbu terakhir
 generated:
-  by: codex
+  by: gemini:hydrogen
   at: "2026-12-20T00:00:00+07:00"
 ---
 

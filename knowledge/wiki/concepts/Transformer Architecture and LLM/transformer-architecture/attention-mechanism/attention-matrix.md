@@ -33,7 +33,7 @@ relations:
     type: relates_to
     note: Materialisasi Attention Matrix berukuran n x n menjadi sumber utama kompleksitas memori kuadratik O(n^2)
 generated:
-  by: codex
+  by: gemini:hydrogen
   at: "2026-12-20T00:00:00+07:00"
 ---
 

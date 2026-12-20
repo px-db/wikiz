@@ -33,7 +33,7 @@ relations:
     type: part_of
     note: Kumpulan seluruh Attention Weight antar-pasangan token membentuk Attention Matrix
 generated:
-  by: codex
+  by: gemini:hydrogen
   at: "2026-12-20T00:00:00+07:00"
 ---
 

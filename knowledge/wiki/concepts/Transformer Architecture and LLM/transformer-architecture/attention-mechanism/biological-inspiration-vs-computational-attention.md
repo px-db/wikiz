@@ -27,7 +27,7 @@ relations:
     type: relates_to
     note: Softmax dalam attention komputasional memiliki paralel matematis dengan divisive normalization pada korteks biologis
 generated:
-  by: codex
+  by: gemini:hydrogen
   at: "2026-12-20T00:00:00+07:00"
 ---
 

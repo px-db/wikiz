@@ -33,7 +33,7 @@ relations:
     type: part_of
     note: Softmax digunakan baik pada lapisan attention maupun lapisan proyeksi keluaran kosakata LLM
 generated:
-  by: codex
+  by: gemini:hydrogen
   at: "2026-12-20T00:00:00+07:00"
 ---
 

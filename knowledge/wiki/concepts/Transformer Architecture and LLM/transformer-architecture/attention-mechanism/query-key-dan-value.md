@@ -33,7 +33,7 @@ relations:
     type: relates_to
     note: Pada self-attention, Q, K, dan V diproyeksikan dari matriks input yang sama
 generated:
-  by: codex
+  by: gemini:hydrogen
   at: "2026-12-20T00:00:00+07:00"
 ---
 

@@ -34,7 +34,7 @@ relations:
     type: part_of
     note: Analisis kompleksitas menjelaskan trade-off antara Self-Attention, RNN, dan CNN pada Transformer
 generated:
-  by: codex
+  by: gemini:hydrogen
   at: "2026-12-20T00:00:00+07:00"
 ---
 
