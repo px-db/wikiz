@@ -1,10 +1,13 @@
 ---
-id: okf:concept:transformer-llm:transformer-architecture:complete-transformer-architecture:linear-output-layer
+id: okf:concept:linear-output-layer
 title: "Linear Output Layer"
 description: "Materi pembelajaran komprehensif tentang linear output layer (LM head) pada arsitektur Transformer: prasyarat, motivasi, definisi, matematika, weight tying, biaya komputasi, contoh numerik, cheatsheet, dan asesmen."
-type: Learning Material
+type: concept
 tags: [transformer, deep-learning, nlp, linear-output-layer, lm-head, softmax, weight-tying, materi-pembelajaran]
-status: stable
+status: draft
+confidence: 0.5
+created_at: "2026-12-20T00:00:00Z"
+updated_at: "2026-12-20T00:00:00Z"
 generated: { by: assistant/claude, at: "2026-12-20T00:00:00Z" }
 x-sme-language: "id"
 x-sme-topic: "Linear Output Layer"
@@ -13,79 +16,79 @@ x-sme-level: "menengah hingga lanjut"
 x-sme-prerequisites: [aljabar-linear, probabilitas, dasar-neural-network, dasar-transformer]
 sources:
   - id: okf-spec
-    resource: https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md
+    path: https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md
     title: "Open Knowledge Format (OKF) v0.3 Specification"
   - id: vaswani-2017
-    resource: https://arxiv.org/abs/1706.03762
+    path: https://arxiv.org/abs/1706.03762
     title: "Attention Is All You Need (Vaswani et al., 2017)"
   - id: press-wolf-2017
-    resource: https://arxiv.org/abs/1608.05859
+    path: https://arxiv.org/abs/1608.05859
     title: "Using the Output Embedding to Improve Language Models (Press & Wolf, 2017)"
   - id: inan-2016
-    resource: https://arxiv.org/abs/1611.01462
+    path: https://arxiv.org/abs/1611.01462
     title: "Tying Word Vectors and Word Classifiers (Inan et al., 2016)"
   - id: yang-2018
-    resource: https://arxiv.org/abs/1711.03953
+    path: https://arxiv.org/abs/1711.03953
     title: "Breaking the Softmax Bottleneck: A High-Rank RNN Language Model (Yang et al., 2018)"
   - id: grave-2017
-    resource: https://arxiv.org/abs/1609.04309
+    path: https://arxiv.org/abs/1609.04309
     title: "Efficient softmax approximation for GPUs (Grave et al., 2017)"
   - id: jean-2015
-    resource: https://arxiv.org/abs/1412.2007
+    path: https://arxiv.org/abs/1412.2007
     title: "On Using Very Large Target Vocabulary for Neural Machine Translation (Jean et al., 2015)"
   - id: morin-bengio-2005
-    resource: https://proceedings.mlr.press/r5/morin05a.html
+    path: https://proceedings.mlr.press/r5/morin05a.html
     title: "Hierarchical Probabilistic Neural Network Language Model (Morin & Bengio, 2005)"
   - id: goodfellow-2016
-    resource: https://www.deeplearningbook.org/
+    path: https://www.deeplearningbook.org/
     title: "Deep Learning (Goodfellow, Bengio & Courville, 2016)"
   - id: radford-2019
-    resource: https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf
+    path: https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf
     title: "Language Models are Unsupervised Multitask Learners (Radford et al., 2019)"
   - id: gpt2-code
-    resource: https://github.com/openai/gpt-2/blob/master/src/model.py
+    path: https://github.com/openai/gpt-2/blob/master/src/model.py
     title: "Kode resmi GPT-2 (openai/gpt-2), src/model.py"
   - id: brown-2020
-    resource: https://arxiv.org/abs/2005.14165
+    path: https://arxiv.org/abs/2005.14165
     title: "Language Models are Few-Shot Learners (Brown et al., 2020)"
   - id: devlin-2019
-    resource: https://arxiv.org/abs/1810.04805
+    path: https://arxiv.org/abs/1810.04805
     title: "BERT: Pre-training of Deep Bidirectional Transformers (Devlin et al., 2019)"
   - id: annotated-transformer
-    resource: https://nlp.seas.harvard.edu/annotated-transformer/
+    path: https://nlp.seas.harvard.edu/annotated-transformer/
     title: "The Annotated Transformer (Harvard NLP)"
   - id: pytorch-linear
-    resource: https://pytorch.org/docs/stable/generated/torch.nn.Linear.html
+    path: https://pytorch.org/docs/stable/generated/torch.nn.Linear.html
     title: "Dokumentasi resmi torch.nn.Linear"
   - id: pytorch-cross-entropy
-    resource: https://pytorch.org/docs/stable/generated/torch.nn.functional.cross_entropy.html
+    path: https://pytorch.org/docs/stable/generated/torch.nn.functional.cross_entropy.html
     title: "Dokumentasi resmi torch.nn.functional.cross_entropy"
   - id: shoeybi-2019
-    resource: https://arxiv.org/abs/1909.08053
+    path: https://arxiv.org/abs/1909.08053
     title: "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism (Shoeybi et al., 2019)"
   - id: llama3-2024
-    resource: https://arxiv.org/abs/2407.21783
+    path: https://arxiv.org/abs/2407.21783
     title: "The Llama 3 Herd of Models (Meta, 2024)"
   - id: hf-gpt2
-    resource: https://huggingface.co/openai-community/gpt2
+    path: https://huggingface.co/openai-community/gpt2
     title: "Model card GPT-2 (Hugging Face, openai-community/gpt2)"
   - id: hf-llama3-config
-    resource: https://huggingface.co/NousResearch/Meta-Llama-3-8B/blob/main/config.json
+    path: https://huggingface.co/NousResearch/Meta-Llama-3-8B/blob/main/config.json
     title: "config.json Meta-Llama-3-8B (mirror publik NousResearch)"
   - id: holtzman-2019
-    resource: https://arxiv.org/abs/1904.09751
+    path: https://arxiv.org/abs/1904.09751
     title: "The Curious Case of Neural Text Degeneration (Holtzman et al., 2019)"
   - id: xiong-2020
-    resource: https://arxiv.org/abs/2002.04745
+    path: https://arxiv.org/abs/2002.04745
     title: "On Layer Normalization in the Transformer Architecture (Xiong et al., 2020)"
   - id: liger-2024
-    resource: https://arxiv.org/abs/2410.10989
+    path: https://arxiv.org/abs/2410.10989
     title: "Liger Kernel: Efficient Triton Kernels for LLM Training (Hsu et al., 2024)"
   - id: logit-lens-2020
-    resource: https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens
+    path: https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens
     title: "interpreting GPT: the logit lens (nostalgebraist, 2020)"
   - id: jurafsky-martin
-    resource: https://web.stanford.edu/~jurafsky/slp3/
+    path: https://web.stanford.edu/~jurafsky/slp3/
     title: "Speech and Language Processing, edisi ke-3 (Jurafsky & Martin)"
 relations: []
 ---

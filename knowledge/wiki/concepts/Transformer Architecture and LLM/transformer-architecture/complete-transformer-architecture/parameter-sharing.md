@@ -1,10 +1,13 @@
 ---
-id: okf:concept:transformer-llm:transformer-architecture:complete-transformer-architecture:parameter-sharing
+id: okf:concept:parameter-sharing
 title: "Parameter Sharing"
-type: Learning Material
+type: concept
 description: "Materi pembelajaran akademik tentang parameter sharing (weight tying, cross-layer sharing, KV sharing) pada arsitektur Transformer, dari fundamental hingga formulasi matematis dan contoh numerik."
 tags: [transformer, parameter-sharing, deep-learning, model-compression, nlp, bahasa-indonesia]
-status: stable
+status: draft
+confidence: 0.5
+created_at: "2026-12-20T00:00:00Z"
+updated_at: "2026-12-20T00:00:00Z"
 generated: { by: "anthropic-assistant/claude", at: "2026-12-20T00:00:00Z" }
 x-tutor-language: "id"
 x-tutor-context: "Complete Transformer Architecture"
@@ -34,6 +37,7 @@ sources:
   - { id: kopiczko2024, resource: "https://arxiv.org/abs/2310.11454", title: "VeRA: Vector-based Random Matrix Adaptation (ICLR 2024)", author: "team:kopiczko-blankevoort-asano" }
   - { id: fedus2022, resource: "https://arxiv.org/abs/2101.03961", title: "Switch Transformers: Scaling to Trillion Parameter Models (JMLR 2022)", author: "team:fedus-zoph-shazeer" }
   - { id: hf-gpt2, resource: "https://huggingface.co/docs/transformers/model_doc/gpt2", title: "HuggingFace Transformers Documentation: GPT-2 (GPT2LMHeadModel, tied weights)", author: "team:huggingface" }
+relations: []
 ---
 
 # Parameter Sharing dalam Arsitektur Transformer Lengkap

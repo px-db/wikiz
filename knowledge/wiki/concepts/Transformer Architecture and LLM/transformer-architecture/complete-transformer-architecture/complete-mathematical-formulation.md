@@ -1,5 +1,5 @@
 ---
-id: okf:concept:transformer-llm:transformer-architecture:complete-transformer-architecture:complete-mathematical-formulation
+id: okf:concept:complete-mathematical-formulation
 title: "Complete Mathematical Formulation"
 type: concept
 status: draft

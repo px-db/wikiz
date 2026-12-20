@@ -1,10 +1,12 @@
 ---
-id: okf:concept:transformer-llm:transformer-architecture:complete-transformer-architecture:output-projection
+id: okf:concept:output-projection
 title: "Output Projection"
 description: "Academic learning material covering attention output projection, mathematical formulations, implementation, and its role in Transformer architecture."
-type: "Learning Material"
+type: concept
 status: draft
 confidence: 0.5
+created_at: "2026-12-20T00:00:00Z"
+updated_at: "2026-12-20T00:00:00Z"
 tags:
   - artificial-intelligence
   - deep-learning
@@ -17,15 +19,15 @@ generated:
   at: "2026-12-20T00:00:00Z"
 sources:
   - id: vaswani-2017
-    resource: "https://proceedings.neurips.cc/paper/7181-attention-is-all-you-need"
+    path: "https://proceedings.neurips.cc/paper/7181-attention-is-all-you-need"
     title: "Attention Is All You Need"
     author: "Ashish Vaswani et al."
   - id: annotated-transformer
-    resource: "https://nlp.seas.harvard.edu/annotated-transformer/"
+    path: "https://nlp.seas.harvard.edu/annotated-transformer/"
     title: "The Annotated Transformer"
     author: "Harvard NLP"
   - id: okf-spec
-    resource: "https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md"
+    path: "https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md"
     title: "Open Knowledge Format Specification v0.3"
 relations: []
 ---

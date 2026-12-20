@@ -1,10 +1,12 @@
 ---
-id: okf:concept:transformer-llm:transformer-architecture:complete-transformer-architecture:cross-attention-data-flow
+id: okf:concept:cross-attention-data-flow
 title: "Cross-Attention Data Flow"
 description: Pembahasan akademis mengenai aliran data Cross-Attention dalam arsitektur Transformer Encoder-Decoder, termasuk Q, K, V, Scaled Dot-Product Attention, Multi-Head Attention, tensor dimensions, dan numerical examples.
-type: Learning Material
+type: concept
 status: draft
 confidence: 0.5
+created_at: "2026-12-20T00:00:00Z"
+updated_at: "2026-12-20T00:00:00Z"
 tags:
   - artificial-intelligence
   - deep-learning
@@ -19,13 +21,13 @@ generated:
   at: "2026-12-20T00:00:00Z"
 sources:
   - id: vaswani2017
-    resource: https://arxiv.org/abs/1706.03762
+    path: https://arxiv.org/abs/1706.03762
     title: Attention Is All You Need
   - id: annotated-transformer
-    resource: https://nlp.seas.harvard.edu/annotated-transformer/
+    path: https://nlp.seas.harvard.edu/annotated-transformer/
     title: The Annotated Transformer
   - id: okf-spec
-    resource: https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md
+    path: https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md
     title: Open Knowledge Format Specification v0.3
 relations: []
 ---

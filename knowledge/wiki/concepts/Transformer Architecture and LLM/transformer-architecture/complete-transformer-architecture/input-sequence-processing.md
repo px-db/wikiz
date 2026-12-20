@@ -1,41 +1,43 @@
 ---
-id: okf:concept:transformer-llm:transformer-architecture:complete-transformer-architecture:input-sequence-processing
+id: okf:concept:input-sequence-processing
 title: "Input Sequence Processing"
 description: "Materi pembelajaran akademik tentang bagaimana Transformer mengubah teks mentah menjadi tensor input: tokenisasi subword, embedding, positional encoding, padding, dan masking, lengkap dengan formulasi matematis dan contoh numerik."
 type: concept
 status: draft
 confidence: 0.5
+created_at: "2026-12-20T00:00:00Z"
+updated_at: "2026-12-20T00:00:00Z"
 tags: [transformer, nlp, tokenization, embedding, positional-encoding, attention-mask, deep-learning]
 generated:
   by: "claude/sonnet-5.5"
   at: "2026-12-20T00:00:00Z"
 sources:
   - id: vaswani2017
-    resource: https://arxiv.org/abs/1706.03762
+    path: https://arxiv.org/abs/1706.03762
     title: "Attention Is All You Need (Vaswani et al., 2017)"
   - id: sennrich2016
-    resource: https://arxiv.org/abs/1508.07909
+    path: https://arxiv.org/abs/1508.07909
     title: "Neural Machine Translation of Rare Words with Subword Units (Sennrich et al., 2016)"
   - id: wu2016
-    resource: https://arxiv.org/abs/1609.08144
+    path: https://arxiv.org/abs/1609.08144
     title: "Google's Neural Machine Translation System (Wu et al., 2016)"
   - id: kudo2018
-    resource: https://arxiv.org/abs/1808.06226
+    path: https://arxiv.org/abs/1808.06226
     title: "SentencePiece (Kudo & Richardson, 2018)"
   - id: press2017
-    resource: https://arxiv.org/abs/1608.05859
+    path: https://arxiv.org/abs/1608.05859
     title: "Using the Output Embedding to Improve Language Models (Press & Wolf, 2017)"
   - id: gehring2017
-    resource: https://arxiv.org/abs/1705.03122
+    path: https://arxiv.org/abs/1705.03122
     title: "Convolutional Sequence to Sequence Learning (Gehring et al., 2017)"
   - id: su2021
-    resource: https://arxiv.org/abs/2104.09864
+    path: https://arxiv.org/abs/2104.09864
     title: "RoFormer: Enhanced Transformer with Rotary Position Embedding (Su et al., 2021)"
   - id: press2021
-    resource: https://arxiv.org/abs/2108.12409
+    path: https://arxiv.org/abs/2108.12409
     title: "Train Short, Test Long: ALiBi (Press et al., 2021)"
   - id: jurafsky
-    resource: https://web.stanford.edu/~jurafsky/slp3/
+    path: https://web.stanford.edu/~jurafsky/slp3/
     title: "Speech and Language Processing, 3rd ed. draft (Jurafsky & Martin)"
 relations: []
 ---

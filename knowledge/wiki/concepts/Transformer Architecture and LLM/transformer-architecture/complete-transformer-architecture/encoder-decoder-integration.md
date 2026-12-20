@@ -1,10 +1,12 @@
 ---
-id: okf:concept:transformer-llm:transformer-architecture:complete-transformer-architecture:encoder-decoder-integration
+id: okf:concept:encoder-decoder-integration
 title: "Encoder-Decoder Integration"
 description: "Materi pembelajaran akademik tentang cara encoder dan decoder Transformer terintegrasi melalui **cross-attention** (cross-attention), dari prasyarat hingga formulasi matematis, contoh numerik, dan evaluasi."
-type: "Learning Material"
+type: concept
 status: draft
 confidence: 0.5
+created_at: "2026-12-20T00:00:00Z"
+updated_at: "2026-12-20T00:00:00Z"
 tags: [transformer, encoder-decoder, cross-attention, attention, deep-learning, nlp]
 generated:
   by: "claude/sonnet-5.5"
@@ -12,42 +14,43 @@ generated:
 x-claude-language: "id"
 sources:
   - id: vaswani-2017
-    resource: https://arxiv.org/abs/1706.03762
+    path: https://arxiv.org/abs/1706.03762
     title: "Attention Is All You Need"
   - id: bahdanau-2014
-    resource: https://arxiv.org/abs/1409.0473
+    path: https://arxiv.org/abs/1409.0473
     title: "Neural Machine Translation by Jointly Learning to Align and Translate"
   - id: sutskever-2014
-    resource: https://arxiv.org/abs/1409.3215
+    path: https://arxiv.org/abs/1409.3215
     title: "Sequence to Sequence Learning with Neural Networks"
   - id: cho-2014
-    resource: https://arxiv.org/abs/1406.1078
+    path: https://arxiv.org/abs/1406.1078
     title: "Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation"
   - id: luong-2015
-    resource: https://arxiv.org/abs/1508.04025
+    path: https://arxiv.org/abs/1508.04025
     title: "Effective Approaches to Attention-based Neural Machine Translation"
   - id: ba-2016
-    resource: https://arxiv.org/abs/1607.06450
+    path: https://arxiv.org/abs/1607.06450
     title: "Layer Normalization"
   - id: he-2015
-    resource: https://arxiv.org/abs/1512.03385
+    path: https://arxiv.org/abs/1512.03385
     title: "Deep Residual Learning for Image Recognition"
   - id: xiong-2020
-    resource: https://arxiv.org/abs/2002.04745
+    path: https://arxiv.org/abs/2002.04745
     title: "On Layer Normalization in the Transformer Architecture"
   - id: raffel-2019
-    resource: https://arxiv.org/abs/1910.10683
+    path: https://arxiv.org/abs/1910.10683
     title: "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer"
   - id: lewis-2019
-    resource: https://arxiv.org/abs/1910.13461
+    path: https://arxiv.org/abs/1910.13461
     title: "BART: Denoising Sequence-to-Sequence Pre-training"
   - id: radford-2022
-    resource: https://arxiv.org/abs/2212.04356
+    path: https://arxiv.org/abs/2212.04356
     title: "Robust Speech Recognition via Large-Scale Weak Supervision"
   - id: shazeer-2019
-    resource: https://arxiv.org/abs/1911.02150
+    path: https://arxiv.org/abs/1911.02150
     title: "Fast Transformer Decoding: One Write-Head is All You Need"
 
+relations: []
 ---
 
 # Integrasi Encoder-Decoder pada Arsitektur Transformer Lengkap

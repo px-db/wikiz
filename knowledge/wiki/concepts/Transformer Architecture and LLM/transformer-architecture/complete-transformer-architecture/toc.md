@@ -1,8 +1,8 @@
 ---
-id: okf:concept:toc-transformer-transformer-architecture-complete-transformer-architecture
+id: okf:concept:toc
 title: Daftar Isi Transformer Architecture — Complete Transformer Architecture
 type: concept
-status: active
+status: draft
 confidence: 0.95
 tags:
   - transformer

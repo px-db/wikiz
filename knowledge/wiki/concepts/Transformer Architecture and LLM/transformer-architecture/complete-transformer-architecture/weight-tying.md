@@ -1,54 +1,56 @@
 ---
-id: okf:concept:transformer-llm:transformer-architecture:complete-transformer-architecture:weight-tying
+id: okf:concept:weight-tying
 title: "Weight Tying"
 description: Modul pembelajaran komprehensif tentang weight tying (berbagi bobot input embedding dan output projection) pada Transformer, dari prasyarat hingga gradien dua jalur dan contoh numerik.
-type: Reference
+type: concept
 status: draft
 confidence: 0.5
+created_at: "2026-12-20T00:00:00Z"
+updated_at: "2026-12-20T00:00:00Z"
 tags: [ai, deep-learning, transformer, weight-tying, nlp]
 generated: { by: "ai-assistant/claude", at: "2026-12-20T00:00:00Z" }
 sources:
   - id: press-wolf-2017
-    resource: https://arxiv.org/abs/1608.05859
+    path: https://arxiv.org/abs/1608.05859
     title: "Using the Output Embedding to Improve Language Models (EACL 2017)"
     author: "team:press-wolf"
     last_modified: "2017-02-21"
   - id: inan-2017
-    resource: https://arxiv.org/abs/1611.01462
+    path: https://arxiv.org/abs/1611.01462
     title: "Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling"
     author: "team:inan-khosravi-socher"
     last_modified: "2017-03-11"
   - id: vaswani-2017
-    resource: https://arxiv.org/abs/1706.03762
+    path: https://arxiv.org/abs/1706.03762
     title: "Attention Is All You Need (NeurIPS 2017)"
     author: "team:vaswani-et-al"
   - id: hf-gpt2
-    resource: https://huggingface.co/docs/transformers/model_doc/gpt2
+    path: https://huggingface.co/docs/transformers/model_doc/gpt2
     title: "Hugging Face Transformers — dokumentasi GPT-2 (GPT2LMHeadModel, GPT2Config)"
     author: "team:huggingface"
   - id: hf-t5
-    resource: https://github.com/huggingface/transformers/blob/main/src/transformers/models/t5/modeling_t5.py
+    path: https://github.com/huggingface/transformers/blob/main/src/transformers/models/t5/modeling_t5.py
     title: "Hugging Face Transformers — kode sumber modeling_t5.py"
     author: "team:huggingface"
   - id: hf-llama
-    resource: https://huggingface.co/docs/transformers/model_doc/llama
+    path: https://huggingface.co/docs/transformers/model_doc/llama
     title: "Hugging Face Transformers — dokumentasi Llama (LlamaConfig)"
     author: "team:huggingface"
   - id: yang-2018
-    resource: https://arxiv.org/abs/1711.03953
+    path: https://arxiv.org/abs/1711.03953
     title: "Breaking the Softmax Bottleneck: A High-Rank RNN Language Model (ICLR 2018)"
     author: "team:yang-et-al"
     last_modified: "2018-03-02"
   - id: lan-2019
-    resource: https://arxiv.org/abs/1909.11942
+    path: https://arxiv.org/abs/1909.11942
     title: "ALBERT: A Lite BERT for Self-supervised Learning of Language Representations"
     author: "team:lan-et-al"
   - id: goodfellow-2016
-    resource: https://www.deeplearningbook.org
+    path: https://www.deeplearningbook.org
     title: "Deep Learning (Goodfellow, Bengio, Courville, MIT Press, 2016)"
     author: "team:goodfellow-bengio-courville"
   - id: okf-spec
-    resource: https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md
+    path: https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md
     title: "Open Knowledge Format (OKF) Specification v0.3"
     author: "team:google-cloud"
 relations: []

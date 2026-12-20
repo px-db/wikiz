@@ -1,8 +1,8 @@
 ---
-id: okf:concept:transformer-llm:transformer-architecture:complete-transformer-architecture:softmax-output-distribution
+id: okf:concept:softmax-output-distribution
 title: "Softmax Output Distribution"
 description: Modul pembelajaran mandiri tentang fungsi softmax dan distribusi probabilitas keluarannya pada arsitektur Transformer lengkap, dari fundamental hingga gradien, stabilitas numerik, dan strategi decoding.
-type: Learning Module
+type: concept
 status: draft
 confidence: 0.5
 tags: [ai, deep-learning, transformer, softmax, machine-learning, nlp, probability]
@@ -13,52 +13,52 @@ x-sme-context: "Complete Transformer Architecture"
 x-sme-level: "menengah hingga lanjut"
 sources:
   - id: okf-spec
-    resource: https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md
+    path: https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md
     title: "Open Knowledge Format (OKF) v0.3 Specification"
   - id: vaswani2017
-    resource: https://arxiv.org/abs/1706.03762
+    path: https://arxiv.org/abs/1706.03762
     title: "Attention Is All You Need (Vaswani et al., 2017)"
   - id: bridle1990
-    resource: https://doi.org/10.1007/978-3-642-76153-9_28
+    path: https://doi.org/10.1007/978-3-642-76153-9_28
     title: "Probabilistic Interpretation of Feedforward Classification Network Outputs, with Relationships to Statistical Pattern Recognition (Bridle, 1990)"
   - id: goodfellow2016
-    resource: https://www.deeplearningbook.org/
+    path: https://www.deeplearningbook.org/
     title: "Deep Learning (Goodfellow, Bengio, Courville; MIT Press, 2016)"
   - id: bishop2006
-    resource: https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/
+    path: https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/
     title: "Pattern Recognition and Machine Learning (Bishop, 2006)"
   - id: luce1959
-    resource: "Buku cetak (tanpa URL stabil): Luce, R. D. (1959). Individual Choice Behavior: A Theoretical Analysis. New York: Wiley."
+    path: "Buku cetak (tanpa URL stabil): Luce, R. D. (1959). Individual Choice Behavior: A Theoretical Analysis. New York: Wiley."
     title: "Individual Choice Behavior: A Theoretical Analysis (Luce, 1959)"
   - id: yang2018
-    resource: https://arxiv.org/abs/1711.03953
+    path: https://arxiv.org/abs/1711.03953
     title: "Breaking the Softmax Bottleneck: A High-Rank RNN Language Model (Yang et al., 2018)"
   - id: holtzman2020
-    resource: https://arxiv.org/abs/1904.09751
+    path: https://arxiv.org/abs/1904.09751
     title: "The Curious Case of Neural Text Degeneration (Holtzman et al., 2020)"
   - id: guo2017
-    resource: https://arxiv.org/abs/1706.04599
+    path: https://arxiv.org/abs/1706.04599
     title: "On Calibration of Modern Neural Networks (Guo et al., 2017)"
   - id: presswolf2017
-    resource: https://arxiv.org/abs/1608.05859
+    path: https://arxiv.org/abs/1608.05859
     title: "Using the Output Embedding to Improve Language Models (Press & Wolf, 2017)"
   - id: morin2005
-    resource: https://proceedings.mlr.press/r5/morin05a.html
+    path: https://proceedings.mlr.press/r5/morin05a.html
     title: "Hierarchical Probabilistic Neural Network Language Model (Morin & Bengio, AISTATS 2005)"
   - id: grave2017
-    resource: https://arxiv.org/abs/1609.04309
+    path: https://arxiv.org/abs/1609.04309
     title: "Efficient softmax approximation for GPUs (Grave et al., 2017)"
   - id: milakov2018
-    resource: https://arxiv.org/abs/1805.02867
+    path: https://arxiv.org/abs/1805.02867
     title: "Online normalizer calculation for softmax (Milakov & Gimelshein, 2018)"
   - id: dao2022
-    resource: https://arxiv.org/abs/2205.14135
+    path: https://arxiv.org/abs/2205.14135
     title: "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness (Dao et al., 2022)"
   - id: szegedy2016
-    resource: https://arxiv.org/abs/1512.00567
+    path: https://arxiv.org/abs/1512.00567
     title: "Rethinking the Inception Architecture for Computer Vision (Szegedy et al., 2016)"
   - id: hinton2015
-    resource: https://arxiv.org/abs/1503.02531
+    path: https://arxiv.org/abs/1503.02531
     title: "Distilling the Knowledge in a Neural Network (Hinton et al., 2015)"
 created_at: "2026-12-13T00:00:00Z"
 updated_at: "2026-12-13T00:00:00Z"

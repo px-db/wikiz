@@ -1,10 +1,12 @@
 ---
-id: okf:concept:transformer-llm:transformer-architecture:complete-transformer-architecture:encoder-decoder-information-flow
+id: okf:concept:encoder-decoder-information-flow
 title: "Encoder-Decoder Information Flow"
 description: "Materi pembelajaran tentang bagaimana informasi mengalir dari encoder ke decoder (cross-attention) pada Transformer sequence-to-sequence, dari prasyarat hingga formulasi matematis, contoh numerik, dan asesmen."
-type: Learning Material
+type: concept
 status: draft
 confidence: 0.5
+created_at: "2026-12-20T00:00:00Z"
+updated_at: "2026-12-20T00:00:00Z"
 tags: [transformer, encoder-decoder, cross-attention, attention, deep-learning, nlp]
 aliases: ["Encoder-Decoder Information Flow", "Alur Informasi Encoder-Decoder"]
 language: id
@@ -13,49 +15,49 @@ generated:
   at: "2026-12-20T00:00:00Z"
 sources:
   - id: vaswani2017
-    resource: https://arxiv.org/abs/1706.03762
+    path: https://arxiv.org/abs/1706.03762
     title: "Attention Is All You Need (Vaswani et al., 2017)"
   - id: sutskever2014
-    resource: https://arxiv.org/abs/1409.3215
+    path: https://arxiv.org/abs/1409.3215
     title: "Sequence to Sequence Learning with Neural Networks (Sutskever et al., 2014)"
   - id: cho2014
-    resource: https://arxiv.org/abs/1406.1078
+    path: https://arxiv.org/abs/1406.1078
     title: "Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation (Cho et al., 2014)"
   - id: bahdanau2014
-    resource: https://arxiv.org/abs/1409.0473
+    path: https://arxiv.org/abs/1409.0473
     title: "Neural Machine Translation by Jointly Learning to Align and Translate (Bahdanau et al., 2014)"
   - id: luong2015
-    resource: https://arxiv.org/abs/1508.04025
+    path: https://arxiv.org/abs/1508.04025
     title: "Effective Approaches to Attention-based Neural Machine Translation (Luong et al., 2015)"
   - id: ba2016
-    resource: https://arxiv.org/abs/1607.06450
+    path: https://arxiv.org/abs/1607.06450
     title: "Layer Normalization (Ba et al., 2016)"
   - id: he2016
-    resource: https://arxiv.org/abs/1512.03385
+    path: https://arxiv.org/abs/1512.03385
     title: "Deep Residual Learning for Image Recognition (He et al., 2015)"
   - id: press2017
-    resource: https://arxiv.org/abs/1608.05859
+    path: https://arxiv.org/abs/1608.05859
     title: "Using the Output Embedding to Improve Language Models (Press and Wolf, 2016)"
   - id: szegedy2016
-    resource: https://arxiv.org/abs/1512.00567
+    path: https://arxiv.org/abs/1512.00567
     title: "Rethinking the Inception Architecture for Computer Vision (Szegedy et al., 2015)"
   - id: xiong2020
-    resource: https://arxiv.org/abs/2002.04745
+    path: https://arxiv.org/abs/2002.04745
     title: "On Layer Normalization in the Transformer Architecture (Xiong et al., 2020)"
   - id: raffel2020
-    resource: https://arxiv.org/abs/1910.10683
+    path: https://arxiv.org/abs/1910.10683
     title: "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (Raffel et al., 2019)"
   - id: lewis2020
-    resource: https://arxiv.org/abs/1910.13461
+    path: https://arxiv.org/abs/1910.13461
     title: "BART: Denoising Sequence-to-Sequence Pre-training (Lewis et al., 2019)"
   - id: jain2019
-    resource: https://arxiv.org/abs/1902.10186
+    path: https://arxiv.org/abs/1902.10186
     title: "Attention is not Explanation (Jain and Wallace, 2019)"
   - id: okf-datahub
-    resource: https://docs.datahub.com/docs/standards/okf
+    path: https://docs.datahub.com/docs/standards/okf
     title: "What is OKF (Open Knowledge Format)? - DataHub documentation (ringkasan sekunder spesifikasi OKF 0.3)"
   - id: okf-repo
-    resource: https://github.com/open-knowledge-format/open-knowledge-format
+    path: https://github.com/open-knowledge-format/open-knowledge-format
     title: "Open Knowledge Format - repositori resmi"
 relations: []
 ---

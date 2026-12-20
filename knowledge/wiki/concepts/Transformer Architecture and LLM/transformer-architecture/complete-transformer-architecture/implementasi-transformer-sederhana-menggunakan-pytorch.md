@@ -1,60 +1,62 @@
 ---
-id: okf:concept:transformer-llm:transformer-architecture:complete-transformer-architecture:implementasi-transformer-sederhana-menggunakan-pytorch
+id: okf:concept:implementasi-transformer-sederhana-menggunakan-pytorch
 title: "Implementasi Transformer Sederhana Menggunakan PyTorch"
 description: "Materi belajar mandiri tentang arsitektur Transformer lengkap (encoder-decoder): prasyarat, motivasi, matematika, diagram, contoh numerik, dan implementasi PyTorch yang telah dijalankan."
-type: Tutorial
+type: concept
 status: draft
 confidence: 0.5
+created_at: "2026-12-20T00:00:00Z"
+updated_at: "2026-12-20T00:00:00Z"
 tags: [transformer, pytorch, attention, deep-learning, nlp, sequence-to-sequence]
 generated: { by: claude/sonnet-5.5, at: "2026-12-20T06:00:00Z" }
 sources:
   - id: vaswani2017
-    resource: https://arxiv.org/abs/1706.03762
+    path: https://arxiv.org/abs/1706.03762
     title: "Attention Is All You Need (Vaswani et al., 2017)"
   - id: bahdanau2014
-    resource: https://arxiv.org/abs/1409.0473
+    path: https://arxiv.org/abs/1409.0473
     title: "Neural Machine Translation by Jointly Learning to Align and Translate (Bahdanau et al., 2014)"
   - id: sutskever2014
-    resource: https://arxiv.org/abs/1409.3215
+    path: https://arxiv.org/abs/1409.3215
     title: "Sequence to Sequence Learning with Neural Networks (Sutskever et al., 2014)"
   - id: hochreiter1997
-    resource: https://doi.org/10.1162/neco.1997.9.8.1735
+    path: https://doi.org/10.1162/neco.1997.9.8.1735
     title: "Long Short-Term Memory (Hochreiter & Schmidhuber, 1997)"
   - id: bengio1994
-    resource: https://doi.org/10.1109/72.279181
+    path: https://doi.org/10.1109/72.279181
     title: "Learning long-term dependencies with gradient descent is difficult (Bengio et al., 1994)"
   - id: ba2016
-    resource: https://arxiv.org/abs/1607.06450
+    path: https://arxiv.org/abs/1607.06450
     title: "Layer Normalization (Ba et al., 2016)"
   - id: he2016
-    resource: https://arxiv.org/abs/1512.03385
+    path: https://arxiv.org/abs/1512.03385
     title: "Deep Residual Learning for Image Recognition (He et al., 2016)"
   - id: srivastava2014
-    resource: https://jmlr.org/papers/v15/srivastava14a.html
+    path: https://jmlr.org/papers/v15/srivastava14a.html
     title: "Dropout: A Simple Way to Prevent Neural Networks from Overfitting (Srivastava et al., 2014)"
   - id: xiong2020
-    resource: https://arxiv.org/abs/2002.04745
+    path: https://arxiv.org/abs/2002.04745
     title: "On Layer Normalization in the Transformer Architecture (Xiong et al., 2020)"
   - id: kingma2014
-    resource: https://arxiv.org/abs/1412.6980
+    path: https://arxiv.org/abs/1412.6980
     title: "Adam: A Method for Stochastic Optimization (Kingma & Ba, 2014)"
   - id: szegedy2016
-    resource: https://arxiv.org/abs/1512.00567
+    path: https://arxiv.org/abs/1512.00567
     title: "Rethinking the Inception Architecture for Computer Vision (Szegedy et al., 2016), asal label smoothing"
   - id: glorot2010
-    resource: https://proceedings.mlr.press/v9/glorot10a.html
+    path: https://proceedings.mlr.press/v9/glorot10a.html
     title: "Understanding the difficulty of training deep feedforward neural networks (Glorot & Bengio, 2010)"
   - id: devlin2018
-    resource: https://arxiv.org/abs/1810.04805
+    path: https://arxiv.org/abs/1810.04805
     title: "BERT: Pre-training of Deep Bidirectional Transformers (Devlin et al., 2018)"
   - id: annotated
-    resource: https://nlp.seas.harvard.edu/annotated-transformer/
+    path: https://nlp.seas.harvard.edu/annotated-transformer/
     title: "The Annotated Transformer (Harvard NLP)"
   - id: pytorchdocs
-    resource: https://pytorch.org/docs/stable/generated/torch.nn.Transformer.html
+    path: https://pytorch.org/docs/stable/generated/torch.nn.Transformer.html
     title: "PyTorch documentation: torch.nn.Transformer"
   - id: okfspec
-    resource: https://github.com/open-knowledge-format/open-knowledge-format
+    path: https://github.com/open-knowledge-format/open-knowledge-format
     title: "Open Knowledge Format (OKF) specification, v0.3"
 relations: []
 ---
