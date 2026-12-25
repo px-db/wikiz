@@ -2,6 +2,10 @@
 
 > Catatan kronologis *append-only* untuk seluruh operasi `ingest`, `query`, `sync-okf`, dan `lint`.
 
+## [2026-12-25T00:00:00Z] QUERY — Menyusun panduan instalasi Laravel
+- Membuat `concepts/laravel/installation.md` untuk instalasi Laravel 13.x, dengan langkah Windows/PowerShell, prasyarat, pembuatan proyek, konfigurasi basis data, dan pemecahan masalah.
+- Menambahkan diagram alur dan tautan ke indeks wiki; rujukan utama menggunakan dokumentasi resmi Laravel 13.x.
+
 ## [2026-12-25T00:00:00Z] QUERY — Menambahkan pembahasan repositori Laravel Rust
 - Memperluas `concepts/laravel/source-code.md` dengan posisi `laravel/rust`, perbandingan PHP dan Rust, serta jalur dependency Cargo.
 - Menambahkan rujukan ke README dan manifest Cargo repositori Laravel Rust.
