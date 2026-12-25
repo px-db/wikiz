@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+# Cara menggunakan
+# $ bash c.sh "pesan commit"
 set -u
 
 MAX_SIZE=$((50 * 1024 * 1024))
