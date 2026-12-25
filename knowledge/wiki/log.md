@@ -1,8 +1,63 @@
-# Log Kronologis Wikiz
+﻿# Log Kronologis Wikiz
 
 > Catatan kronologis *append-only* untuk seluruh operasi `ingest`, `query`, `sync-okf`, dan `lint`.
 
-## [2026-12-04T13:00:00Z] INIT — Inisialisasi Basis Pengetahuan Wikiz
+## [2026-12-25T00:00:00Z] QUERY — Menambahkan pembahasan repositori Laravel Rust
+- Memperluas `concepts/laravel/source-code.md` dengan posisi `laravel/rust`, perbandingan PHP dan Rust, serta jalur dependency Cargo.
+- Menambahkan rujukan ke README dan manifest Cargo repositori Laravel Rust.
+
+## [2026-12-25T00:00:00Z] QUERY — Membuat templat PRD aplikasi Laravel
+- Mengisi `concepts/laravel/PRD.md` dengan templat PRD generik, kebutuhan produk, kriteria penerimaan, nonfungsional, dan pemetaan awal ke fasilitas Laravel.
+- Menambahkan halaman ke indeks wiki; bagian domain produk tetap berupa isian agar dapat disesuaikan dengan aplikasi yang direncanakan.
+
+## [2026-12-25T00:00:00Z] QUERY — Menambahkan istilah Dependensi Composer ke glosarium
+- Membuat `concepts/laravel/glossary/dependensi-composer.md` untuk menjelaskan deklarasi paket, `composer.lock`, dan direktori `vendor/`.
+- Menambahkan tautan di indeks glosarium dan menghubungkan istilah dari halaman Skeleton.
+
+## [2026-12-25T00:00:00Z] QUERY — Menambahkan definisi Skeleton pada glosarium Laravel
+- Membuat `concepts/laravel/glossary/skeleton.md` dengan definisi application skeleton dan pembedaan repositori `laravel/laravel` dari framework inti.
+- Menambahkan tautan istilah pada indeks glosarium.
+
+## [2026-12-25T00:00:00Z] QUERY — Memperjelas peran repositori laravel/laravel
+- Menambahkan penjelasan bahwa `laravel/laravel` adalah application skeleton untuk memulai aplikasi dan membedakannya dari paket inti `laravel/framework`.
+
+## [2026-12-25T00:00:00Z] QUERY — Menambahkan tautan kode sumber GitHub pada padanan istilah Laravel
+- Menambah kolom kode sumber pada 30 istilah dan menautkan implementasi Laravel Framework 12.x atau skeleton aplikasi bila relevan.
+- Mencatat repositori framework dan skeleton Laravel sebagai sumber halaman.
+
+## [2026-12-25T00:00:00Z] QUERY — Menyusun padanan istilah Laravel
+- Membuat `concepts/laravel/fiture-equivalent.md` yang memetakan istilah Laravel ke konsep umum dan contoh serupa di ekosistem lain.
+- Menambahkan tabel perbandingan, diagram Mermaid, rujukan dokumentasi resmi, serta entri indeks wiki.
+
+## [2026-12-25T00:00:00Z] QUERY — Menormalkan glosarium Laravel ke halaman OKF atomik
+- Mengubah `concepts/laravel/glossary/index.md` menjadi indeks navigasi ber-frontmatter OKF.
+- Memisahkan 84 istilah menjadi halaman Markdown individual dengan frontmatter, sumber, dan relasi OKF.
+
+## [2026-12-25T00:00:00Z] QUERY — Membuat glosarium istilah Laravel
+- Membuat `concepts/laravel/glossary/index.md` berisi istilah Laravel yang dikelompokkan alfabetis dan tabel istilah yang sering tertukar.
+- Menambahkan glosarium ke indeks wiki; definisi dirujukkan ke dokumentasi resmi Laravel 12.x.
+
+## [2026-12-25T00:00:00Z] QUERY — Menyusun materi siklus hidup permintaan Laravel
+- Membuat `concepts/laravel/lifecycle.md` dengan tahapan HTTP, diagram Mermaid, jalur pengecualian, dan panduan penelusuran.
+- Menambahkan halaman ke indeks wiki dengan rujukan dokumentasi resmi Laravel 12.x.
+
+## [2026-12-25T00:00:00Z] QUERY — Membandingkan proyek Laravel dan framework di GitHub
+- Membuat `concepts/laravel/source-code.md` untuk membedakan skeleton aplikasi `laravel/laravel` dari kode inti paket `laravel/framework`.
+- Menambahkan tabel perbandingan, diagram Mermaid, panduan lokasi kode, dan rujukan repositori resmi ke indeks wiki.
+
+## [2026-12-25T00:00:00Z] QUERY — Menyusun materi struktur proyek Laravel
+- Membuat `concepts/laravel/struktur-project.md` dengan peta direktori, uraian tanggung jawab, panduan penelusuran, dan dua diagram Mermaid.
+- Menambahkan halaman ke indeks wiki; rujukan utama menggunakan dokumentasi resmi Laravel 12.x.
+
+## [2026-12-25T00:00:00Z] QUERY — Menyusun materi arsitektur Laravel
+- Melengkapi `concepts/laravel/arsitektur-laravel.md` dengan uraian komponen, diagram Mermaid, dan tautan ke halaman serta dokumentasi terkait.
+- Menambahkan halaman arsitektur Laravel ke indeks wiki.
+## [2026-12-25T00:00:00Z] QUERY — Menyusun materi pengantar Laravel
+- Membuat concepts/laravel/laravel.md dalam Bahasa Indonesia dengan ringkasan, siklus permintaan, komponen inti, dan praktik pengembangan.
+- Memperbarui knowledge/wiki/index.md; rujukan utama menggunakan dokumentasi resmi Laravel 12.x.
+
+
+## [2026-12-04T13:00:00Z] INIT â€” Inisialisasi Basis Pengetahuan Wikiz
 - Menambahkan 2 sumber mentah awal ke `knowledge/raw/` (`okf-overview.md`, `karpathy-llm-wiki.md`).
 - Mengompilasi 4 halaman wiki awal dalam Bahasa Indonesia:
   - `concepts/open-knowledge-format.md`
@@ -12,7 +67,7 @@
 - Membangun `knowledge/wiki/index.md` dan menyinkronkan lapisan `knowledge/okf/`.
 
 
-## [2026-12-04T14:48:00Z] INGEST — Penyerapan 4 Makalah arXiv (Transformer, Transformer Explainer, LittleBit, LittleBit-2)
+## [2026-12-04T14:48:00Z] INGEST â€” Penyerapan 4 Makalah arXiv (Transformer, Transformer Explainer, LittleBit, LittleBit-2)
 - Sumber diproses dari `knowledge/raw/` (tanpa modifikasi berkas mentah):
   - `raw/arXiv-1706.03762v7/` (*Attention Is All You Need*)
   - `raw/arXiv-2408.04619v2/` (*Transformer Explainer*)
@@ -28,21 +83,21 @@
   - `syntheses/evolusi-transformer-ke-kuantisasi-sub-1-bit.md`
 - Menyinkronkan 11 entitas dan graf relasi OKF ke `knowledge/okf/`, membangun ulang `knowledge/wiki/index.md`, dan memverifikasi dengan `wikiz lint --strict`.
 
-## [2026-12-12T11:14:00Z] LINT — Memperbaiki jalur sumber setelah pemindahan folder
+## [2026-12-12T11:14:00Z] LINT â€” Memperbaiki jalur sumber setelah pemindahan folder
 - Memperbarui `sources.path` pada halaman Transformer, Self-Attention, Transformer Explainer, LittleBit, LittleBit-2, Kuantisasi Sub-1-Bit, dan sintesis terkait agar menunjuk ke `raw/papers/`.
 - Memverifikasi perubahan dengan `wikiz lint`; seluruh peringatan `MISSING_RAW_SOURCE` telah hilang.
 
-## [2026-12-13T04:44:38Z] INGEST — Penyerapan 7 sumber mentah
+## [2026-12-13T04:44:38Z] INGEST â€” Penyerapan 7 sumber mentah
 - Sumber diproses: raw/papers/arXiv-2104.09864v5/License.txt, raw/papers/arXiv-2104.09864v5/README.md, raw/papers/arXiv-2305.16264v5/00README.json, raw/papers/arXiv-2307.09288v2/README.md, raw/papers/arXiv-2408.04619v2/00README.json, raw/papers/arXiv-2506.13771v5/00README.json, raw/papers/arXiv-2603.00042v2/00README.json
 - Halaman baru: concepts/license.md, concepts/description.md, concepts/00readme.md
 - Halaman diperbarui: concepts/description.md, concepts/00readme.md
 
-## [2026-12-13] STRUKTUR — Memecah daftar isi Transformer dan LLM menjadi halaman bertopik
+## [2026-12-13] STRUKTUR â€” Memecah daftar isi Transformer dan LLM menjadi halaman bertopik
 - Membuat halaman topik berdasarkan penomoran dalam `concepts/Transformer Architecture and LLM/toc.md`.
 - Menata direktori dan nama berkas dengan huruf kecil serta tanda hubung, tanpa nomor pada nama.
 - Menambahkan `index.md` bernomor pada direktori utama, setiap bagian, bab, dan subbab bertingkat.
 
-## [2026-12-19] STRUKTUR — Menambahkan daftar isi dan indeks OKF pada pohon Transformer dan LLM
+## [2026-12-19] STRUKTUR â€” Menambahkan daftar isi dan indeks OKF pada pohon Transformer dan LLM
 - Membuat `toc.md` untuk setiap direktori dan subdirektori di `concepts/Transformer Architecture and LLM`, dengan nomor urut pada daftar pembahasan.
 - Menyeragamkan `index.md` di tiap direktori sebagai peta navigasi berisi tautan relatif ke direktori anak dan halaman konsep langsung, mengikuti pola indeks OKF.
 - Urutan halaman yang telah tersedia pada indeks lama dipertahankan; direktori lain mengikuti urutan nama berkas.
