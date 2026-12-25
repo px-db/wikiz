@@ -84,6 +84,7 @@ Daftar mengacu terutama pada dokumentasi Laravel 12.x. Ketersediaan fitur terten
 
 ## I
 
+- [[laravel/glossary/illuminate|Illuminate]]
 - [[laravel/glossary/inversion-of-control-ioc|Inversion of Control (IoC)]]
 - [[laravel/glossary/ioc-container|IoC container]]
 

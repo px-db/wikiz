@@ -2,6 +2,35 @@
 
 > Catatan kronologis *append-only* untuk seluruh operasi `ingest`, `query`, `sync-okf`, dan `lint`.
 
+## [2026-12-25T00:00:00Z] QUERY — Mengubah ringkasan struktur Laravel PHP menjadi tree
+- Mengganti tabel peran bagian repositori PHP pada `concepts/laravel/structure-repo-framework.md` dengan peta `tree` beranotasi.
+
+## [2026-12-25T00:00:00Z] QUERY — Melengkapi modul facade Laravel Rust
+- Memperluas tree `src/` pada `concepts/laravel/structure-repo-framework.md` dengan direktori domain dan berkas modul facade yang diberikan pengguna.
+- Menjelaskan hubungan modul facade pada `src/` dengan implementasi yang tersebar di crate workspace.
+
+## [2026-12-25T00:00:00Z] QUERY — Melengkapi daftar direktori Illuminate
+- Melengkapi tree `src/Illuminate/` di `concepts/laravel/structure-repo-framework.md` dengan direktori komponen yang belum tercantum, mengikuti daftar yang diberikan pengguna.
+
+## [2026-12-25T00:00:00Z] QUERY — Mengubah ringkasan struktur Laravel Rust menjadi tree
+- Mengganti tabel peran bagian repositori Rust pada `concepts/laravel/structure-repo-framework.md` dengan peta `tree` beranotasi agar seirama dengan bagian struktur PHP.
+
+## [2026-12-25T00:00:00Z] QUERY — Merinci struktur direktori sumber framework Laravel
+- Memperluas `concepts/laravel/structure-repo-framework.md` dengan peta namespace `src/Illuminate/` untuk PHP serta peran crate dan `src/` pada framework Rust.
+- Menambahkan contoh pemisahan kode framework dengan `src/` milik skeleton aplikasi dan rujukan dokumentasi/pohon kode crate Rust.
+
+## [2026-12-25T00:00:00Z] QUERY — Menyusun materi struktur repositori framework Laravel
+- Membuat `concepts/laravel/structure-repo-framework.md` dengan peta folder, perbandingan, panduan penelusuran kode, serta diagram Mermaid untuk repositori framework PHP dan Rust.
+- Mencatat bahwa pohon `main` Rust tidak tersedia pada pemeriksaan ini; deskripsi Rust mengikuti daftar repositori yang dapat dibaca pada branch `0.x`.
+
+## [2026-12-25T00:00:00Z] QUERY — Memperjelas peran laravel/rust-framework
+- Memperbarui `concepts/laravel/source-code.md` agar membedakan `laravel/rust` sebagai skeleton aplikasi Rust dan `laravel/rust-framework` sebagai kode inti framework.
+- Memperbarui tabel, diagram, sumber, dan ringkasan indeks wiki.
+
+## [2026-12-25T00:00:00Z] QUERY — Menambahkan istilah Illuminate ke glosarium Laravel
+- Membuat `concepts/laravel/glossary/illuminate.md` untuk menjelaskan namespace dan kelompok paket komponen Illuminate.
+- Menambahkan tautan istilah pada indeks glosarium.
+
 ## [2026-12-25T00:00:00Z] QUERY — Menyusun workflow kerja Laravel
 - Mengisi `concepts/laravel/workflow.md` dengan alur pengembangan fitur dari analisis kebutuhan sampai deployment dan observabilitas.
 - Menambahkan diagram Mermaid, daftar periksa fitur, dan entri indeks dengan rujukan dokumentasi Laravel 13.x.
