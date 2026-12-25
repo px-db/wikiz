@@ -15,6 +15,7 @@ Total halaman terindeks: **14** | Total entitas OKF: **14**
 - [[laravel/fiture-equivalent|Padanan Istilah Laravel dalam Praktik Pemrograman]] (`okf:concept:padanan-istilah-laravel`, status: `active`, confidence: `0.95`) — Memetakan nama fitur Laravel seperti Eloquent, Blade, dan Artisan ke kategori konsep pemrograman yang lebih umum.
 - [[laravel/PRD|Templat PRD Aplikasi Laravel]] (`okf:guide:prd-aplikasi-laravel`, status: `active`, confidence: `0.94`) — Templat kebutuhan produk generik untuk merancang aplikasi berbasis Laravel.
 - [[laravel/installation|Instalasi Laravel]] (`okf:guide:instalasi-laravel`, status: `active`, confidence: `0.96`) — Panduan menyiapkan PHP, Composer, Laravel CLI, membuat proyek, mengatur basis data, dan menjalankan aplikasi.
+- [[laravel/workflow|Workflow Kerja dengan Laravel]] (`okf:guide:workflow-kerja-laravel`, status: `active`, confidence: `0.95`) — Alur pengembangan fitur Laravel dari memahami kebutuhan hingga pengujian, review, deployment, dan pemantauan.
 
 - [[00readme|00Readme]] (`okf:concept:00readme`, status: `draft`, confidence: `0.75`) â€” Ringkasan sumber raw/papers/arXiv-2305.16264v5/00README.json mengenai 00Readme: {
 - [[arsitektur-transformer|Arsitektur Transformer]] (`okf:concept:arsitektur-transformer`, status: `verified`, confidence: `0.97`) â€” Arsitektur Transformer yang diperkenalkan oleh Vaswani dkk. (2017) dalam makalah Attention Is All You Need adalah model transduksi urutan (sequence transduction) yang sepenuhnya...
