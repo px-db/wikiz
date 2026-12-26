@@ -1,6 +1,10 @@
-﻿# Log Kronologis Wikiz
+# Log Kronologis Wikiz
 
 > Catatan kronologis *append-only* untuk seluruh operasi `ingest`, `query`, `sync-okf`, dan `lint`.
+
+## [2026-12-26T00:00:00Z] QUERY — Menambahkan glosarium istilah Transformer (satu istilah satu berkas Markdown)
+- Membuat `concepts/Transformer Architecture and LLM/appendices/glossary/index.md` dan 45 berkas istilah Transformer dan LLM (dari `activation-function.md` hingga `vocabulary.md`) lengkap dengan frontmatter OKF dan `[[wikilinks]]`.
+- Memperbarui tautan navigasi pada `concepts/Transformer Architecture and LLM/appendices/index.md` dan `toc.md`.
 
 ## [2026-12-25T00:00:00Z] QUERY — Mengubah ringkasan struktur Laravel PHP menjadi tree
 - Mengganti tabel peran bagian repositori PHP pada `concepts/laravel/structure-repo-framework.md` dengan peta `tree` beranotasi.

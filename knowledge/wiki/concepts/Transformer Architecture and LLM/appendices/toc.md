@@ -17,6 +17,11 @@ generated:
 ---
 # Daftar Isi: appendices
 
+# Daftar Isi: appendices
+
 Urutan pembahasan pada direktori ini:
+
+1. [Glosarium Transformer dan LLM](glossary/index.md)
+2. [Implementasi Script Transformer](script/transformer.py)
 
 
